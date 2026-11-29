@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Devils' Crest",
     "+@precision": "TV",
-    "+@generated-on": "2026-10-30T05:52:57Z",
+    "+@generated-on": "2026-11-29T13:26:42Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "26292"
@@ -42,6 +42,12 @@
             "+@lang": "EN"
         },
         {
+            "+content": "Diabelska pieczęć",
+            "+@gid": "3555257713",
+            "+@type": "Alternative title",
+            "+@lang": "PL"
+        },
+        {
             "+content": "デモンズ・クレスト",
             "+@gid": "3519321114",
             "+@type": "Alternative title",
@@ -57,9 +63,24 @@
             "+@type": "Plot Summary"
         },
         {
+            "+content": "25",
+            "+@gid": "3972804150",
+            "+@type": "Running time"
+        },
+        {
             "+content": "2026-11-06",
             "+@gid": "1139012808",
             "+@type": "Vintage"
+        },
+        {
+            "+content": "\"Shinka\" (シンカ) by Ado",
+            "+@gid": "2319831978",
+            "+@type": "Opening Theme"
+        },
+        {
+            "+content": "\"ReaL\" by Soala",
+            "+@gid": "3768164662",
+            "+@type": "Ending Theme"
         },
         {
             "+content": "TVアニメ「デモンズ・クレスト」公式サイト",
@@ -69,6 +90,48 @@
             "+@href": "https://demonscrest-anime.com/"
         }
     ],
+    "ratings": {
+        "+@nb_votes": "3",
+        "+@weighted_score": "4.4424"
+    },
+    "episode": [
+        {
+            "+@num": "1",
+            "title": {
+                "+content": "Encroachment",
+                "+@gid": "1988913179",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "2",
+            "title": {
+                "+content": "Transformation",
+                "+@gid": "1161835374",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "3",
+            "title": {
+                "+content": "Awakening",
+                "+@gid": "2464692254",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "4",
+            "title": {
+                "+content": "Suspicion",
+                "+@gid": "2205237576",
+                "+@lang": "EN"
+            }
+        }
+    ],
+    "review": {
+        "+content": "<cite>Devils' Crest</cite> Episodes 1-2 Anime Review (Premiere Screening)",
+        "+@href": "https://www.animenewsnetwork.com/review/devils-crest-episodes-1-2-anime/.243430"
+    },
     "news": [
         {
             "+content": "<cite>Demons' Crest</cite> Anime Reveals Main Staff, Cast, 2026 Debut in Video",
@@ -89,6 +152,11 @@
             "+content": "<cite>Devils' Crest</cite> TV Anime Reveals More Cast, Ending Theme in 2nd Promo Video (Updated)",
             "+@datetime": "2026-10-02T11:21:51Z",
             "+@href": "https://www.animenewsnetwork.com:/news/2026-10-02/devils-crest-tv-anime-reveals-more-cast-ending-theme-in-2nd-promo-video/.242411"
+        },
+        {
+            "+content": "<cite>Devils' Crest</cite> Anime Confirms Half-Year Run",
+            "+@datetime": "2026-11-10T09:44:49Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-10/devils-crest-anime-confirms-half-year-run/.243678"
         }
     ],
     "staff": [
@@ -207,6 +275,69 @@
     ],
     "cast": [
         {
+            "+@gid": "2727391047",
+            "+@lang": "EN",
+            "role": "Teruki Sugamo",
+            "person": {
+                "+content": "Alexandre Bacon",
+                "+@id": "69691"
+            }
+        },
+        {
+            "+@gid": "4002005067",
+            "+@lang": "EN",
+            "role": "Yūma Ashihara",
+            "person": {
+                "+content": "Julian Stamboulieh",
+                "+@id": "304319"
+            }
+        },
+        {
+            "+@gid": "1420606668",
+            "+@lang": "EN",
+            "role": "Kenji Kondō",
+            "person": {
+                "+content": "Anthony Therrien",
+                "+@id": "304320"
+            }
+        },
+        {
+            "+@gid": "1356691180",
+            "+@lang": "EN",
+            "role": "Sawa Ashihara",
+            "person": {
+                "+content": "Romane Denis",
+                "+@id": "304322"
+            }
+        },
+        {
+            "+@gid": "3327533078",
+            "+@lang": "EN",
+            "role": "Aria Misono",
+            "person": {
+                "+content": "Lea Roy",
+                "+@id": "304323"
+            }
+        },
+        {
+            "+@gid": "3267042054",
+            "+@lang": "EN",
+            "role": "Minagi Sano",
+            "person": {
+                "+content": "Teale Bishopric",
+                "+@id": "304324"
+            }
+        },
+        {
+            "+@gid": "3019169869",
+            "+@lang": "FR",
+            "role": "Sumika Watamaki",
+            "person": {
+                "+content": "Audrey D'Hulstere",
+                "+@id": "73097"
+            }
+        },
+        {
             "+@gid": "1432574597",
             "+@lang": "FR",
             "role": "Yuma Ashihara",
@@ -216,12 +347,165 @@
             }
         },
         {
+            "+@gid": "3059011046",
+            "+@lang": "FR",
+            "role": "Kai Kisanuki",
+            "person": {
+                "+content": "Thibaut Delmotte",
+                "+@id": "120792"
+            }
+        },
+        {
+            "+@gid": "1486290396",
+            "+@lang": "FR",
+            "role": "Minagi Sano",
+            "person": {
+                "+content": "Alice Moons",
+                "+@id": "169809"
+            }
+        },
+        {
+            "+@gid": "2189463735",
+            "+@lang": "FR",
+            "role": "Teruki Sugamo",
+            "person": {
+                "+content": "Thibaut Packeu",
+                "+@id": "172706"
+            }
+        },
+        {
             "+@gid": "1823393895",
             "+@lang": "FR",
             "role": "Kenji Kondo",
             "person": {
                 "+content": "Matteo Marchese",
                 "+@id": "214002"
+            }
+        },
+        {
+            "+@gid": "2790844310",
+            "+@lang": "FR",
+            "role": "Aria Misono",
+            "person": {
+                "+content": "Julie Dieu",
+                "+@id": "217020"
+            }
+        },
+        {
+            "+@gid": "3440982765",
+            "+@lang": "FR",
+            "role": "Shin Haizaki",
+            "person": {
+                "+content": "Michaël Dubois",
+                "+@id": "246308"
+            }
+        },
+        {
+            "+@gid": "1916250938",
+            "+@lang": "FR",
+            "role": "Yoichi Ono",
+            "person": {
+                "+content": "Michaël Dubois",
+                "+@id": "246308"
+            }
+        },
+        {
+            "+@gid": "2658659815",
+            "+@lang": "FR",
+            "role": "Sawa",
+            "person": {
+                "+content": "Lorca Chaton",
+                "+@id": "250866"
+            }
+        },
+        {
+            "+@gid": "611258184",
+            "+@lang": "IT",
+            "role": "Teruki Sugamo",
+            "person": {
+                "+content": "Riccardo Suarez",
+                "+@id": "131046"
+            }
+        },
+        {
+            "+@gid": "2570213837",
+            "+@lang": "IT",
+            "role": "Shin Haizaki",
+            "person": {
+                "+content": "Andrea Di Maggio",
+                "+@id": "144553"
+            }
+        },
+        {
+            "+@gid": "2260657300",
+            "+@lang": "IT",
+            "role": "Kenji Kondo",
+            "person": {
+                "+content": "Emanuele Suarez",
+                "+@id": "147371"
+            }
+        },
+        {
+            "+@gid": "813620722",
+            "+@lang": "IT",
+            "role": "Yuma Ashihara",
+            "person": {
+                "+content": "Lucrezia Roma",
+                "+@id": "147372"
+            }
+        },
+        {
+            "+@gid": "843703905",
+            "+@lang": "IT",
+            "role": "Sawa Ashihara",
+            "person": {
+                "+content": "Carolina Gusev",
+                "+@id": "186953"
+            }
+        },
+        {
+            "+@gid": "858112783",
+            "+@lang": "IT",
+            "role": "Aria Misono",
+            "person": {
+                "+content": "Sara Ciocca",
+                "+@id": "221406"
+            }
+        },
+        {
+            "+@gid": "2114948343",
+            "+@lang": "IT",
+            "role": "Kai Kisanuki",
+            "person": {
+                "+content": "Ciro Clarizio",
+                "+@id": "227843"
+            }
+        },
+        {
+            "+@gid": "2886100656",
+            "+@lang": "IT",
+            "role": "Kakeru Niki",
+            "person": {
+                "+content": "Lorenzo Del Romano",
+                "+@id": "245616"
+            }
+        },
+        {
+            "+@gid": "2801444340",
+            "+@lang": "IT",
+            "role": "Minagi Sano",
+            "person": {
+                "+content": "Gaia Tornitore",
+                "+@id": "296581"
+            }
+        },
+        {
+            "+@gid": "3399286449",
+            "+@lang": "IT",
+            "role": "Sumika Watamaki",
+            "person": {
+                "+content": "Gea Micillo",
+                "+@id": "302851"
             }
         },
         {
@@ -324,6 +608,6 @@
         }
     },
     "+@date-added": "2025-12-02T01:42:24Z",
-    "+@date-last-modified-at": "2026-10-30T05:53:02Z",
-    "+@date-last-updated-at": "2026-10-30T05:53:02Z"
+    "+@date-last-modified-at": "2026-11-29T13:26:50Z",
+    "+@date-last-updated-at": "2026-11-29T13:26:50Z"
 }
