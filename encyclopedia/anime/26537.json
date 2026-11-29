@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Butt Detective",
     "+@precision": "TV 6",
-    "+@generated-on": "2026-10-23T23:10:04Z",
+    "+@generated-on": "2026-11-29T01:19:29Z",
     "related-prev": {
         "+@rel": "sequel of",
         "+@id": "24915"
@@ -271,6 +271,22 @@
     ],
     "staff": [
         {
+            "+@gid": "2062713048",
+            "task": "Series Director",
+            "person": {
+                "+content": "Masanori Satō",
+                "+@id": "83210"
+            }
+        },
+        {
+            "+@gid": "2177743631",
+            "task": "Series Composition",
+            "person": {
+                "+content": "Natsuko Takahashi",
+                "+@id": "4629"
+            }
+        },
+        {
             "+@gid": "2068988466",
             "task": "Script",
             "person": {
@@ -365,6 +381,30 @@
                 "+content": "Keitarō Nakajima",
                 "+@id": "183720"
             }
+        },
+        {
+            "+@gid": "1533971471",
+            "task": "Music",
+            "person": {
+                "+content": "Hiroshi Takaki",
+                "+@id": "38376"
+            }
+        },
+        {
+            "+@gid": "3186137822",
+            "task": "Character Design",
+            "person": {
+                "+content": "Hideaki Maniwa",
+                "+@id": "2807"
+            }
+        },
+        {
+            "+@gid": "3334692999",
+            "task": "Director of Photography",
+            "person": {
+                "+content": "Kunihito Noritomo",
+                "+@id": "48203"
+            }
         }
     ],
     "cast": [
@@ -406,5 +446,6 @@
         }
     ],
     "+@date-added": "2022-11-04T15:25:43Z",
-    "+@date-last-updated-at": "2026-10-23T23:10:05Z"
+    "+@date-last-modified-at": "2026-11-29T01:19:33Z",
+    "+@date-last-updated-at": "2026-11-29T01:19:33Z"
 }
