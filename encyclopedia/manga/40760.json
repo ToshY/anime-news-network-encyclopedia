@@ -4,11 +4,17 @@
     "+@type": "manga",
     "+@name": "Ōja no Ban Kuruwase",
     "+@precision": "manga",
-    "+@generated-on": "2026-10-31T05:46:47Z",
-    "related-prev": {
-        "+@rel": "adapted from",
-        "+@id": "40758"
-    },
+    "+@generated-on": "2026-11-30T08:28:31Z",
+    "related-prev": [
+        {
+            "+@rel": "serialized in",
+            "+@id": "20062"
+        },
+        {
+            "+@rel": "adapted from",
+            "+@id": "40758"
+        }
+    ],
     "info": [
         {
             "+@gid": "873780036",
@@ -53,11 +59,16 @@
             "+@lang": "JA"
         },
         {
-            "+content": "2026-10-28 (serialized on Dengeki Daioh G)",
-            "+@gid": "2220483481",
+            "+content": "2026-09-28 (serialized in Dengeki Daioh G, vol. 157)",
+            "+@gid": "3576430137",
             "+@type": "Vintage"
         }
     ],
+    "news": {
+        "+content": "Katsuwo Launches Manga Adaptation of Renren Ii's <cite>Ōja no Ban Kuruwase</cite> Shōgi Novels",
+        "+@datetime": "2026-09-29T22:00:00Z",
+        "+@href": "https://www.animenewsnetwork.com:/news/2026-09-29/katsuwo-launches-manga-adaptation-of-renren-ii-oja-no-ban-kuruwase-shogi-novels/.242286"
+    },
     "staff": [
         {
             "+@gid": "3571360390",
@@ -85,5 +96,6 @@
         }
     ],
     "+@date-added": "2026-10-28T22:43:59Z",
-    "+@date-last-updated-at": "2026-10-31T05:46:48Z"
+    "+@date-last-modified-at": "2026-11-30T08:28:33Z",
+    "+@date-last-updated-at": "2026-11-30T08:28:33Z"
 }

@@ -4,7 +4,11 @@
     "+@type": "manga",
     "+@name": "Omiai Tantei Katabiranotsuji Nagi",
     "+@precision": "manga",
-    "+@generated-on": "2026-10-31T05:46:48Z",
+    "+@generated-on": "2026-11-30T08:28:32Z",
+    "related-prev": {
+        "+@rel": "serialized in",
+        "+@id": "5502"
+    },
     "info": [
         {
             "+@gid": "1590682326",
@@ -32,6 +36,12 @@
             "+@lang": "JA"
         },
         {
+            "+content": "お見合い探偵 帷子ノ辻 椥",
+            "+@gid": "1272893679",
+            "+@type": "Alternative title",
+            "+@lang": "JA"
+        },
+        {
             "+content": "comedy",
             "+@gid": "2006949965",
             "+@type": "Genres"
@@ -42,7 +52,13 @@
             "+@type": "Plot Summary"
         },
         {
-            "+content": "2018",
+            "+content": "2018-01-26 (one-shot in Bessatsu Hana to Yume, Mar 2018)",
+            "+@gid": "3762452644",
+            "+@type": "Vintage"
+        },
+        {
+            "+content": "2021-01-20 (one-shot reprinted in Hana Yume Ai, vol. 27)",
+            "+@gid": "1586897179",
             "+@type": "Vintage"
         }
     ],
@@ -60,5 +76,6 @@
         }
     },
     "+@date-added": "2026-10-28T07:34:35Z",
-    "+@date-last-updated-at": "2026-10-31T05:46:48Z"
+    "+@date-last-modified-at": "2026-11-30T08:28:33Z",
+    "+@date-last-updated-at": "2026-11-30T08:28:33Z"
 }

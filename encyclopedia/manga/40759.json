@@ -4,7 +4,11 @@
     "+@type": "manga",
     "+@name": "Nighthawk, Once Again",
     "+@precision": "manga",
-    "+@generated-on": "2026-10-31T05:46:47Z",
+    "+@generated-on": "2026-11-30T08:28:32Z",
+    "related-prev": {
+        "+@rel": "serialized in",
+        "+@id": "2017"
+    },
     "info": [
         {
             "+@gid": "1676535926",
@@ -37,6 +41,12 @@
             "+@lang": "EN"
         },
         {
+            "+content": "Yotaka Futatabi",
+            "+@gid": "521911297",
+            "+@type": "Alternative title",
+            "+@lang": "JA"
+        },
+        {
             "+content": "夜鷹ふたたび",
             "+@gid": "1832780901",
             "+@type": "Alternative title",
@@ -58,10 +68,25 @@
             "+@type": "Plot Summary"
         },
         {
-            "+content": "2027-10",
+            "+content": "2025-11-13 (serialized in Morning, 2025 #50)",
+            "+@gid": "386911408",
             "+@type": "Vintage"
         }
     ],
+    "news": {
+        "+content": "Seven Seas Licenses  <cite>Nighthawk, Once Again</cite>, <cite>Will You Take a Bath with Me?</cite>, 2 More Titles",
+        "+@datetime": "2026-10-29T01:55:42Z",
+        "+@href": "https://www.animenewsnetwork.com:/news/2026-10-28/seven-seas-licenses-nighthawk-once-again-will-you-take-a-bath-with-me-2-more-titles/.243298"
+    },
+    "staff": {
+        "+@gid": "3002338260",
+        "task": "Story & Art",
+        "person": {
+            "+content": "Fuyuki Izumida",
+            "+@id": "281038"
+        }
+    },
     "+@date-added": "2026-10-28T22:38:46Z",
-    "+@date-last-updated-at": "2026-10-31T05:46:48Z"
+    "+@date-last-modified-at": "2026-11-30T08:28:33Z",
+    "+@date-last-updated-at": "2026-11-30T08:28:33Z"
 }
