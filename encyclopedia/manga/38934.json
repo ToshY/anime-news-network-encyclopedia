@@ -4,11 +4,17 @@
     "+@type": "manga",
     "+@name": "Axed Mangaka and Doujin Creator",
     "+@precision": "manga",
-    "+@generated-on": "2026-11-01T15:13:07Z",
-    "related-prev": {
-        "+@rel": "serialized in",
-        "+@id": "20219"
-    },
+    "+@generated-on": "2026-12-01T22:41:15Z",
+    "related-prev": [
+        {
+            "+@rel": "serialized in",
+            "+@id": "20219"
+        },
+        {
+            "+@rel": "part of",
+            "+@id": "34404"
+        }
+    ],
     "info": [
         {
             "+@gid": "420537765",
@@ -58,6 +64,11 @@
             "+@type": "Genres"
         },
         {
+            "+content": "2022-09-21 (one-shot \"Uchikirare Mangaka Dōjin Event e Iku\" on Shonen Jump+)",
+            "+@gid": "2192515287",
+            "+@type": "Vintage"
+        },
+        {
             "+content": "2026-03-30 (serialized on Shonen Jump+)",
             "+@gid": "1393748160",
             "+@type": "Vintage"
@@ -79,5 +90,6 @@
         }
     },
     "+@date-added": "2026-04-04T16:07:14Z",
-    "+@date-last-updated-at": "2026-11-01T15:13:09Z"
+    "+@date-last-modified-at": "2026-12-01T22:41:17Z",
+    "+@date-last-updated-at": "2026-12-01T22:41:17Z"
 }

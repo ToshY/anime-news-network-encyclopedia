@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Overgeared",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-01T15:13:09Z",
+    "+@generated-on": "2026-12-01T22:06:01Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "39788"
@@ -65,9 +65,19 @@
             "+@type": "Genres"
         },
         {
+            "+content": "comedy",
+            "+@gid": "1677330574",
+            "+@type": "Genres"
+        },
+        {
             "+content": "fantasy",
             "+@gid": "2701949646",
             "+@type": "Genres"
+        },
+        {
+            "+content": "TA",
+            "+@gid": "1029087591",
+            "+@type": "Objectionable content"
         },
         {
             "+content": "Grid has the worst luck and he’s buried in debt. His only escape from it. A VR game where players earn real-world fame and fortune, but even there he’s struggling. That all changes when a challenging quest leads him to becoming the heir to a legendary blacksmith. His stats are reset to zero, but he’s leveling up and crafting some seriously god-tier goods.",
@@ -108,8 +118,8 @@
         }
     ],
     "ratings": {
-        "+@nb_votes": "4",
-        "+@weighted_score": "5.3566"
+        "+@nb_votes": "5",
+        "+@weighted_score": "5.5658"
     },
     "news": [
         {
@@ -181,6 +191,94 @@
             }
         },
         {
+            "+@gid": "1399569470",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Kōichi Takada",
+                "+@id": "31361"
+            }
+        },
+        {
+            "+@gid": "1178054677",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Kōhei Hatano",
+                "+@id": "35794"
+            }
+        },
+        {
+            "+@gid": "2204449663",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Shūji Miyazaki",
+                "+@id": "49516"
+            }
+        },
+        {
+            "+@gid": "3190778532",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Risako Yoshida",
+                "+@id": "53146"
+            }
+        },
+        {
+            "+@gid": "2078637214",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Takahiko Kyōgoku",
+                "+@id": "116202"
+            }
+        },
+        {
+            "+@gid": "3580547760",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Ryo Ando",
+                "+@id": "119265"
+            }
+        },
+        {
+            "+@gid": "2583288853",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Kakushi Ifuku",
+                "+@id": "153994"
+            }
+        },
+        {
+            "+@gid": "3224498660",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Ayako Kōno",
+                "+@id": "262993"
+            }
+        },
+        {
+            "+@gid": "3879061721",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Vincent Chansard",
+                "+@id": "284783"
+            }
+        },
+        {
+            "+@gid": "2380126876",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Omar Vallejos",
+                "+@id": "291173"
+            }
+        },
+        {
+            "+@gid": "2684470056",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Masako Sano",
+                "+@id": "305270"
+            }
+        },
+        {
             "+@gid": "1338830250",
             "task": "Music",
             "person": {
@@ -247,6 +345,15 @@
     ],
     "cast": [
         {
+            "+@gid": "550165077",
+            "+@lang": "EN",
+            "role": "Isabel",
+            "person": {
+                "+content": "Caitlin Glass",
+                "+@id": "29271"
+            }
+        },
+        {
             "+@gid": "1995871277",
             "+@lang": "EN",
             "role": "Vanter",
@@ -280,6 +387,15 @@
             "person": {
                 "+content": "Ricco Fajardo",
                 "+@id": "107339"
+            }
+        },
+        {
+            "+@gid": "3425938151",
+            "+@lang": "EN",
+            "role": "Kahn",
+            "person": {
+                "+content": "Jeremy Schwartz",
+                "+@id": "129435"
             }
         },
         {
@@ -319,6 +435,15 @@
             }
         },
         {
+            "+@gid": "1714179530",
+            "+@lang": "EN",
+            "role": "Pon",
+            "person": {
+                "+content": "Ryan Negron",
+                "+@id": "216167"
+            }
+        },
+        {
             "+@gid": "2936606103",
             "+@lang": "EN",
             "role": "Faker",
@@ -355,6 +480,15 @@
             }
         },
         {
+            "+@gid": "3018165185",
+            "+@lang": "ES",
+            "role": "Huroi",
+            "person": {
+                "+content": "Carlos Siller",
+                "+@id": "94607"
+            }
+        },
+        {
             "+@gid": "2891986342",
             "+@lang": "ES",
             "role": "Doran",
@@ -364,12 +498,48 @@
             }
         },
         {
+            "+@gid": "1921277243",
+            "+@lang": "ES",
+            "role": "Toban",
+            "person": {
+                "+content": "Luis Navarro",
+                "+@id": "133270"
+            }
+        },
+        {
+            "+@gid": "1924272163",
+            "+@lang": "ES",
+            "role": "Regas",
+            "person": {
+                "+content": "Rafael Escalante",
+                "+@id": "134892"
+            }
+        },
+        {
             "+@gid": "857661374",
             "+@lang": "ES",
             "role": "La del sistema",
             "person": {
                 "+content": "Wendy Malvárez",
                 "+@id": "146757"
+            }
+        },
+        {
+            "+@gid": "1575467743",
+            "+@lang": "ES",
+            "role": "Euphemina",
+            "person": {
+                "+content": "María García",
+                "+@id": "152809"
+            }
+        },
+        {
+            "+@gid": "2645427880",
+            "+@lang": "ES",
+            "role": "Jishuka",
+            "person": {
+                "+content": "Casandra Acevedo",
+                "+@id": "177169"
             }
         },
         {
@@ -436,6 +606,24 @@
             }
         },
         {
+            "+@gid": "857723870",
+            "+@lang": "IT",
+            "role": "Jishuka",
+            "person": {
+                "+content": "Gea Riva",
+                "+@id": "80809"
+            }
+        },
+        {
+            "+@gid": "2945893125",
+            "+@lang": "IT",
+            "role": "Toban",
+            "person": {
+                "+content": "Marcello Gobbi",
+                "+@id": "154589"
+            }
+        },
+        {
             "+@gid": "540370131",
             "+@lang": "IT",
             "role": "Irene",
@@ -454,12 +642,66 @@
             }
         },
         {
+            "+@gid": "1734921405",
+            "+@lang": "IT",
+            "role": "Regas",
+            "person": {
+                "+content": "Alessandro Fattori",
+                "+@id": "191772"
+            }
+        },
+        {
+            "+@gid": "581411681",
+            "+@lang": "IT",
+            "role": "Faker",
+            "person": {
+                "+content": "Simone Marzola",
+                "+@id": "193772"
+            }
+        },
+        {
             "+@gid": "3450056812",
             "+@lang": "IT",
             "role": "Yura",
             "person": {
                 "+content": "Giorgia Carnevale",
                 "+@id": "207774"
+            }
+        },
+        {
+            "+@gid": "779990714",
+            "+@lang": "IT",
+            "role": "Vantner",
+            "person": {
+                "+content": "Francesco De Angelis",
+                "+@id": "216223"
+            }
+        },
+        {
+            "+@gid": "3195224898",
+            "+@lang": "IT",
+            "role": "Huroi",
+            "person": {
+                "+content": "Sebastiano Tamburrini",
+                "+@id": "216365"
+            }
+        },
+        {
+            "+@gid": "1501997957",
+            "+@lang": "IT",
+            "role": "Euphemina",
+            "person": {
+                "+content": "Luna Fogu",
+                "+@id": "232090"
+            }
+        },
+        {
+            "+@gid": "1629432018",
+            "+@lang": "JA",
+            "role": "Kahn",
+            "person": {
+                "+content": "Atsushi Ono",
+                "+@id": "39003"
             }
         },
         {
@@ -590,6 +832,6 @@
         }
     ],
     "+@date-added": "2026-06-03T04:27:20Z",
-    "+@date-last-modified-at": "2026-11-01T15:13:12Z",
-    "+@date-last-updated-at": "2026-11-01T15:13:12Z"
+    "+@date-last-modified-at": "2026-12-01T22:41:11Z",
+    "+@date-last-updated-at": "2026-12-01T22:41:11Z"
 }
