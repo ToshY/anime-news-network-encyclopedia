@@ -2,36 +2,36 @@
     "+@id": "36883",
     "+@gid": "2830663623",
     "+@type": "TV",
-    "+@name": "100th Time's the Charm",
+    "+@name": "KuKu-Loop: The 100th Time's the Charm",
     "+@precision": "TV",
-    "+@generated-on": "2026-10-31T19:45:09Z",
+    "+@generated-on": "2026-12-01T02:12:35Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "27038"
     },
     "info": [
         {
-            "+@gid": "2088934929",
+            "+@gid": "3080852603",
             "+@type": "Picture",
-            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A36883-2088934929.1751771517.jpg",
+            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A36883-3080852603.1795007342.jpg",
             "+@width": "141",
             "+@height": "200",
             "img": [
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A36883-2088934929.1751771517.jpg",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A36883-3080852603.1795007342.jpg",
                     "+@width": "141",
                     "+@height": "200"
                 },
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A36883-2088934929.1751771517.jpg",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A36883-3080852603.1795007342.jpg",
                     "+@width": "424",
                     "+@height": "600"
                 }
             ]
         },
         {
-            "+content": "The 100th Time's the Charm",
-            "+@gid": "348345355",
+            "+content": "KuKu-Loop: The 100th Time's the Charm",
+            "+@gid": "3868770707",
             "+@type": "Main title",
             "+@lang": "EN"
         },
@@ -62,14 +62,57 @@
             "+content": "romance",
             "+@gid": "1627943439",
             "+@type": "Genres"
+        },
+        {
+            "+content": "2027",
+            "+@gid": "1950802916",
+            "+@type": "Vintage"
+        },
+        {
+            "+content": "TVアニメ『99回断罪されたループ令嬢ですが今世は「超絶愛されモード」ですって!? 』公式サイト",
+            "+@gid": "2312603483",
+            "+@type": "Official website",
+            "+@lang": "JA",
+            "+@href": "https://99times-loop.com/"
         }
     ],
-    "news": {
-        "+content": "<cite>The 100th Time's the Charm</cite> Fantasy Novels Get Anime",
-        "+@datetime": "2025-07-06T02:02:37Z",
-        "+@href": "https://www.animenewsnetwork.com:/news/2025-07-05/the-100th-time-the-charm-fantasy-novels-get-anime/.226365"
-    },
+    "news": [
+        {
+            "+content": "<cite>The 100th Time's the Charm</cite> Fantasy Novels Get Anime",
+            "+@datetime": "2025-07-06T02:02:37Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2025-07-05/the-100th-time-the-charm-fantasy-novels-get-anime/.226365"
+        },
+        {
+            "+content": "<cite>KuKu-Loop: The 100th Time's the Charm</cite> Anime Reveals Main Cast, Staff, 2027 TV Debut",
+            "+@datetime": "2026-11-18T12:00:19Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-18/kuku-loop-the-100th-time-the-charm-anime-reveals-main-cast-staff-2027-tv-debut/.243942"
+        }
+    ],
     "staff": [
+        {
+            "+@gid": "1230663696",
+            "task": "Chief Director",
+            "person": {
+                "+content": "Sayaka Yamai",
+                "+@id": "99500"
+            }
+        },
+        {
+            "+@gid": "1292032823",
+            "task": "Director",
+            "person": {
+                "+content": "Bao Ning Wen",
+                "+@id": "217497"
+            }
+        },
+        {
+            "+@gid": "1127125460",
+            "task": "Series Composition",
+            "person": {
+                "+content": "Deko Akao",
+                "+@id": "51810"
+            }
+        },
         {
             "+@gid": "1849901049",
             "task": "Original creator",
@@ -79,14 +122,69 @@
             }
         },
         {
+            "+@gid": "2061400535",
+            "task": "Original creator",
+            "person": {
+                "+content": "Roharu Kai",
+                "+@id": "268501"
+            }
+        },
+        {
             "+@gid": "1527182443",
             "task": "Original Character Design",
             "person": {
                 "+content": "Nami Hidaka",
                 "+@id": "174821"
             }
+        },
+        {
+            "+@gid": "2002518791",
+            "task": "Character Design",
+            "person": {
+                "+content": "Miwa Ōshima",
+                "+@id": "5662"
+            }
+        }
+    ],
+    "cast": [
+        {
+            "+@gid": "2902042355",
+            "+@lang": "JA",
+            "role": "Alphina",
+            "person": {
+                "+content": "Ikumi Hasegawa",
+                "+@id": "151984"
+            }
+        },
+        {
+            "+@gid": "1415715032",
+            "+@lang": "JA",
+            "role": "Lionett",
+            "person": {
+                "+content": "Kazuki Ura",
+                "+@id": "172811"
+            }
+        }
+    ],
+    "credit": [
+        {
+            "+@gid": "1052882465",
+            "task": "Animation Production",
+            "company": {
+                "+content": "Xingfu",
+                "+@id": "27893"
+            }
+        },
+        {
+            "+@gid": "4043245661",
+            "task": "Production",
+            "company": {
+                "+content": "Good Smile Film",
+                "+@id": "18136"
+            }
         }
     ],
     "+@date-added": "2025-07-05T23:09:59Z",
-    "+@date-last-updated-at": "2026-10-31T20:00:15Z"
+    "+@date-last-modified-at": "2026-12-01T02:12:36Z",
+    "+@date-last-updated-at": "2026-12-01T02:12:36Z"
 }

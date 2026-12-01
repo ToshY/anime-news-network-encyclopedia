@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Witch Watch",
     "+@precision": "TV 2",
-    "+@generated-on": "2026-10-31T23:25:06Z",
+    "+@generated-on": "2026-12-01T02:12:35Z",
     "related-prev": {
         "+@rel": "sequel of",
         "+@id": "33320"
@@ -13,19 +13,19 @@
         {
             "+@gid": "522672930",
             "+@type": "Picture",
-            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A37898-522672930.1759658718.jpg",
-            "+@width": "200",
-            "+@height": "148",
+            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A37898-522672930.1794782227.jpg",
+            "+@width": "143",
+            "+@height": "200",
             "img": [
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A37898-522672930.1759658718.jpg",
-                    "+@width": "200",
-                    "+@height": "148"
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A37898-522672930.1794782227.jpg",
+                    "+@width": "143",
+                    "+@height": "200"
                 },
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A37898-522672930.1759658718.jpg",
-                    "+@width": "500",
-                    "+@height": "371"
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A37898-522672930.1794782227.jpg",
+                    "+@width": "429",
+                    "+@height": "600"
                 }
             ]
         },
@@ -57,6 +57,11 @@
             "+@type": "Genres"
         },
         {
+            "+content": "2027",
+            "+@gid": "1383271069",
+            "+@type": "Vintage"
+        },
+        {
             "+content": "TVアニメ『ウィッチウォッチ』",
             "+@gid": "1802597837",
             "+@type": "Official website",
@@ -64,18 +69,202 @@
             "+@href": "https://witchwatch-anime.com/"
         }
     ],
-    "ratings": {
-        "+@nb_votes": "4",
-        "+@weighted_score": "6.7539"
-    },
-    "staff": {
-        "+@gid": "923537728",
-        "task": "Original creator",
-        "person": {
-            "+content": "Kenta Shinohara",
-            "+@id": "80645"
+    "staff": [
+        {
+            "+@gid": "2016955644",
+            "task": "Director",
+            "person": {
+                "+content": "Hiroshi Ikehata",
+                "+@id": "89837"
+            }
+        },
+        {
+            "+@gid": "2416955018",
+            "task": "Series Composition",
+            "person": {
+                "+content": "Deko Akao",
+                "+@id": "51810"
+            }
+        },
+        {
+            "+@gid": "1885450171",
+            "task": "Music",
+            "person": {
+                "+content": "Yukari Hashimoto",
+                "+@id": "17541"
+            }
+        },
+        {
+            "+@gid": "923537728",
+            "task": "Original creator",
+            "person": {
+                "+content": "Kenta Shinohara",
+                "+@id": "80645"
+            }
+        },
+        {
+            "+@gid": "319335826",
+            "task": "Character Design",
+            "person": {
+                "+content": "Haruko Iizuka",
+                "+@id": "30827"
+            }
+        },
+        {
+            "+@gid": "1741791432",
+            "task": "Character Design",
+            "person": {
+                "+content": "Yuki Sawa",
+                "+@id": "236901"
+            }
+        },
+        {
+            "+@gid": "2224027061",
+            "task": "Character Design",
+            "person": {
+                "+content": "Kaishū Sugimura",
+                "+@id": "257581"
+            }
         }
-    },
+    ],
+    "cast": [
+        {
+            "+@gid": "1782542716",
+            "+@lang": "JA",
+            "role": "Ibuki Wakatsuki",
+            "person": {
+                "+content": "Nana Mizuki",
+                "+@id": "436"
+            }
+        },
+        {
+            "+@gid": "2181990599",
+            "+@lang": "JA",
+            "role": "Reiji Otogi",
+            "person": {
+                "+content": "Katsuyuki Konishi",
+                "+@id": "780"
+            }
+        },
+        {
+            "+@gid": "2334071265",
+            "+@lang": "JA",
+            "role": "Yūri Makuwa",
+            "person": {
+                "+content": "Mikako Komatsu",
+                "+@id": "86961"
+            }
+        },
+        {
+            "+@gid": "2674759164",
+            "+@lang": "JA",
+            "role": "Tenryū Kiyomiya",
+            "person": {
+                "+content": "Yoshitsugu Matsuoka",
+                "+@id": "93780"
+            }
+        },
+        {
+            "+@gid": "2337775716",
+            "+@lang": "JA",
+            "role": "Rui Fujiki",
+            "person": {
+                "+content": "Yōhei Azakami",
+                "+@id": "108274"
+            }
+        },
+        {
+            "+@gid": "2432523551",
+            "+@lang": "JA",
+            "role": "Keigo Magami",
+            "person": {
+                "+content": "Kaito Ishikawa",
+                "+@id": "114052"
+            }
+        },
+        {
+            "+@gid": "2561163585",
+            "+@lang": "JA",
+            "role": "Miharu Kiryū",
+            "person": {
+                "+content": "Yūki Wakai",
+                "+@id": "121836"
+            }
+        },
+        {
+            "+@gid": "1696686488",
+            "+@lang": "JA",
+            "role": "Kara Minami",
+            "person": {
+                "+content": "Rie Takahashi",
+                "+@id": "126148"
+            }
+        },
+        {
+            "+@gid": "783071657",
+            "+@lang": "JA",
+            "role": "Kanshi Kazamatsuri",
+            "person": {
+                "+content": "Kōhei Amasaki",
+                "+@id": "131781"
+            }
+        },
+        {
+            "+@gid": "1317356670",
+            "+@lang": "JA",
+            "role": "Kukumi Ureshino",
+            "person": {
+                "+content": "Konomi Kohara",
+                "+@id": "153781"
+            }
+        },
+        {
+            "+@gid": "2124610431",
+            "+@lang": "JA",
+            "role": "Nemu Miyao",
+            "person": {
+                "+content": "Tomori Kusunoki",
+                "+@id": "158678"
+            }
+        },
+        {
+            "+@gid": "3025778817",
+            "+@lang": "JA",
+            "role": "Morihito Otogi",
+            "person": {
+                "+content": "Ryōta Suzuki",
+                "+@id": "174131"
+            }
+        },
+        {
+            "+@gid": "1392276471",
+            "+@lang": "JA",
+            "role": "Nico Wakatsuki",
+            "person": {
+                "+content": "Rina Kawaguchi",
+                "+@id": "190216"
+            }
+        }
+    ],
+    "credit": [
+        {
+            "+@gid": "2267155675",
+            "task": "Animation Production",
+            "company": {
+                "+content": "Studio Massket",
+                "+@id": "15807"
+            }
+        },
+        {
+            "+@gid": "1525602585",
+            "task": "Animation Production",
+            "company": {
+                "+content": "Bibury Animation Studio",
+                "+@id": "16426"
+            }
+        }
+    ],
     "+@date-added": "2025-10-05T06:03:51Z",
-    "+@date-last-updated-at": "2026-10-31T23:25:10Z"
+    "+@date-last-modified-at": "2026-12-01T02:12:36Z",
+    "+@date-last-updated-at": "2026-12-01T02:12:36Z"
 }

@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Seven Knights of the Marronnier Kingdom",
     "+@precision": "TV",
-    "+@generated-on": "2026-10-31T19:47:43Z",
+    "+@generated-on": "2026-12-01T02:12:31Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "33708"
@@ -40,6 +40,12 @@
             "+@gid": "2334482993",
             "+@type": "Alternative title",
             "+@lang": "IT"
+        },
+        {
+            "+content": "Los siete caballeros del reino Marronnier",
+            "+@gid": "3386120920",
+            "+@type": "Alternative title",
+            "+@lang": "ES"
         },
         {
             "+content": "Marronnier Ōkoku no Shichinin no Kishi",
@@ -118,8 +124,8 @@
         }
     ],
     "ratings": {
-        "+@nb_votes": "4",
-        "+@weighted_score": "4.5359"
+        "+@nb_votes": "5",
+        "+@weighted_score": "5.6236"
     },
     "news": [
         {
@@ -151,6 +157,16 @@
             "+content": "<cite>The Seven Knights of the Marronnier Kingdom</cite> Anime Reveals 4 Cast Members",
             "+@datetime": "2026-10-22T03:38:44Z",
             "+@href": "https://www.animenewsnetwork.com:/news/2026-10-21/the-seven-knights-of-the-marronnier-kingdom-anime-reveals-4-cast-members/.243088"
+        },
+        {
+            "+content": "<cite>The Seven Knights of the Marronnier Kingdom</cite> Anime Casts Ryōta Takeuchi",
+            "+@datetime": "2026-11-05T04:25:45Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-04/the-seven-knights-of-the-marronnier-kingdom-anime-casts-ryota-takeuchi/.243538"
+        },
+        {
+            "+content": "<cite>The Seven Knights of the Marronnier Kingdom</cite> Anime Casts Yūsuke Kobayashi",
+            "+@datetime": "2026-11-12T03:34:25Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-11/the-seven-knights-of-the-marronnier-kingdom-anime-casts-yusuke-kobayashi/.243743"
         }
     ],
     "staff": [
@@ -213,12 +229,30 @@
     ],
     "cast": [
         {
+            "+@gid": "1357367279",
+            "+@lang": "EN",
+            "role": "Rollo",
+            "person": {
+                "+content": "Todd Haberkorn",
+                "+@id": "62405"
+            }
+        },
+        {
             "+@gid": "2561920099",
             "+@lang": "EN",
             "role": "Elliot (Chamberlain)",
             "person": {
                 "+content": "Keith Silverstein",
                 "+@id": "63324"
+            }
+        },
+        {
+            "+@gid": "2672577638",
+            "+@lang": "EN",
+            "role": "Hyrrokkin",
+            "person": {
+                "+content": "Morgan Berry",
+                "+@id": "132751"
             }
         },
         {
@@ -240,6 +274,15 @@
             }
         },
         {
+            "+@gid": "3598148544",
+            "+@lang": "EN",
+            "role": "Kastehelmi",
+            "person": {
+                "+content": "Abby Espiritu",
+                "+@id": "217382"
+            }
+        },
+        {
             "+@gid": "926786708",
             "+@lang": "EN",
             "role": "Insomniac",
@@ -255,6 +298,15 @@
             "person": {
                 "+content": "John Patneaude",
                 "+@id": "242399"
+            }
+        },
+        {
+            "+@gid": "2390077873",
+            "+@lang": "EN",
+            "role": "Birgitta",
+            "person": {
+                "+content": "Yolis Arroyo",
+                "+@id": "258808"
             }
         },
         {
@@ -323,7 +375,7 @@
         {
             "+@gid": "2247205891",
             "+@lang": "EN",
-            "role": "Eleanora",
+            "role": "Eleonora",
             "person": {
                 "+content": "Kennedy Hibbert",
                 "+@id": "302769"
@@ -357,6 +409,15 @@
             }
         },
         {
+            "+@gid": "1999714242",
+            "+@lang": "ES",
+            "role": "Kastehelmi",
+            "person": {
+                "+content": "Teresa Santamaría",
+                "+@id": "148516"
+            }
+        },
+        {
             "+@gid": "2521859503",
             "+@lang": "ES",
             "role": "Hambriento",
@@ -366,12 +427,48 @@
             }
         },
         {
+            "+@gid": "3078063711",
+            "+@lang": "ES",
+            "role": "Insomne",
+            "person": {
+                "+content": "Juan Miranda",
+                "+@id": "156592"
+            }
+        },
+        {
+            "+@gid": "1065187127",
+            "+@lang": "ES",
+            "role": "Birgitta",
+            "person": {
+                "+content": "Beatriz García",
+                "+@id": "173836"
+            }
+        },
+        {
             "+@gid": "1791259696",
             "+@lang": "ES",
             "role": "Caluroso",
             "person": {
                 "+content": "Juanfran Cereijo",
                 "+@id": "184242"
+            }
+        },
+        {
+            "+@gid": "1979233184",
+            "+@lang": "ES",
+            "role": "Elliot",
+            "person": {
+                "+content": "José Carlos San Segundo",
+                "+@id": "206153"
+            }
+        },
+        {
+            "+@gid": "2389702825",
+            "+@lang": "ES",
+            "role": "Rollo",
+            "person": {
+                "+content": "Damián Alonso",
+                "+@id": "214845"
             }
         },
         {
@@ -402,6 +499,24 @@
             }
         },
         {
+            "+@gid": "3344966691",
+            "+@lang": "ES",
+            "role": "Eleonora",
+            "person": {
+                "+content": "Tamara Pérez",
+                "+@id": "285081"
+            }
+        },
+        {
+            "+@gid": "3413641484",
+            "+@lang": "ES",
+            "role": "Johann",
+            "person": {
+                "+content": "Unai Padín",
+                "+@id": "303483"
+            }
+        },
+        {
             "+@gid": "2709532050",
             "+@lang": "FR",
             "role": "Fiévreux",
@@ -422,7 +537,7 @@
         {
             "+@gid": "1851214898",
             "+@lang": "FR",
-            "role": "Hyrrokin",
+            "role": "Reine Hyrrokin",
             "person": {
                 "+content": "Claire Tefnin",
                 "+@id": "53859"
@@ -564,12 +679,30 @@
             }
         },
         {
+            "+@gid": "2022434775",
+            "+@lang": "IT",
+            "role": "Hyrrokkin",
+            "person": {
+                "+content": "Barbara De Bortoli",
+                "+@id": "25917"
+            }
+        },
+        {
             "+@gid": "3828202764",
             "+@lang": "IT",
             "role": "Baribara",
             "person": {
                 "+content": "Barbara Castracane",
                 "+@id": "26543"
+            }
+        },
+        {
+            "+@gid": "3178795228",
+            "+@lang": "IT",
+            "role": "Mika",
+            "person": {
+                "+content": "Francesco Venditti",
+                "+@id": "50872"
             }
         },
         {
@@ -588,6 +721,15 @@
             "person": {
                 "+content": "Manuel Meli",
                 "+@id": "59722"
+            }
+        },
+        {
+            "+@gid": "1558692935",
+            "+@lang": "IT",
+            "role": "Johannes",
+            "person": {
+                "+content": "Andrea Mete",
+                "+@id": "61365"
             }
         },
         {
@@ -672,12 +814,39 @@
             }
         },
         {
+            "+@gid": "3108686717",
+            "+@lang": "IT",
+            "role": "Peregrinus",
+            "person": {
+                "+content": "Stefano Benassi",
+                "+@id": "150204"
+            }
+        },
+        {
             "+@gid": "2592527203",
             "+@lang": "IT",
             "role": "Anna-marie",
             "person": {
                 "+content": "Sara Imbriani",
                 "+@id": "174953"
+            }
+        },
+        {
+            "+@gid": "3024992321",
+            "+@lang": "IT",
+            "role": "Ragazzo Misterioso",
+            "person": {
+                "+content": "Lorenzo Crisci",
+                "+@id": "196461"
+            }
+        },
+        {
+            "+@gid": "928411317",
+            "+@lang": "IT",
+            "role": "Kastehelmi",
+            "person": {
+                "+content": "Sara Ciocca",
+                "+@id": "221406"
             }
         },
         {
@@ -750,6 +919,15 @@
             "person": {
                 "+content": "Kazuyuki Okitsu",
                 "+@id": "67851"
+            }
+        },
+        {
+            "+@gid": "4067313204",
+            "+@lang": "JA",
+            "role": "Saturno",
+            "person": {
+                "+content": "Ryōta Takeuchi",
+                "+@id": "69834"
             }
         },
         {
@@ -915,6 +1093,6 @@
         }
     },
     "+@date-added": "2026-06-01T05:56:07Z",
-    "+@date-last-modified-at": "2026-10-31T20:00:15Z",
-    "+@date-last-updated-at": "2026-10-31T20:00:15Z"
+    "+@date-last-modified-at": "2026-12-01T02:12:36Z",
+    "+@date-last-updated-at": "2026-12-01T02:12:36Z"
 }

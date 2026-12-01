@@ -4,27 +4,27 @@
     "+@type": "TV",
     "+@name": "Historié The Animation",
     "+@precision": "TV",
-    "+@generated-on": "2026-10-31T14:02:34Z",
+    "+@generated-on": "2026-12-01T01:53:52Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "5283"
     },
     "info": [
         {
-            "+@gid": "1055386653",
+            "+@gid": "2545720733",
             "+@type": "Picture",
-            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38235-1055386653.1779713435.jpg",
-            "+@width": "141",
+            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38235-2545720733.1795580681.jpg",
+            "+@width": "138",
             "+@height": "200",
             "img": [
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38235-1055386653.1779713435.jpg",
-                    "+@width": "141",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38235-2545720733.1795580681.jpg",
+                    "+@width": "138",
                     "+@height": "200"
                 },
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A38235-1055386653.1779713435.jpg",
-                    "+@width": "424",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A38235-2545720733.1795580681.jpg",
+                    "+@width": "415",
                     "+@height": "600"
                 }
             ]
@@ -48,6 +48,11 @@
             "+@lang": "JA"
         },
         {
+            "+content": "action",
+            "+@gid": "1699936067",
+            "+@type": "Genres"
+        },
+        {
             "+content": "historical",
             "+@gid": "770535848",
             "+@type": "Themes"
@@ -62,9 +67,19 @@
             "+@type": "Plot Summary"
         },
         {
-            "+content": "2027-01",
+            "+content": "2027-01-08",
             "+@gid": "2049406220",
             "+@type": "Vintage"
+        },
+        {
+            "+content": "\"Masshiro\" (真っ白) by yorushika",
+            "+@gid": "1489749760",
+            "+@type": "Opening Theme"
+        },
+        {
+            "+content": "\"Anfiria\" (アンフィリア) by RETRORIRON",
+            "+@gid": "1577773753",
+            "+@type": "Ending Theme"
         },
         {
             "+content": "TVアニメ「ヒストリエ」公式サイト",
@@ -84,16 +99,95 @@
             "+content": "<cite>Historie</cite> Anime's 1st Promo Video Reveals 11 Cast Members",
             "+@datetime": "2026-05-25T11:57:56Z",
             "+@href": "https://www.animenewsnetwork.com:/news/2026-05-25/historie-anime-1st-promo-video-reveals-11-cast-members/.237792"
+        },
+        {
+            "+content": "<cite>Historie</cite> Anime's Video Unveils More Cast & Staff, Theme Songs, January 8 Debut",
+            "+@datetime": "2026-11-25T04:08:53Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-24/historie-anime-video-unveils-more-cast-and-staff-theme-songs-january-8-debut/.244173"
         }
     ],
-    "staff": {
-        "+@gid": "3396127565",
-        "task": "Original creator",
-        "person": {
-            "+content": "Hitoshi Iwaaki",
-            "+@id": "15990"
+    "staff": [
+        {
+            "+@gid": "1838104801",
+            "task": "Director",
+            "person": {
+                "+content": "Nobuharu Kamanaka",
+                "+@id": "51361"
+            }
+        },
+        {
+            "+@gid": "2566042845",
+            "task": "Series Composition",
+            "person": {
+                "+content": "Toshiya Ono",
+                "+@id": "98593"
+            }
+        },
+        {
+            "+@gid": "1214327065",
+            "task": "Script",
+            "person": {
+                "+content": "Toshiya Ono",
+                "+@id": "98593"
+            }
+        },
+        {
+            "+@gid": "2023860694",
+            "task": "Music",
+            "person": {
+                "+content": "Gin Hashiba",
+                "+@id": "236900"
+            }
+        },
+        {
+            "+@gid": "3396127565",
+            "task": "Original creator",
+            "person": {
+                "+content": "Hitoshi Iwaaki",
+                "+@id": "15990"
+            }
+        },
+        {
+            "+@gid": "2274251121",
+            "task": "Character Design",
+            "person": {
+                "+content": "Isoroku Koga",
+                "+@id": "206312"
+            }
+        },
+        {
+            "+@gid": "1673446887",
+            "task": "Art Director",
+            "person": {
+                "+content": "Minami Kasuga",
+                "+@id": "90776"
+            }
+        },
+        {
+            "+@gid": "1786335865",
+            "task": "Chief Animation Director",
+            "person": {
+                "+content": "Isoroku Koga",
+                "+@id": "206312"
+            }
+        },
+        {
+            "+@gid": "2881817322",
+            "task": "Sound Director",
+            "person": {
+                "+content": "Noriyoshi Konuma",
+                "+@id": "84893"
+            }
+        },
+        {
+            "+@gid": "906628421",
+            "task": "Director of Photography",
+            "person": {
+                "+content": "Naho Hasegawa",
+                "+@id": "116910"
+            }
         }
-    },
+    ],
     "cast": [
         {
             "+@gid": "2428131666",
@@ -102,6 +196,15 @@
             "person": {
                 "+content": "Wataru Takagi",
                 "+@id": "1307"
+            }
+        },
+        {
+            "+@gid": "2053500094",
+            "+@lang": "JA",
+            "role": "Antigonos",
+            "person": {
+                "+content": "Fumihiko Tachiki",
+                "+@id": "1465"
             }
         },
         {
@@ -150,6 +253,15 @@
             }
         },
         {
+            "+@gid": "3619767260",
+            "+@lang": "JA",
+            "role": "Daimachus",
+            "person": {
+                "+content": "Ryōta Takeuchi",
+                "+@id": "69834"
+            }
+        },
+        {
             "+@gid": "3615672969",
             "+@lang": "JA",
             "role": "Eumenes",
@@ -159,12 +271,39 @@
             }
         },
         {
+            "+@gid": "1526752191",
+            "+@lang": "JA",
+            "role": "Bato",
+            "person": {
+                "+content": "Toshiki Masuda",
+                "+@id": "99623"
+            }
+        },
+        {
             "+@gid": "3825365980",
             "+@lang": "JA",
             "role": "Tolmides",
             "person": {
                 "+content": "Junya Enoki",
                 "+@id": "109167"
+            }
+        },
+        {
+            "+@gid": "1551310036",
+            "+@lang": "JA",
+            "role": "Telemachus",
+            "person": {
+                "+content": "Seiichirō Yamashita",
+                "+@id": "121187"
+            }
+        },
+        {
+            "+@gid": "3266164844",
+            "+@lang": "JA",
+            "role": "Satura",
+            "person": {
+                "+content": "Akira Sekine",
+                "+@id": "127847"
             }
         },
         {
@@ -204,5 +343,6 @@
         }
     },
     "+@date-added": "2026-01-01T00:05:47Z",
-    "+@date-last-updated-at": "2026-10-31T14:32:56Z"
+    "+@date-last-modified-at": "2026-12-01T02:12:36Z",
+    "+@date-last-updated-at": "2026-12-01T02:12:36Z"
 }

@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Black Clover",
     "+@precision": "TV 2",
-    "+@generated-on": "2026-10-31T19:45:09Z",
+    "+@generated-on": "2026-12-01T01:45:42Z",
     "related-prev": {
         "+@rel": "sequel of",
         "+@id": "19743"
@@ -102,6 +102,11 @@
             "+@type": "Ending Theme"
         },
         {
+            "+content": "\"Bach: Air on the G String\" (バッハ：G線上のアリア) by Yutaka Sado & Hyōgo Performing Arts Center Orchestra (ep 176)",
+            "+@gid": "484803306",
+            "+@type": "Insert song"
+        },
+        {
             "+content": "\"Black Rover\" by Vickeblanka (ep 172)",
             "+@gid": "4067416340",
             "+@type": "Insert song"
@@ -112,6 +117,16 @@
             "+@type": "Insert song"
         },
         {
+            "+content": "\"Everlasting Shine\" (永遠に光れ; Eien ni Hikare) by TOMORROW X TOGETHER (ep 177)",
+            "+@gid": "3038838744",
+            "+@type": "Insert song"
+        },
+        {
+            "+content": "\"Gamushara\" (ガムシャラ) by Miyuna (ep 178)",
+            "+@gid": "1140807192",
+            "+@type": "Insert song"
+        },
+        {
             "+content": "\"Grandeur\" by Snow Man (ep 173)",
             "+@gid": "566305372",
             "+@type": "Insert song"
@@ -119,6 +134,11 @@
         {
             "+content": "\"Rakugaki Page\" (落書きペイジ) by Kankaku Pierrot (ep 175)",
             "+@gid": "1733353511",
+            "+@type": "Insert song"
+        },
+        {
+            "+content": "\"Stories\" by Snow Man (ep 179)",
+            "+@gid": "1887701759",
             "+@type": "Insert song"
         },
         {
@@ -137,8 +157,8 @@
         }
     ],
     "ratings": {
-        "+@nb_votes": "2",
-        "+@weighted_score": "7.5963"
+        "+@nb_votes": "3",
+        "+@weighted_score": "6.3164"
     },
     "episode": [
         {
@@ -178,6 +198,38 @@
             "title": {
                 "+content": "The Highest vs. The Lowest",
                 "+@gid": "3141608728",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "176",
+            "title": {
+                "+content": "The Sacred Valkyrie",
+                "+@gid": "1789014442",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "177",
+            "title": {
+                "+content": "Beyond Tenacity",
+                "+@gid": "1299534685",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "178",
+            "title": {
+                "+content": "A Devil's Heart",
+                "+@gid": "2653645664",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "179",
+            "title": {
+                "+content": "Yuno Grinberryall",
+                "+@gid": "352319714",
                 "+@lang": "EN"
             }
         }
@@ -385,12 +437,30 @@
             }
         },
         {
+            "+@gid": "2848249699",
+            "+@lang": "EN",
+            "role": "Yami Sukehiro",
+            "person": {
+                "+content": "Christopher R. Sabat",
+                "+@id": "25587"
+            }
+        },
+        {
             "+@gid": "571137633",
             "+@lang": "EN",
             "role": "Julius Novachrono",
             "person": {
                 "+content": "Robert McCollum",
                 "+@id": "29209"
+            }
+        },
+        {
+            "+@gid": "608295463",
+            "+@lang": "EN",
+            "role": "Magna Swing",
+            "person": {
+                "+content": "Ian Sinclair",
+                "+@id": "42612"
             }
         },
         {
@@ -526,6 +596,15 @@
             "person": {
                 "+content": "Zeno Robinson",
                 "+@id": "151160"
+            }
+        },
+        {
+            "+@gid": "2868077612",
+            "+@lang": "EN",
+            "role": "Megicula",
+            "person": {
+                "+content": "Hannah Alyea",
+                "+@id": "223713"
             }
         },
         {
@@ -700,12 +779,57 @@
             }
         },
         {
+            "+@gid": "670923044",
+            "+@lang": "IT",
+            "role": "William Vangeance",
+            "person": {
+                "+content": "Simone Veltroni",
+                "+@id": "52616"
+            }
+        },
+        {
+            "+@gid": "1327865735",
+            "+@lang": "IT",
+            "role": "Julius Novachrono",
+            "person": {
+                "+content": "Mirko Mazzanti",
+                "+@id": "53332"
+            }
+        },
+        {
+            "+@gid": "2189165750",
+            "+@lang": "IT",
+            "role": "Zora Ideale",
+            "person": {
+                "+content": "Gianluca Crisafi",
+                "+@id": "53698"
+            }
+        },
+        {
             "+@gid": "538439945",
             "+@lang": "IT",
             "role": "Yuno",
             "person": {
                 "+content": "George Castiglia",
                 "+@id": "53699"
+            }
+        },
+        {
+            "+@gid": "2445334006",
+            "+@lang": "IT",
+            "role": "Charlotte Roselei",
+            "person": {
+                "+content": "Emanuela Damasio",
+                "+@id": "73988"
+            }
+        },
+        {
+            "+@gid": "3858875458",
+            "+@lang": "IT",
+            "role": "Grey",
+            "person": {
+                "+content": "Agnese Marteddu",
+                "+@id": "74264"
             }
         },
         {
@@ -727,9 +851,9 @@
             }
         },
         {
-            "+@gid": "1953529775",
+            "+@gid": "3560055852",
             "+@lang": "IT",
-            "role": "Gakuto Kajiwara as Asta",
+            "role": "Asta",
             "person": {
                 "+content": "Giuseppe Ippoliti",
                 "+@id": "126740"
@@ -742,6 +866,15 @@
             "person": {
                 "+content": "Riccardo Suarez",
                 "+@id": "131046"
+            }
+        },
+        {
+            "+@gid": "1341531031",
+            "+@lang": "IT",
+            "role": "Luck Volita",
+            "person": {
+                "+content": "Danny Francucci",
+                "+@id": "144445"
             }
         },
         {
@@ -763,6 +896,60 @@
             }
         },
         {
+            "+@gid": "1480586121",
+            "+@lang": "IT",
+            "role": "Yami Sukehiro",
+            "person": {
+                "+content": "Carlo Petruccetti",
+                "+@id": "167194"
+            }
+        },
+        {
+            "+@gid": "2441796106",
+            "+@lang": "IT",
+            "role": "Magna Swing",
+            "person": {
+                "+content": "Luca Ciarciaglini",
+                "+@id": "168265"
+            }
+        },
+        {
+            "+@gid": "1669545615",
+            "+@lang": "IT",
+            "role": "Vanessa Enoteca",
+            "person": {
+                "+content": "Sara Imbriani",
+                "+@id": "174953"
+            }
+        },
+        {
+            "+@gid": "3861496641",
+            "+@lang": "IT",
+            "role": "Finral Roulacase",
+            "person": {
+                "+content": "Matteo Liofredi",
+                "+@id": "177049"
+            }
+        },
+        {
+            "+@gid": "3467538289",
+            "+@lang": "IT",
+            "role": "Gauche Adlai",
+            "person": {
+                "+content": "Alberto Franco",
+                "+@id": "179414"
+            }
+        },
+        {
+            "+@gid": "3435109509",
+            "+@lang": "IT",
+            "role": "Patry",
+            "person": {
+                "+content": "Marco Briglione",
+                "+@id": "179694"
+            }
+        },
+        {
             "+@gid": "2056877912",
             "+@lang": "IT",
             "role": "Liebe",
@@ -772,12 +959,75 @@
             }
         },
         {
+            "+@gid": "2913775456",
+            "+@lang": "IT",
+            "role": "Leopold Vermillion",
+            "person": {
+                "+content": "Roberto Fedele",
+                "+@id": "206649"
+            }
+        },
+        {
             "+@gid": "4066414490",
             "+@lang": "IT",
             "role": "Langris Vaude",
             "person": {
                 "+content": "Federico Balla",
                 "+@id": "217979"
+            }
+        },
+        {
+            "+@gid": "989015861",
+            "+@lang": "IT",
+            "role": "Fuegoleon Vermillion",
+            "person": {
+                "+content": "Riccardo D’Aquino",
+                "+@id": "220650"
+            }
+        },
+        {
+            "+@gid": "2763910730",
+            "+@lang": "IT",
+            "role": "Charmy Pappitson",
+            "person": {
+                "+content": "Emma Grasso",
+                "+@id": "220652"
+            }
+        },
+        {
+            "+@gid": "2749884623",
+            "+@lang": "IT",
+            "role": "Mimosa Vermillion",
+            "person": {
+                "+content": "Anna Laviola",
+                "+@id": "220653"
+            }
+        },
+        {
+            "+@gid": "3283319336",
+            "+@lang": "IT",
+            "role": "Rill Bolsmortier",
+            "person": {
+                "+content": "Gabriele Palumbo",
+                "+@id": "236263"
+            }
+        },
+        {
+            "+@gid": "2162062093",
+            "+@lang": "IT",
+            "role": "Gordon Agrippa",
+            "person": {
+                "+content": "Gianluca Chiaradia",
+                "+@id": "240007"
+            }
+        },
+        {
+            "+@gid": "2227493229",
+            "+@lang": "IT",
+            "role": "Nozel Silva",
+            "person": {
+                "+content": "Stefano Annunziato",
+                "+@id": "254511"
             }
         },
         {
@@ -835,6 +1085,15 @@
             }
         },
         {
+            "+@gid": "824146960",
+            "+@lang": "JA",
+            "role": "Gaja",
+            "person": {
+                "+content": "Ryōtarō Okiayu",
+                "+@id": "718"
+            }
+        },
+        {
             "+@gid": "1673877884",
             "+@lang": "JA",
             "role": "Fuegoleon Vermillion",
@@ -859,6 +1118,15 @@
             "person": {
                 "+content": "Daisuke Namikawa",
                 "+@id": "1289"
+            }
+        },
+        {
+            "+@gid": "2289910766",
+            "+@lang": "JA",
+            "role": "Undine",
+            "person": {
+                "+content": "Kana Ueda",
+                "+@id": "1568"
             }
         },
         {
@@ -1105,6 +1373,15 @@
             }
         },
         {
+            "+@gid": "1996355734",
+            "+@lang": "JA",
+            "role": "Loropechika",
+            "person": {
+                "+content": "Yū Serizawa",
+                "+@id": "118002"
+            }
+        },
+        {
             "+@gid": "99371152",
             "+@lang": "JA",
             "role": "Noelle Silva",
@@ -1141,6 +1418,15 @@
             }
         },
         {
+            "+@gid": "2191351432",
+            "+@lang": "JA",
+            "role": "Megicula",
+            "person": {
+                "+content": "Nozomi",
+                "+@id": "260409"
+            }
+        },
+        {
             "+@gid": "3795535149",
             "+@lang": "JA",
             "role": "Sekke Bronzazza",
@@ -1159,6 +1445,6 @@
         }
     },
     "+@date-added": "2025-07-05T22:50:18Z",
-    "+@date-last-modified-at": "2026-10-31T20:00:15Z",
-    "+@date-last-updated-at": "2026-10-31T20:00:15Z"
+    "+@date-last-modified-at": "2026-12-01T02:12:36Z",
+    "+@date-last-updated-at": "2026-12-01T02:12:36Z"
 }
