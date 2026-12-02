@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "MARRIAGETOXIN",
     "+@precision": "TV 2",
-    "+@generated-on": "2026-11-02T18:24:40Z",
+    "+@generated-on": "2026-12-02T21:38:29Z",
     "related-prev": {
         "+@rel": "sequel of",
         "+@id": "37882"
@@ -68,9 +68,24 @@
             "+@type": "Themes"
         },
         {
-            "+content": "2027-01",
+            "+content": "Hikaru Gero, heir to one of the Five Great Families of Poison Masters, has spent his life as an assassin with little understanding of romance. When his family demands that his sister produce an heir to preserve their bloodline, Hikaru resolves to protect her from the forced arrangement. Turning to Mei Kinosaki , a brilliant marriage swindler who becomes the target of his latest job for help, he embarks on an unusual mission to find a bride.",
+            "+@gid": "1572647296",
+            "+@type": "Plot Summary"
+        },
+        {
+            "+content": "2027-01-05",
             "+@gid": "1347765280",
             "+@type": "Vintage"
+        },
+        {
+            "+content": "\"Love Promotion (feat. Eve)\" (ラブプロモーション [feat. Eve]) by muque",
+            "+@gid": "2237480855",
+            "+@type": "Opening Theme"
+        },
+        {
+            "+content": "\"GEL\" by NAQT VANE",
+            "+@gid": "1396088042",
+            "+@type": "Ending Theme"
         },
         {
             "+content": "TVアニメ『マリッジトキシン』オフィシャルサイト",
@@ -87,11 +102,18 @@
             "+@href": "https://www.marriagetoxin-anime.com/en/index.html"
         }
     ],
-    "news": {
-        "+content": "<cite>Marriage Toxin</cite> TV Anime's 2nd Season Reveals Promo Video, Key Visual",
-        "+@datetime": "2026-09-08T01:00:00Z",
-        "+@href": "https://www.animenewsnetwork.com:/news/2026-09-07/marriage-toxin-tv-anime-2nd-season-reveals-promo-video-key-visual/.241487"
-    },
+    "news": [
+        {
+            "+content": "<cite>Marriage Toxin</cite> TV Anime's 2nd Season Reveals Promo Video, Key Visual",
+            "+@datetime": "2026-09-08T01:00:00Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-09-07/marriage-toxin-tv-anime-2nd-season-reveals-promo-video-key-visual/.241487"
+        },
+        {
+            "+content": "<cite>Marriage Toxin</cite> Season 2's Main Video Unveils More Cast, Theme Songs, January 5 Debut",
+            "+@datetime": "2026-12-01T15:34:13Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-01/marriage-toxin-season-2-main-video-unveils-more-cast-theme-songs-january-5-debut/.244368"
+        }
+    ],
     "staff": [
         {
             "+@gid": "2252484372",
@@ -190,11 +212,11 @@
             }
         },
         {
-            "+@gid": "1580568012",
+            "+@gid": "1668284843",
             "task": "Cgi Director",
             "person": {
-                "+content": "Taiki Nagashima",
-                "+@id": "291838"
+                "+content": "Rui Yamauchi",
+                "+@id": "233653"
             }
         },
         {
@@ -208,6 +230,33 @@
     ],
     "cast": [
         {
+            "+@gid": "2412372284",
+            "+@lang": "JA",
+            "role": "Haibe Kurokawa",
+            "person": {
+                "+content": "Takehito Koyasu",
+                "+@id": "662"
+            }
+        },
+        {
+            "+@gid": "2320890102",
+            "+@lang": "JA",
+            "role": "Kazuma Kannawa",
+            "person": {
+                "+content": "Katsuyuki Konishi",
+                "+@id": "780"
+            }
+        },
+        {
+            "+@gid": "1955793057",
+            "+@lang": "JA",
+            "role": "Shizuku Ushio",
+            "person": {
+                "+content": "Mariya Ise",
+                "+@id": "46112"
+            }
+        },
+        {
             "+@gid": "2420464445",
             "+@lang": "JA",
             "role": "Mei Kinosaki",
@@ -217,12 +266,75 @@
             }
         },
         {
+            "+@gid": "3239512342",
+            "+@lang": "JA",
+            "role": "Teruaki Gero",
+            "person": {
+                "+content": "Yūto Uemura",
+                "+@id": "91688"
+            }
+        },
+        {
+            "+@gid": "1413834206",
+            "+@lang": "JA",
+            "role": "Akari Gero",
+            "person": {
+                "+content": "Haruka Shiraishi",
+                "+@id": "104544"
+            }
+        },
+        {
             "+@gid": "1685270304",
             "+@lang": "JA",
             "role": "Hikaru Gero",
             "person": {
                 "+content": "Haruki Ishiya",
                 "+@id": "124503"
+            }
+        },
+        {
+            "+@gid": "190727207",
+            "+@lang": "JA",
+            "role": "Leo Beppu",
+            "person": {
+                "+content": "Masaya Fukunishi",
+                "+@id": "168276"
+            }
+        },
+        {
+            "+@gid": "2048340357",
+            "+@lang": "JA",
+            "role": "Chinatsu Akakura",
+            "person": {
+                "+content": "Sayumi Suzushiro",
+                "+@id": "170536"
+            }
+        },
+        {
+            "+@gid": "3294479801",
+            "+@lang": "JA",
+            "role": "Reiji Sakazuki",
+            "person": {
+                "+content": "Kazuki Ura",
+                "+@id": "172811"
+            }
+        },
+        {
+            "+@gid": "2980931867",
+            "+@lang": "JA",
+            "role": "Makoto Himi",
+            "person": {
+                "+content": "Hitomi Sekine",
+                "+@id": "180008"
+            }
+        },
+        {
+            "+@gid": "2379703711",
+            "+@lang": "JA",
+            "role": "Erina Zaō",
+            "person": {
+                "+content": "Riko Akechi",
+                "+@id": "270655"
             }
         }
     ],
@@ -235,5 +347,6 @@
         }
     },
     "+@date-added": "2026-06-30T20:13:35Z",
-    "+@date-last-updated-at": "2026-11-02T18:24:42Z"
+    "+@date-last-modified-at": "2026-12-02T21:38:32Z",
+    "+@date-last-updated-at": "2026-12-02T21:38:32Z"
 }

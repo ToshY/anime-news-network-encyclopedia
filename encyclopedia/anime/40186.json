@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "LONA",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-02T18:24:41Z",
+    "+@generated-on": "2026-12-02T21:38:30Z",
     "info": [
         {
             "+@gid": "490319548",
@@ -57,11 +57,18 @@
             "+@href": "https://lona-animation.com/en/"
         }
     ],
-    "news": {
-        "+content": "Wit Studio Reveals <cite>LONA</cite> Original TV Anime by Director Takashi Katagiri Slated for Spring 2027 Debut",
-        "+@datetime": "2026-06-28T07:54:08Z",
-        "+@href": "https://www.animenewsnetwork.com:/news/2026-06-28/wit-studio-reveals-lona-original-tv-anime-by-director-takashi-katagiri-slated-for-spring-2027-debut/.239047"
-    },
+    "news": [
+        {
+            "+content": "Wit Studio Reveals <cite>LONA</cite> Original TV Anime by Director Takashi Katagiri Slated for Spring 2027 Debut",
+            "+@datetime": "2026-06-28T07:54:08Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-06-28/wit-studio-reveals-lona-original-tv-anime-by-director-takashi-katagiri-slated-for-spring-2027-debut/.239047"
+        },
+        {
+            "+content": "Wit Studio's Original TV Anime <cite>LONA</cite> Reveals 7 More Cast Members, Confirms April 2027 Debut",
+            "+@datetime": "2026-11-28T10:30:00Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-28/wit-studio-original-tv-anime-lona-reveals-7-more-cast-members-confirms-april-2027-debut/.244266"
+        }
+    ],
     "staff": [
         {
             "+@gid": "2105853776",
@@ -178,12 +185,66 @@
     ],
     "cast": [
         {
+            "+@gid": "3690777066",
+            "+@lang": "JA",
+            "role": "Yamabuki",
+            "person": {
+                "+content": "Hirofumi Nojima",
+                "+@id": "3173"
+            }
+        },
+        {
+            "+@gid": "3304816846",
+            "+@lang": "JA",
+            "role": "Kujii",
+            "person": {
+                "+content": "Hiroki Yasumoto",
+                "+@id": "30785"
+            }
+        },
+        {
+            "+@gid": "2468306498",
+            "+@lang": "JA",
+            "role": "Ginnezu",
+            "person": {
+                "+content": "Junichi Suwabe",
+                "+@id": "48696"
+            }
+        },
+        {
             "+@gid": "899728871",
             "+@lang": "JA",
             "role": "Ao",
             "person": {
                 "+content": "Minako Kotobuki",
                 "+@id": "65512"
+            }
+        },
+        {
+            "+@gid": "2968521374",
+            "+@lang": "JA",
+            "role": "Negishi",
+            "person": {
+                "+content": "Chō",
+                "+@id": "68750"
+            }
+        },
+        {
+            "+@gid": "855677608",
+            "+@lang": "JA",
+            "role": "Takamiya",
+            "person": {
+                "+content": "Yumi Uchiyama",
+                "+@id": "96014"
+            }
+        },
+        {
+            "+@gid": "1869276213",
+            "+@lang": "JA",
+            "role": "Kurume",
+            "person": {
+                "+content": "Shōya Chiba",
+                "+@id": "97379"
             }
         },
         {
@@ -203,6 +264,15 @@
                 "+content": "Fūka Izumi",
                 "+@id": "201580"
             }
+        },
+        {
+            "+@gid": "202224276",
+            "+@lang": "JA",
+            "role": "Beifuji",
+            "person": {
+                "+content": "Asaki Yuikawa",
+                "+@id": "237718"
+            }
         }
     ],
     "credit": {
@@ -214,5 +284,6 @@
         }
     },
     "+@date-added": "2026-06-28T04:39:53Z",
-    "+@date-last-updated-at": "2026-11-02T18:24:42Z"
+    "+@date-last-modified-at": "2026-12-02T21:38:32Z",
+    "+@date-last-updated-at": "2026-12-02T21:38:32Z"
 }

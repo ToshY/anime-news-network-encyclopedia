@@ -4,7 +4,7 @@
     "+@type": "movie",
     "+@name": "Sonic the Hedgehog: Memories and Beyond",
     "+@precision": "movie",
-    "+@generated-on": "2026-11-02T18:24:39Z",
+    "+@generated-on": "2026-12-02T21:38:29Z",
     "related-prev": {
         "+@rel": "related to",
         "+@id": "221"
@@ -13,24 +13,24 @@
         {
             "+@gid": "2550674537",
             "+@type": "Picture",
-            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40269-2550674537.1785036786.jpg",
+            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40269-2550674537.1794546394.jpg",
             "+@width": "200",
             "+@height": "112",
             "img": [
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40269-2550674537.1785036786.jpg",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40269-2550674537.1794546394.jpg",
                     "+@width": "200",
                     "+@height": "112"
                 },
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A40269-2550674537.1785036786.jpg",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A40269-2550674537.1794546394.jpg",
                     "+@width": "500",
                     "+@height": "281"
                 },
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/images/encyc/A40269-2550674537.1785036786.jpg",
-                    "+@width": "1257",
-                    "+@height": "707"
+                    "+@src": "https://cdn.animenewsnetwork.com/images/encyc/A40269-2550674537.1794546394.jpg",
+                    "+@width": "1769",
+                    "+@height": "995"
                 }
             ]
         },
@@ -41,9 +41,26 @@
             "+@lang": "EN"
         },
         {
+            "+content": "Sonic The Hedgehog: Memories and Beyond ～記憶の未来(さき)へ～",
+            "+@gid": "2061941438",
+            "+@type": "Alternative title",
+            "+@lang": "JA"
+        },
+        {
+            "+content": "Sonic The Hedgehog: Memories and Beyond Kioku no Saki e",
+            "+@gid": "1729277319",
+            "+@type": "Alternative title",
+            "+@lang": "JA"
+        },
+        {
             "+content": "action",
             "+@gid": "3825650965",
             "+@type": "Genres"
+        },
+        {
+            "+content": "AA",
+            "+@gid": "2308280870",
+            "+@type": "Objectionable content"
         },
         {
             "+content": "2026-11-12",
@@ -55,6 +72,10 @@
             "+@type": "Premiere date"
         }
     ],
+    "ratings": {
+        "+@nb_votes": "1",
+        "+@weighted_score": "7"
+    },
     "news": [
         {
             "+content": "<cite>Sonic the Hedgehog: Memories and Beyond</cite> Short Animated Film Revealed in Sneak Peek Video",
@@ -65,9 +86,22 @@
             "+content": "<cite>Sonic Racing CrossWorlds</cite> Game Reveals Year 2 Roadmap; <cite>Sonic the Hedgehog: Memories and Beyond</cite> Short Film Reveals Debut Date",
             "+@datetime": "2026-10-12T10:10:32Z",
             "+@href": "https://www.animenewsnetwork.com:/news/2026-10-12/sonic-racing-crossworlds-game-reveals-year-2-roadmap-sonic-the-hedgehog-memories-and-beyond-short-/.242689"
+        },
+        {
+            "+content": "Sega Streams <cite>Sonic the Hedgehog: Memories and Beyond</cite> Short Animated Film on YouTube",
+            "+@datetime": "2026-11-12T20:00:00Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-12/sega-streams-sonic-the-hedgehog-memories-and-beyond-short-animated-film-on-youtube/.243768"
         }
     ],
     "staff": [
+        {
+            "+@gid": "3018242394",
+            "task": "Story",
+            "person": {
+                "+content": "Takashi Iizuka",
+                "+@id": "186540"
+            }
+        },
         {
             "+@gid": "2166630592",
             "task": "Original creator",
@@ -91,9 +125,153 @@
                 "+content": "Hirokazu Yasuhara",
                 "+@id": "211406"
             }
+        },
+        {
+            "+@gid": "3500236888",
+            "task": "Art Director",
+            "person": {
+                "+content": "Hiroshi Nishiyama",
+                "+@id": "199695"
+            }
+        },
+        {
+            "+@gid": "642038306",
+            "task": "Executive producer",
+            "person": {
+                "+content": "Yukio Kusumoto",
+                "+@id": "6149"
+            }
+        }
+    ],
+    "cast": [
+        {
+            "+@gid": "3726165201",
+            "+@lang": "EN",
+            "role": "Amy",
+            "person": {
+                "+content": "Cindy Robinson",
+                "+@id": "2532"
+            }
+        },
+        {
+            "+@gid": "1545835361",
+            "+@lang": "EN",
+            "role": "Eggman",
+            "person": {
+                "+content": "Mike Pollock",
+                "+@id": "2551"
+            }
+        },
+        {
+            "+@gid": "3559930434",
+            "+@lang": "EN",
+            "role": "Shadow",
+            "person": {
+                "+content": "Kirk Thornton",
+                "+@id": "3032"
+            }
+        },
+        {
+            "+@gid": "1788154408",
+            "+@lang": "EN",
+            "role": "Rouge",
+            "person": {
+                "+content": "Karen Strassman",
+                "+@id": "7109"
+            }
+        },
+        {
+            "+@gid": "2813681032",
+            "+@lang": "EN",
+            "role": "Tails",
+            "person": {
+                "+content": "Colleen O'Shaughnessy",
+                "+@id": "13098"
+            }
+        },
+        {
+            "+@gid": "1608844380",
+            "+@lang": "EN",
+            "role": "Sonic",
+            "person": {
+                "+content": "Roger Craig Smith",
+                "+@id": "66006"
+            }
+        },
+        {
+            "+@gid": "1125302954",
+            "+@lang": "EN",
+            "role": "Knuckles",
+            "person": {
+                "+content": "Dave B. Mitchell",
+                "+@id": "135643"
+            }
+        },
+        {
+            "+@gid": "2115844947",
+            "+@lang": "JA",
+            "role": "Knuckles",
+            "person": {
+                "+content": "Nobutoshi Canna",
+                "+@id": "1070"
+            }
+        },
+        {
+            "+@gid": "2524238385",
+            "+@lang": "JA",
+            "role": "Sonic",
+            "person": {
+                "+content": "Junichi Kanemaru",
+                "+@id": "4404"
+            }
+        },
+        {
+            "+@gid": "1350224438",
+            "+@lang": "JA",
+            "role": "Amy",
+            "person": {
+                "+content": "Taeko Kawata",
+                "+@id": "5267"
+            }
+        },
+        {
+            "+@gid": "2495852153",
+            "+@lang": "JA",
+            "role": "Tails",
+            "person": {
+                "+content": "Ryō Hirohashi",
+                "+@id": "8851"
+            }
+        },
+        {
+            "+@gid": "3264560019",
+            "+@lang": "JA",
+            "role": "Rouge",
+            "person": {
+                "+content": "Rumi Ochiai",
+                "+@id": "11188"
+            }
+        },
+        {
+            "+@gid": "2185824102",
+            "+@lang": "JA",
+            "role": "Shadow",
+            "person": {
+                "+content": "Kōji Yusa",
+                "+@id": "51073"
+            }
+        },
+        {
+            "+@gid": "1081139549",
+            "+@lang": "JA",
+            "role": "Eggman",
+            "person": {
+                "+content": "Kōtarō Nakamura",
+                "+@id": "67469"
+            }
         }
     ],
     "+@date-added": "2026-07-04T02:08:27Z",
-    "+@date-last-modified-at": "2026-11-02T18:24:42Z",
-    "+@date-last-updated-at": "2026-11-02T18:24:42Z"
+    "+@date-last-modified-at": "2026-12-02T21:38:32Z",
+    "+@date-last-updated-at": "2026-12-02T21:38:32Z"
 }
