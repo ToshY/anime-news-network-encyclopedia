@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "World's Strongest Witch",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-03T18:46:24Z",
+    "+@generated-on": "2026-12-04T13:53:33Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "39354"
@@ -53,9 +53,39 @@
             "+@lang": "JA"
         },
         {
+            "+content": "adventure",
+            "+@gid": "2341100169",
+            "+@type": "Genres"
+        },
+        {
+            "+content": "comedy",
+            "+@gid": "1069451914",
+            "+@type": "Genres"
+        },
+        {
             "+content": "fantasy",
             "+@gid": "1910870518",
             "+@type": "Genres"
+        },
+        {
+            "+content": "slice of life",
+            "+@gid": "3199193236",
+            "+@type": "Genres"
+        },
+        {
+            "+content": "monsters",
+            "+@gid": "2678031137",
+            "+@type": "Themes"
+        },
+        {
+            "+content": "superpowers",
+            "+@gid": "1617239177",
+            "+@type": "Themes"
+        },
+        {
+            "+content": "TA",
+            "+@gid": "1161975084",
+            "+@type": "Objectionable content"
         },
         {
             "+content": "When Lorna manifests a completely useless ability, she's labeled an embarrassment to her family and kicked out of the house. With no money or food, she's about to hit rock bottom. But then, she figures out how to use her supposedly worthless SSS-Rank skill, \"Internet.\" This cheat-level talent gives her the know-how to gather an unlimited amount of valuable items and easily acquire rare equipment. Armed with godlike knowledge, Lorna's free to do anything she wants. If only she could figure out what \"lmfao\" means...",
@@ -96,8 +126,8 @@
         }
     ],
     "ratings": {
-        "+@nb_votes": "4",
-        "+@weighted_score": "6.1138"
+        "+@nb_votes": "5",
+        "+@weighted_score": "6.7205"
     },
     "episode": [
         {
@@ -129,6 +159,46 @@
             "title": {
                 "+content": "I Tried Stopping Someone's Ambition!",
                 "+@gid": "2712507163",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "5",
+            "title": {
+                "+content": "I Tried Quitting Being a Savior!",
+                "+@gid": "2909509588",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "6",
+            "title": {
+                "+content": "I Tried Becoming a God!",
+                "+@gid": "1279588119",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "7",
+            "title": {
+                "+content": "I Tried Making a Secret Weapon!",
+                "+@gid": "1303299537",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "8",
+            "title": {
+                "+content": "I Tried Teleporting!",
+                "+@gid": "3551616188",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "9",
+            "title": {
+                "+content": "I Tried Entering the Underwater Kingdom!",
+                "+@gid": "1934488088",
                 "+@lang": "EN"
             }
         }
@@ -173,6 +243,11 @@
             "+content": "<cite>The World's Strongest Witch</cite> Anime Casts Yukana, Azusa Tadokoro",
             "+@datetime": "2026-10-26T14:16:56Z",
             "+@href": "https://www.animenewsnetwork.com:/news/2026-10-26/the-world-strongest-witch-anime-casts-yukana-azusa-tadokoro/.243196"
+        },
+        {
+            "+content": "<i>The World's Strongest Witch</i> Anime Casts Minami Takahashi",
+            "+@datetime": "2026-11-30T03:34:44Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-29/the-world-strongest-witch-anime-casts-minami-takahashi/.244311"
         }
     ],
     "staff": [
@@ -267,6 +342,15 @@
     ],
     "cast": [
         {
+            "+@gid": "3931742836",
+            "+@lang": "EN",
+            "role": "Aries Tèa Bluemoon",
+            "person": {
+                "+content": "Alexis Tipton",
+                "+@id": "77434"
+            }
+        },
+        {
             "+@gid": "1993646060",
             "+@lang": "EN",
             "role": "Lorna Hermit",
@@ -294,12 +378,30 @@
             }
         },
         {
+            "+@gid": "1746535111",
+            "+@lang": "EN",
+            "role": "Erna",
+            "person": {
+                "+content": "Celeste Perez",
+                "+@id": "203685"
+            }
+        },
+        {
             "+@gid": "1690105811",
             "+@lang": "EN",
             "role": "Reinhardt Highwind",
             "person": {
                 "+content": "Mauricio Ortiz-Segura",
                 "+@id": "244000"
+            }
+        },
+        {
+            "+@gid": "3233953643",
+            "+@lang": "EN",
+            "role": "Zariche",
+            "person": {
+                "+content": "Ezra Vervin",
+                "+@id": "249332"
             }
         },
         {
@@ -403,6 +505,6 @@
         }
     ],
     "+@date-added": "2026-05-01T01:52:34Z",
-    "+@date-last-modified-at": "2026-11-03T19:30:31Z",
-    "+@date-last-updated-at": "2026-11-03T19:30:31Z"
+    "+@date-last-modified-at": "2026-12-04T13:53:38Z",
+    "+@date-last-updated-at": "2026-12-04T13:53:38Z"
 }
