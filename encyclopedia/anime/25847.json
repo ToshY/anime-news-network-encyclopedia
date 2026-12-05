@@ -4,15 +4,21 @@
     "+@type": "TV",
     "+@name": "Trigun Stampede",
     "+@precision": "TV",
-    "+@generated-on": "2026-10-24T22:30:23Z",
+    "+@generated-on": "2026-12-05T07:14:31Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "31"
     },
-    "related-next": {
-        "+@id": "32872",
-        "+@rel": "sequel"
-    },
+    "related-next": [
+        {
+            "+@id": "32872",
+            "+@rel": "sequel"
+        },
+        {
+            "+@id": "40845",
+            "+@rel": "related"
+        }
+    ],
     "info": [
         {
             "+@gid": "741535225",
@@ -162,9 +168,9 @@
         }
     ],
     "ratings": {
-        "+@nb_votes": "407",
-        "+@weighted_score": "7.5138",
-        "+@bayesian_score": "7.51251"
+        "+@nb_votes": "408",
+        "+@weighted_score": "7.5078",
+        "+@bayesian_score": "7.50668"
     },
     "episode": [
         {
@@ -338,6 +344,11 @@
             "+content": "<cite>Trigun Stampede</cite> 'Final Phase' Anime Reveals <cite>Trigun Stargaze</cite> Title",
             "+@datetime": "2024-07-05T00:00:39Z",
             "+@href": "https://www.animenewsnetwork.com:/news/2024-07-04/trigun-stampede-final-phase-anime-reveals-trigun-stargaze-title/.212862"
+        },
+        {
+            "+content": "<cite>Trigun</cite> Anime Gets New Novel This Winter",
+            "+@datetime": "2026-11-02T22:30:00Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-02/trigun-anime-gets-new-novel-this-winter/.243456"
         }
     ],
     "staff": [
@@ -1118,6 +1129,6 @@
         }
     ],
     "+@date-added": "2022-06-16T23:14:07Z",
-    "+@date-last-modified-at": "2026-10-24T22:30:28Z",
-    "+@date-last-updated-at": "2026-10-24T22:30:28Z"
+    "+@date-last-modified-at": "2026-12-05T07:52:08Z",
+    "+@date-last-updated-at": "2026-12-05T07:52:08Z"
 }

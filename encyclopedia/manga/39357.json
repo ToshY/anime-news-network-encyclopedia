@@ -2,13 +2,19 @@
     "+@id": "39357",
     "+@gid": "2119845636",
     "+@type": "manga",
-    "+@name": "Sono Mono. Nochi ni...",
+    "+@name": "One. Later On...",
     "+@precision": "manga 2017",
-    "+@generated-on": "2026-11-03T19:31:14Z",
-    "related-prev": {
-        "+@rel": "serialized in",
-        "+@id": "20233"
-    },
+    "+@generated-on": "2026-12-05T07:52:00Z",
+    "related-prev": [
+        {
+            "+@rel": "serialized in",
+            "+@id": "20233"
+        },
+        {
+            "+@rel": "adapted from",
+            "+@id": "41243"
+        }
+    ],
     "info": [
         {
             "+@gid": "2422801348",
@@ -35,9 +41,15 @@
             ]
         },
         {
+            "+content": "The One. Later On...",
+            "+@gid": "2616622558",
+            "+@type": "Main title",
+            "+@lang": "EN"
+        },
+        {
             "+content": "Sono Mono. Nochi ni...",
             "+@gid": "1131204334",
-            "+@type": "Main title",
+            "+@type": "Alternative title",
             "+@lang": "JA"
         },
         {
@@ -111,5 +123,6 @@
         }
     ],
     "+@date-added": "2026-05-01T05:31:00Z",
-    "+@date-last-updated-at": "2026-11-03T19:31:15Z"
+    "+@date-last-modified-at": "2026-12-05T07:52:01Z",
+    "+@date-last-updated-at": "2026-12-05T07:52:01Z"
 }
