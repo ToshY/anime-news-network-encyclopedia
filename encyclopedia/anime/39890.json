@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Dengeki Daisy",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-06T15:03:32Z",
+    "+@generated-on": "2026-12-06T22:41:46Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "11002"
@@ -42,6 +42,16 @@
             "+@lang": "JA"
         },
         {
+            "+content": "comedy",
+            "+@gid": "2533927732",
+            "+@type": "Genres"
+        },
+        {
+            "+content": "drama",
+            "+@gid": "1541016082",
+            "+@type": "Genres"
+        },
+        {
             "+content": "romance",
             "+@gid": "711602721",
             "+@type": "Genres"
@@ -51,9 +61,19 @@
             "+@type": "Plot Summary"
         },
         {
-            "+content": "2027-01",
+            "+content": "2027-01-09",
             "+@gid": "3248342371",
             "+@type": "Vintage"
+        },
+        {
+            "+content": "\"Blue Daisy\" by Tani Yuuki",
+            "+@gid": "2976214195",
+            "+@type": "Opening Theme"
+        },
+        {
+            "+content": "\"Aikotoba\" (Password) by Leina",
+            "+@gid": "3707429108",
+            "+@type": "Ending Theme"
         },
         {
             "+content": "TVアニメ「電撃デイジー」公式サイト",
@@ -90,6 +110,16 @@
             "+content": "<cite>Dengeki Daisy</cite> TV Anime Reveals January 2027 Debut, Half-Year Run in Main Promo Video",
             "+@datetime": "2026-09-19T03:59:37Z",
             "+@href": "https://www.animenewsnetwork.com:/news/2026-09-18/dengeki-daisy-tv-anime-reveals-january-2027-debut-half-year-run-in-main-promo-video/.241961"
+        },
+        {
+            "+content": "Crunchyroll Screens <cite>The Guy She Was Interested In Wasn't a Guy at All</cite>, <cite>Here U Are</cite>, <cite>Bless</cite> Premieres at Anime Frontier",
+            "+@datetime": "2026-11-11T21:30:00Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-11/crunchyroll-screens-the-guy-she-was-interested-in-wasnt-a-guy-at-all-here-u-are-bless-premieres-at-/.243735"
+        },
+        {
+            "+content": "<cite>Dengeki Daisy</cite> Anime's 2nd Trailer Unveils 4 New Cast, Theme Songs, January 9 Debut",
+            "+@datetime": "2026-11-29T09:20:00Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-29/dengeki-daisy-anime-2nd-trailer-unveils-4-new-cast-theme-songs-january-9-debut/.244290"
         }
     ],
     "staff": [
@@ -201,6 +231,15 @@
             }
         },
         {
+            "+@gid": "1041439906",
+            "+@lang": "JA",
+            "role": "Kazumasa Andō",
+            "person": {
+                "+content": "Rikiya Koyama",
+                "+@id": "8136"
+            }
+        },
+        {
             "+@gid": "2430915762",
             "+@lang": "JA",
             "role": "Riko Onizuka",
@@ -237,6 +276,33 @@
             }
         },
         {
+            "+@gid": "2734106576",
+            "+@lang": "JA",
+            "role": "Rena Ichinose",
+            "person": {
+                "+content": "Sally Amaki",
+                "+@id": "178713"
+            }
+        },
+        {
+            "+@gid": "1900815738",
+            "+@lang": "JA",
+            "role": "Kiyoshi Hasegawa",
+            "person": {
+                "+content": "Hiiro Ishibashi",
+                "+@id": "180706"
+            }
+        },
+        {
+            "+@gid": "1916092939",
+            "+@lang": "JA",
+            "role": "Haruka Sawaguchi",
+            "person": {
+                "+content": "Anna Nagase",
+                "+@id": "196760"
+            }
+        },
+        {
             "+@gid": "1118910276",
             "+@lang": "JA",
             "role": "Masuda",
@@ -255,5 +321,6 @@
         }
     },
     "+@date-added": "2026-06-08T22:19:31Z",
-    "+@date-last-updated-at": "2026-11-06T15:56:55Z"
+    "+@date-last-modified-at": "2026-12-06T22:47:59Z",
+    "+@date-last-updated-at": "2026-12-06T22:47:59Z"
 }

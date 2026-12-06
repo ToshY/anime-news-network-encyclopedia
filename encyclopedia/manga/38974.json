@@ -4,11 +4,17 @@
     "+@type": "manga",
     "+@name": "Meiji Jūzoku Tungsten: Aru Tegami",
     "+@precision": "manga",
-    "+@generated-on": "2026-11-06T15:57:02Z",
-    "related-prev": {
-        "+@rel": "sequel of",
-        "+@id": "38973"
-    },
+    "+@generated-on": "2026-12-06T22:47:53Z",
+    "related-prev": [
+        {
+            "+@rel": "sequel of",
+            "+@id": "38973"
+        },
+        {
+            "+@rel": "serialized in",
+            "+@id": "40950"
+        }
+    ],
     "info": [
         {
             "+@gid": "1293742918",
@@ -71,5 +77,6 @@
         }
     },
     "+@date-added": "2026-04-09T17:38:19Z",
-    "+@date-last-updated-at": "2026-11-06T15:57:06Z"
+    "+@date-last-modified-at": "2026-12-06T22:47:54Z",
+    "+@date-last-updated-at": "2026-12-06T22:47:54Z"
 }
