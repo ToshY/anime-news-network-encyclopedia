@@ -4,7 +4,17 @@
     "+@type": "manga",
     "+@name": "Cigarette and Cherry",
     "+@precision": "manga",
-    "+@generated-on": "2026-11-05T22:01:04Z",
+    "+@generated-on": "2026-12-06T01:42:29Z",
+    "related-prev": [
+        {
+            "+@rel": "serialized in",
+            "+@id": "27577"
+        },
+        {
+            "+@rel": "serialized in",
+            "+@id": "27578"
+        }
+    ],
     "info": [
         {
             "+@gid": "302441869",
@@ -37,8 +47,8 @@
             "+@lang": "EN"
         },
         {
-            "+content": "(シガレット&チェリー",
-            "+@gid": "2245042668",
+            "+content": "シガレット&チェリー",
+            "+@gid": "894068350",
             "+@type": "Alternative title",
             "+@lang": "JA"
         },
@@ -58,8 +68,23 @@
             "+@type": "Plot Summary"
         },
         {
-            "+content": "2017-08-17 (Akita Shoten)",
-            "+@gid": "1345136011",
+            "+content": "11",
+            "+@gid": "3820846590",
+            "+@type": "Number of tankoubon"
+        },
+        {
+            "+content": "2017-08-29 to 2018-07-03 (serialized on Champion Cross)",
+            "+@gid": "1772677847",
+            "+@type": "Vintage"
+        },
+        {
+            "+content": "2018-07-10 to 2020-09-10 (serialized on Manga Cross)",
+            "+@gid": "2381518457",
+            "+@type": "Vintage"
+        },
+        {
+            "+content": "2020-10-20 (epilogue on Manga Cross)",
+            "+@gid": "3686725482",
             "+@type": "Vintage"
         },
         {
@@ -68,6 +93,11 @@
             "+@type": "Vintage"
         }
     ],
+    "news": {
+        "+content": "emaqi Service Adds <cite>Naruto</cite>, <cite>Kaiju No. 8</cite>, <cite>Spy x Family</cite>, 2 More Viz Media Titles; 8 New Exclusive Manga (Updated)",
+        "+@datetime": "2026-11-03T14:00:00Z",
+        "+@href": "https://www.animenewsnetwork.com:/news/2026-11-03/emaqi-service-adds-naruto-kaiju-no-8-spy-x-family-2-more-viz-media-titles-8-new-exclusive-manga/.243412"
+    },
     "staff": {
         "+@gid": "769046576",
         "task": "Story & Art",
@@ -77,5 +107,6 @@
         }
     },
     "+@date-added": "2026-11-04T00:13:49Z",
-    "+@date-last-updated-at": "2026-11-05T22:01:05Z"
+    "+@date-last-modified-at": "2026-12-06T01:42:31Z",
+    "+@date-last-updated-at": "2026-12-06T01:42:31Z"
 }

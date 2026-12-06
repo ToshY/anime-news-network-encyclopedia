@@ -4,7 +4,11 @@
     "+@type": "manga",
     "+@name": "Kung Fu Kung Fool",
     "+@precision": "manga",
-    "+@generated-on": "2026-11-05T22:01:04Z",
+    "+@generated-on": "2026-12-06T01:42:29Z",
+    "related-prev": {
+        "+@rel": "serialized in",
+        "+@id": "20005"
+    },
     "info": [
         {
             "+@gid": "3120474479",
@@ -32,6 +36,12 @@
             "+@lang": "EN"
         },
         {
+            "+content": "カンフー・カンフル",
+            "+@gid": "2266486063",
+            "+@type": "Alternative title",
+            "+@lang": "JA"
+        },
+        {
             "+content": "action",
             "+@gid": "2239983749",
             "+@type": "Genres"
@@ -42,16 +52,49 @@
             "+@type": "Genres"
         },
         {
-            "+content": "Authentic Manga, Born in India. The legendary master thief Goemon—who's been taking the streets by storm—collides with the villainous Whiskers gang over a \"relic\" held by a young monk named Bao. Just when pushed into an absolute corner, a second personality sleeping deep within Goemon awakens, blasting enemies away with an unconscious, powerful kung-fu kick... Where will this wild adventure take this pair of lovable fools. Presented by the Silver Award winner in the \"Wordless Manga Contest\"—which drew 1,126 entries from 104 countries and regions worldwide—comes a non-stop action comedy.",
-            "+@gid": "2094212419",
-            "+@type": "Plot Summary"
-        },
-        {
             "+content": "2026-05-15 (serialized in Japanese KadoComi)",
             "+@gid": "1809522139",
             "+@type": "Vintage"
+        },
+        {
+            "+content": "カンフー・カンフル｜カドコミ (コミックウォーカー)",
+            "+@gid": "203640418",
+            "+@type": "Official website",
+            "+@lang": "JA",
+            "+@href": "https://comic-walker.com/detail/KC_008716_S"
         }
     ],
+    "news": [
+        {
+            "+content": "Indian Manga Duo Launches <cite>Kung Fu Kung Fool</cite> Manga on May 15 (Updated)",
+            "+@datetime": "2026-05-14T10:51:57Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-05-14/indian-manga-duo-launches-kung-fu-kung-fool-manga-on-may-15/.237326"
+        },
+        {
+            "+content": "Indian Manga Duo masterlynx's <cite>Kung Fu Kung Fool</cite> Manga Goes on 1-Month Break",
+            "+@datetime": "2026-10-03T07:01:36Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-10-03/indian-manga-duo-masterlynx-kung-fu-kung-fool-manga-goes-on-1-month-break/.242414"
+        },
+        {
+            "+content": "Kadokawa Launches 'Kadokawa World Manga' English Label on its KadoComi Platform (Updated)",
+            "+@datetime": "2026-10-30T06:54:00Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-10-30/kadokawa-launches-kadokawa-world-manga-english-label-on-its-kadocomi-platform/.243355"
+        },
+        {
+            "+content": "Indian Manga Duo masterlynx's <cite>Kung Fu Kung Fool</cite> Manga Releases in English",
+            "+@datetime": "2026-10-30T13:08:20Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-10-30/indian-manga-duo-masterlynx-kung-fu-kung-fool-manga-releases-in-english/.243364"
+        }
+    ],
+    "staff": {
+        "+@gid": "1568172490",
+        "task": "Story & Art",
+        "person": {
+            "+content": "masterlynx",
+            "+@id": "304122"
+        }
+    },
     "+@date-added": "2026-11-04T01:01:08Z",
-    "+@date-last-updated-at": "2026-11-05T22:01:05Z"
+    "+@date-last-modified-at": "2026-12-06T01:42:31Z",
+    "+@date-last-updated-at": "2026-12-06T01:42:31Z"
 }

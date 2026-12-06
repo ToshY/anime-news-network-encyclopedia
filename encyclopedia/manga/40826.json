@@ -4,7 +4,11 @@
     "+@type": "manga",
     "+@name": "Spica and Voice of Books",
     "+@precision": "manga",
-    "+@generated-on": "2026-11-05T22:01:03Z",
+    "+@generated-on": "2026-12-06T01:42:29Z",
+    "related-prev": {
+        "+@rel": "serialized in",
+        "+@id": "20005"
+    },
     "info": [
         {
             "+@gid": "1424156339",
@@ -37,6 +41,18 @@
             "+@lang": "EN"
         },
         {
+            "+content": "Hongiki no Spica",
+            "+@gid": "3508274285",
+            "+@type": "Alternative title",
+            "+@lang": "JA"
+        },
+        {
+            "+content": "本聴きのスピカ",
+            "+@gid": "2238127896",
+            "+@type": "Alternative title",
+            "+@lang": "JA"
+        },
+        {
             "+content": "This is Tablo—a city where everything about books gathers. Spica, an elf girl who arrives longing to become a bookbinder, begs the young master craftsman, Leathac, to take her in. Though Leathac coldly dismisses her for being \"unable to read,\" he soon finds himself captivated by her wondrous charm: her ability to \"hear the voices of books.\" And so, he decides to accept her as his apprentice. Between the innocent, deeply sensitive Spica, and the brilliant but blunt artisan Leathac, the story of these two begins now—.",
             "+@gid": "1677803159",
             "+@type": "Plot Summary"
@@ -45,8 +61,29 @@
             "+content": "2026-02-27 (serialized in Japanese KadoComi)",
             "+@gid": "2844096751",
             "+@type": "Vintage"
+        },
+        {
+            "+content": "本聴きのスピカ｜カドコミ (コミックウォーカー)",
+            "+@gid": "315487075",
+            "+@type": "Official website",
+            "+@lang": "JA",
+            "+@href": "https://comic-walker.com/detail/KC_008421_S"
         }
     ],
+    "news": {
+        "+content": "Kadokawa Launches 'Kadokawa World Manga' English Label on its KadoComi Platform (Updated)",
+        "+@datetime": "2026-10-30T06:54:00Z",
+        "+@href": "https://www.animenewsnetwork.com:/news/2026-10-30/kadokawa-launches-kadokawa-world-manga-english-label-on-its-kadocomi-platform/.243355"
+    },
+    "staff": {
+        "+@gid": "1581399223",
+        "task": "Story & Art",
+        "person": {
+            "+content": "Kimiko Ueno",
+            "+@id": "304123"
+        }
+    },
     "+@date-added": "2026-11-04T01:28:06Z",
-    "+@date-last-updated-at": "2026-11-05T22:01:05Z"
+    "+@date-last-modified-at": "2026-12-06T01:42:31Z",
+    "+@date-last-updated-at": "2026-12-06T01:42:31Z"
 }
