@@ -4,7 +4,11 @@
     "+@type": "movie",
     "+@name": "Witch on the Holy Night",
     "+@precision": "movie",
-    "+@generated-on": "2026-10-26T15:13:08Z",
+    "+@generated-on": "2026-12-07T08:19:22Z",
+    "related-next": {
+        "+@id": "40820",
+        "+@rel": "related"
+    },
     "info": [
         {
             "+@gid": "679787861",
@@ -68,6 +72,13 @@
             "+@type": "Premiere date"
         },
         {
+            "+content": "Witch on the Holy Night Official Website | Only in Theatres January 29",
+            "+@gid": "3449999929",
+            "+@type": "Official website",
+            "+@lang": "EN",
+            "+@href": "https://mahoyo-movie-en.com/"
+        },
+        {
             "+content": "『魔法使いの夜』公式サイト",
             "+@gid": "2730228371",
             "+@type": "Official website",
@@ -75,6 +86,10 @@
             "+@href": "https://mahoyo-movie.com/"
         }
     ],
+    "review": {
+        "+content": "<cite>Witch on the Holy Night</cite> Anime Film Review",
+        "+@href": "https://www.animenewsnetwork.com/review/witch-on-the-holy-night-anime-film/.244009"
+    },
     "news": [
         {
             "+content": "Type-Moon's <i>Mahōtsukai no Yoru</i> Game Gets Anime Film by ufotable (Updated)",
@@ -125,6 +140,36 @@
             "+content": "<cite>Witch on the Holy Night</cite> Film's Final Trailer Unveils Staff, Theme Song",
             "+@datetime": "2026-09-30T12:13:50Z",
             "+@href": "https://www.animenewsnetwork.com:/news/2026-09-30/witch-on-the-holy-night-film-final-trailer-unveils-staff-theme-song/.242342"
+        },
+        {
+            "+content": "<cite>Witch on the Holy Night</cite> Film's Trailer Previews supercell's Theme Song",
+            "+@datetime": "2026-10-27T15:00:00Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-10-27/witch-on-the-holy-night-film-trailer-previews-supercell-theme-song/.243248"
+        },
+        {
+            "+content": "<cite>Witch on the Holy Night</cite> Film Gets Manga Adaptation (Updated)",
+            "+@datetime": "2026-11-04T00:56:45Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-03/witch-on-the-holy-night-film-gets-manga-adaptation/.243494"
+        },
+        {
+            "+content": "<i>Witch on the Holy Night</i> Film Expands 981 Shots for ScreenX Release",
+            "+@datetime": "2026-11-22T15:02:44Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-22/witch-on-the-holy-night-film-expands-981-shots-for-screenx-release/.244092"
+        },
+        {
+            "+content": "<cite>Witch on the Holy Night</cite> Anime Film's Sequel Confrmed",
+            "+@datetime": "2026-11-24T08:31:48Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-24/witch-on-the-holy-night-anime-film-sequel-confrmed/.244151"
+        },
+        {
+            "+content": "1st <cite>Witch on the Holy Night</cite> Film Opens at #2",
+            "+@datetime": "2026-11-26T07:21:25Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-26/1st-witch-on-the-holy-night-film-opens-at-no.2/.244181"
+        },
+        {
+            "+content": "Live-Action <cite>Wandance</cite> Film Opens at #6, <cite>Takopi's Original Sin</cite> Compilation Film at #8 in Japan",
+            "+@datetime": "2026-12-03T05:35:52Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-03/live-action-wandance-film-opens-at-no.6-takopi-original-sin-compilation-film-at-no.8-in-japan/.244335"
         }
     ],
     "staff": [
@@ -142,6 +187,142 @@
             "person": {
                 "+content": "Masaru Takeuchi",
                 "+@id": "91778"
+            }
+        },
+        {
+            "+@gid": "2298256200",
+            "task": "Script",
+            "person": {
+                "+content": "Hikaru Kondo",
+                "+@id": "8835"
+            }
+        },
+        {
+            "+@gid": "2996357160",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Hikaru Kondo",
+                "+@id": "8835"
+            }
+        },
+        {
+            "+@gid": "1951411686",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Kei Tsunematsu",
+                "+@id": "54288"
+            }
+        },
+        {
+            "+@gid": "2448434972",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Masaru Takeuchi",
+                "+@id": "119665"
+            }
+        },
+        {
+            "+@gid": "758867281",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Takahiro Miura",
+                "+@id": "135660"
+            }
+        },
+        {
+            "+@gid": "2258253175",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Keigo Takenaka",
+                "+@id": "149328"
+            }
+        },
+        {
+            "+@gid": "1396825288",
+            "task": "Unit Director",
+            "person": {
+                "+content": "Akihiko Uda",
+                "+@id": "1809"
+            }
+        },
+        {
+            "+@gid": "1796323904",
+            "task": "Unit Director",
+            "person": {
+                "+content": "Hideki Hosokawa",
+                "+@id": "6690"
+            }
+        },
+        {
+            "+@gid": "1661323966",
+            "task": "Unit Director",
+            "person": {
+                "+content": "Kei Tsunematsu",
+                "+@id": "54288"
+            }
+        },
+        {
+            "+@gid": "3729987662",
+            "task": "Unit Director",
+            "person": {
+                "+content": "Masato Saitō",
+                "+@id": "76876"
+            }
+        },
+        {
+            "+@gid": "2881675632",
+            "task": "Unit Director",
+            "person": {
+                "+content": "Takashi Suhara",
+                "+@id": "84833"
+            }
+        },
+        {
+            "+@gid": "1588007221",
+            "task": "Unit Director",
+            "person": {
+                "+content": "Tetsuto Satō",
+                "+@id": "104438"
+            }
+        },
+        {
+            "+@gid": "2954125533",
+            "task": "Unit Director",
+            "person": {
+                "+content": "Shinya Shimomura",
+                "+@id": "106122"
+            }
+        },
+        {
+            "+@gid": "2604219893",
+            "task": "Unit Director",
+            "person": {
+                "+content": "Masaru Takeuchi",
+                "+@id": "119665"
+            }
+        },
+        {
+            "+@gid": "2641582146",
+            "task": "Unit Director",
+            "person": {
+                "+content": "Seiji Harada",
+                "+@id": "129455"
+            }
+        },
+        {
+            "+@gid": "2150324581",
+            "task": "Unit Director",
+            "person": {
+                "+content": "Keigo Takenaka",
+                "+@id": "149328"
+            }
+        },
+        {
+            "+@gid": "1771978488",
+            "task": "Unit Director",
+            "person": {
+                "+content": "Ken Nakazawa",
+                "+@id": "150161"
             }
         },
         {
@@ -193,11 +374,243 @@
             }
         },
         {
+            "+@gid": "2644505894",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Tomonori Sudō",
+                "+@id": "28016"
+            }
+        },
+        {
+            "+@gid": "1535741617",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Mieko Ogata",
+                "+@id": "49799"
+            }
+        },
+        {
+            "+@gid": "3152801681",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Yukari Takeuchi",
+                "+@id": "62089"
+            }
+        },
+        {
+            "+@gid": "2994108403",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Wakako Shigemoto",
+                "+@id": "73590"
+            }
+        },
+        {
+            "+@gid": "2966318285",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Kayo Onizawa",
+                "+@id": "84838"
+            }
+        },
+        {
+            "+@gid": "3216966020",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Yaeko Watanabe",
+                "+@id": "101808"
+            }
+        },
+        {
+            "+@gid": "1433268873",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Takayuki Mogi",
+                "+@id": "104614"
+            }
+        },
+        {
+            "+@gid": "1687442413",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Masato Nagamori",
+                "+@id": "105968"
+            }
+        },
+        {
+            "+@gid": "3108838130",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Moe Tsuzuki",
+                "+@id": "106128"
+            }
+        },
+        {
+            "+@gid": "1127627896",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Shōgo Fujiwara",
+                "+@id": "106135"
+            }
+        },
+        {
+            "+@gid": "2007845968",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Kaori Matsushima",
+                "+@id": "112363"
+            }
+        },
+        {
+            "+@gid": "3154384866",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Kōji Akiyama",
+                "+@id": "115939"
+            }
+        },
+        {
+            "+@gid": "1740561904",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Toko Uchimura",
+                "+@id": "146310"
+            }
+        },
+        {
+            "+@gid": "2727866087",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Yūsuke Shingū",
+                "+@id": "147150"
+            }
+        },
+        {
+            "+@gid": "1955297590",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Yukiko Saijō",
+                "+@id": "149783"
+            }
+        },
+        {
+            "+@gid": "2737030783",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Mihoko Adachihara",
+                "+@id": "150155"
+            }
+        },
+        {
+            "+@gid": "2693749830",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Kumiko Nakashiki",
+                "+@id": "150162"
+            }
+        },
+        {
+            "+@gid": "2420611187",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Yui Kobayashi",
+                "+@id": "150346"
+            }
+        },
+        {
+            "+@gid": "1240711452",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Mika Bandō",
+                "+@id": "158873"
+            }
+        },
+        {
+            "+@gid": "3086902526",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Shintarou Nomura",
+                "+@id": "161244"
+            }
+        },
+        {
+            "+@gid": "2872741781",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Noriko Fujimoto",
+                "+@id": "172230"
+            }
+        },
+        {
+            "+@gid": "1373604852",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Madoka Kumagai",
+                "+@id": "186524"
+            }
+        },
+        {
+            "+@gid": "2149730165",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Masaharu Koyama",
+                "+@id": "192436"
+            }
+        },
+        {
+            "+@gid": "2687429523",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Kai Saitō",
+                "+@id": "208050"
+            }
+        },
+        {
+            "+@gid": "548313928",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Yuri Katō",
+                "+@id": "224765"
+            }
+        },
+        {
+            "+@gid": "1256127880",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Aya Tanaka",
+                "+@id": "243491"
+            }
+        },
+        {
+            "+@gid": "2347208143",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Atsushi Tanaka",
+                "+@id": "279138"
+            }
+        },
+        {
+            "+@gid": "399724872",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Kana Ishigo",
+                "+@id": "304632"
+            }
+        },
+        {
             "+@gid": "985917302",
             "task": "3D Director",
             "person": {
-                "+content": "Gōchū Satō",
+                "+content": "Naoki Satō",
                 "+@id": "107848"
+            }
+        },
+        {
+            "+@gid": "484105666",
+            "task": "Sound Director",
+            "person": {
+                "+content": "Hikaru Kondo",
+                "+@id": "8835"
             }
         },
         {
@@ -206,6 +619,22 @@
             "person": {
                 "+content": "Yuichi Terao",
                 "+@id": "58110"
+            }
+        },
+        {
+            "+@gid": "2574705772",
+            "task": "Producer",
+            "person": {
+                "+content": "Hikaru Kondo",
+                "+@id": "8835"
+            }
+        },
+        {
+            "+@gid": "3632491852",
+            "task": "Producer",
+            "person": {
+                "+content": "Yūma Takahashi",
+                "+@id": "88219"
             }
         }
     ],
@@ -273,6 +702,6 @@
         }
     ],
     "+@date-added": "2021-12-26T13:58:06Z",
-    "+@date-last-modified-at": "2026-10-26T15:13:12Z",
-    "+@date-last-updated-at": "2026-10-26T15:13:12Z"
+    "+@date-last-modified-at": "2026-12-07T08:19:24Z",
+    "+@date-last-updated-at": "2026-12-07T08:19:24Z"
 }
