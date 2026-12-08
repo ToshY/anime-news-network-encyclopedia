@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Reincarnation in the Game World Dan-Katsu",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-07T23:41:10Z",
+    "+@generated-on": "2026-12-08T02:04:36Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "38658"
@@ -13,18 +13,18 @@
         {
             "+@gid": "1981451818",
             "+@type": "Picture",
-            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38660-1981451818.1786414957.jpg",
-            "+@width": "142",
+            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38660-1981451818.1796208347.jpg",
+            "+@width": "141",
             "+@height": "200",
             "img": [
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38660-1981451818.1786414957.jpg",
-                    "+@width": "142",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38660-1981451818.1796208347.jpg",
+                    "+@width": "141",
                     "+@height": "200"
                 },
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A38660-1981451818.1786414957.jpg",
-                    "+@width": "425",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A38660-1981451818.1796208347.jpg",
+                    "+@width": "424",
                     "+@height": "600"
                 }
             ]
@@ -54,13 +54,23 @@
             "+@lang": "JA"
         },
         {
+            "+content": "action",
+            "+@gid": "2257246708",
+            "+@type": "Genres"
+        },
+        {
             "+content": "fantasy",
             "+@gid": "3001607003",
             "+@type": "Genres"
         },
         {
-            "+content": "2027-01",
-            "+@gid": "3463434831",
+            "+content": "After losing his save data and dying from shock, a dedicated gamer known as Zephyrus awakens reincarnated in the world of his favorite dungeon-crawling game, Dan-katsu. Enrolling in Labyrinth Academy, he uses his extensive game knowledge to pursue the Hero class, guide his reserved childhood friend toward being an Alchemist, lead a self-centered princess into becoming a Saint, and explore dungeons that remain unconquered in this new game world.",
+            "+@gid": "3752468979",
+            "+@type": "Plot Summary"
+        },
+        {
+            "+content": "2027-01-09",
+            "+@gid": "637686123",
             "+@type": "Vintage"
         },
         {
@@ -81,6 +91,11 @@
             "+content": "<cite>Reincarnation in the Game World Dan-Katsu</cite> Anime's Teaser Reveals More Cast, Theme Songs",
             "+@datetime": "2026-11-04T09:59:56Z",
             "+@href": "https://www.animenewsnetwork.com:/news/2026-11-04/reincarnation-in-the-game-world-dan-katsu-anime-teaser-reveals-more-cast-theme-songs/.243515"
+        },
+        {
+            "+content": "<cite>Reincarnation in the Game World Dan-Katsu</cite> Anime's New Video Unveils More Cast & Staff, January 9 Debut",
+            "+@datetime": "2026-12-02T10:18:12Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-02/reincarnation-in-the-game-world-dan-katsu-anime-new-video-unveils-more-cast-and-staff-january-9-/.244399"
         }
     ],
     "staff": [
@@ -109,11 +124,27 @@
             }
         },
         {
+            "+@gid": "995707440",
+            "task": "Music",
+            "person": {
+                "+content": "Kujira Yumemi",
+                "+@id": "216125"
+            }
+        },
+        {
             "+@gid": "2682610453",
             "task": "Original creator",
             "person": {
                 "+content": "Kaede Nishikigi",
                 "+@id": "294551"
+            }
+        },
+        {
+            "+@gid": "2185763596",
+            "task": "Original creator",
+            "person": {
+                "+content": "Hiroshi Asagi",
+                "+@id": "294552"
             }
         },
         {
@@ -123,9 +154,42 @@
                 "+content": "Shuri",
                 "+@id": "220246"
             }
+        },
+        {
+            "+@gid": "1500239977",
+            "task": "Character Design",
+            "person": {
+                "+content": "Takuya Komatsu",
+                "+@id": "305363"
+            }
+        },
+        {
+            "+@gid": "3297035412",
+            "task": "Sound Director",
+            "person": {
+                "+content": "Jun Watanabe",
+                "+@id": "10017"
+            }
+        },
+        {
+            "+@gid": "3110560892",
+            "task": "Director of Photography",
+            "person": {
+                "+content": "Masatoshi Hamasaki",
+                "+@id": "256194"
+            }
         }
     ],
     "cast": [
+        {
+            "+@gid": "2447219413",
+            "+@lang": "JA",
+            "role": "Phyllis",
+            "person": {
+                "+content": "Minako Kotobuki",
+                "+@id": "65512"
+            }
+        },
         {
             "+@gid": "3557966939",
             "+@lang": "JA",
@@ -145,12 +209,30 @@
             }
         },
         {
+            "+@gid": "2192320179",
+            "+@lang": "JA",
+            "role": "Marie",
+            "person": {
+                "+content": "Hinaki Yano",
+                "+@id": "185346"
+            }
+        },
+        {
             "+@gid": "2661011679",
             "+@lang": "JA",
             "role": "Lana",
             "person": {
                 "+content": "Hikaru Iida",
                 "+@id": "185579"
+            }
+        },
+        {
+            "+@gid": "2998946703",
+            "+@lang": "JA",
+            "role": "School Principal",
+            "person": {
+                "+content": "Hōchū Ōtsuka",
+                "+@id": "274643"
             }
         },
         {
@@ -181,6 +263,6 @@
         }
     },
     "+@date-added": "2026-03-11T02:46:00Z",
-    "+@date-last-modified-at": "2026-11-07T23:41:15Z",
-    "+@date-last-updated-at": "2026-11-07T23:41:15Z"
+    "+@date-last-modified-at": "2026-12-08T02:04:45Z",
+    "+@date-last-updated-at": "2026-12-08T02:04:45Z"
 }
