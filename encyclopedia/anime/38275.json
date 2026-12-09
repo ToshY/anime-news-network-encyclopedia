@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Firefly Wedding",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-09T06:31:01Z",
+    "+@generated-on": "2026-12-09T17:56:56Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "28658"
@@ -102,9 +102,24 @@
             "+@type": "Running time"
         },
         {
+            "+content": "12",
+            "+@gid": "3137775593",
+            "+@type": "Number of episodes"
+        },
+        {
             "+content": "2026-10-09",
             "+@gid": "3147428328",
             "+@type": "Vintage"
+        },
+        {
+            "+content": "\"Period\" by iri",
+            "+@gid": "1400584910",
+            "+@type": "Opening Theme"
+        },
+        {
+            "+content": "\"Yumegokochi\" by TOOBOE",
+            "+@gid": "2905318434",
+            "+@type": "Ending Theme"
         },
         {
             "+content": "TVアニメ「ホタルの嫁入り」公式サイト",
@@ -115,8 +130,8 @@
         }
     ],
     "ratings": {
-        "+@nb_votes": "4",
-        "+@weighted_score": "7.7749"
+        "+@nb_votes": "5",
+        "+@weighted_score": "7.8417"
     },
     "episode": [
         {
@@ -156,6 +171,38 @@
             "title": {
                 "+content": "Hurt",
                 "+@gid": "2789360834",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "6",
+            "title": {
+                "+content": "Honest Feelings",
+                "+@gid": "2104246142",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "7",
+            "title": {
+                "+content": "A Devil and His Heart",
+                "+@gid": "747622231",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "8",
+            "title": {
+                "+content": "The Bodyguard",
+                "+@gid": "3645631693",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "9",
+            "title": {
+                "+content": "How to Kill a Third Wheel",
+                "+@gid": "2241425004",
                 "+@lang": "EN"
             }
         }
@@ -360,6 +407,15 @@
             }
         },
         {
+            "+@gid": "3545627863",
+            "+@lang": "EN",
+            "role": "Aoi",
+            "person": {
+                "+content": "Natalie Rose",
+                "+@id": "202220"
+            }
+        },
+        {
             "+@gid": "3284111961",
             "+@lang": "EN",
             "role": "Kotaro Ogawa",
@@ -375,6 +431,15 @@
             "person": {
                 "+content": "Rowan Gilvie",
                 "+@id": "228446"
+            }
+        },
+        {
+            "+@gid": "1125523831",
+            "+@lang": "EN",
+            "role": "Yukari",
+            "person": {
+                "+content": "Skye Redden",
+                "+@id": "284078"
             }
         },
         {
@@ -504,6 +569,15 @@
             }
         },
         {
+            "+@gid": "1618624239",
+            "+@lang": "FR",
+            "role": "Eishin Nitobe",
+            "person": {
+                "+content": "Jérémy Prévost",
+                "+@id": "81134"
+            }
+        },
+        {
             "+@gid": "2532914348",
             "+@lang": "FR",
             "role": "Kōtarō Ogawa",
@@ -549,6 +623,15 @@
             }
         },
         {
+            "+@gid": "748655506",
+            "+@lang": "IT",
+            "role": "Eishin Nitobe",
+            "person": {
+                "+content": "Alessio Nissolino",
+                "+@id": "51106"
+            }
+        },
+        {
             "+@gid": "3349769217",
             "+@lang": "IT",
             "role": "Shinpei Gotō",
@@ -582,6 +665,15 @@
             "person": {
                 "+content": "Mattia Billi",
                 "+@id": "226693"
+            }
+        },
+        {
+            "+@gid": "1982719963",
+            "+@lang": "IT",
+            "role": "Yukari",
+            "person": {
+                "+content": "Francesca Solitro",
+                "+@id": "281950"
             }
         },
         {
@@ -664,6 +756,87 @@
                 "+content": "Hika Tsukishiro",
                 "+@id": "222908"
             }
+        },
+        {
+            "+@gid": "2190057954",
+            "+@lang": "PT",
+            "role": "Kōtarō Ogawa",
+            "person": {
+                "+content": "Rodrigo Antas",
+                "+@id": "49534"
+            }
+        },
+        {
+            "+@gid": "1323898852",
+            "+@lang": "PT",
+            "role": "Shinpei Gotō",
+            "person": {
+                "+content": "Thiago Fagundes",
+                "+@id": "66487"
+            }
+        },
+        {
+            "+@gid": "1556115631",
+            "+@lang": "PT",
+            "role": "Kōtarō's Father",
+            "person": {
+                "+content": "Marco Moreira",
+                "+@id": "73300"
+            }
+        },
+        {
+            "+@gid": "2676723029",
+            "+@lang": "PT",
+            "role": "Mitsueda",
+            "person": {
+                "+content": "Hercules Franco",
+                "+@id": "154424"
+            }
+        },
+        {
+            "+@gid": "1688302587",
+            "+@lang": "PT",
+            "role": "Satoko Kirigaya",
+            "person": {
+                "+content": "Carina Eiras",
+                "+@id": "158770"
+            }
+        },
+        {
+            "+@gid": "2206623786",
+            "+@lang": "PT",
+            "role": "Eishin Nitobe",
+            "person": {
+                "+content": "Pedro Azevedo",
+                "+@id": "183120"
+            }
+        },
+        {
+            "+@gid": "3086478640",
+            "+@lang": "PT",
+            "role": "Jūbei Kirigaya",
+            "person": {
+                "+content": "Ricardo Rossatto",
+                "+@id": "199944"
+            }
+        },
+        {
+            "+@gid": "2436130403",
+            "+@lang": "PT",
+            "role": "Yukari",
+            "person": {
+                "+content": "Mel Moraes",
+                "+@id": "221414"
+            }
+        },
+        {
+            "+@gid": "3211340908",
+            "+@lang": "PT",
+            "role": "Miwako Kirigaya",
+            "person": {
+                "+content": "Sabrina L'Astorina",
+                "+@id": "305618"
+            }
         }
     ],
     "credit": {
@@ -675,6 +848,6 @@
         }
     },
     "+@date-added": "2026-01-11T15:25:43Z",
-    "+@date-last-modified-at": "2026-11-09T06:37:30Z",
-    "+@date-last-updated-at": "2026-11-09T06:37:30Z"
+    "+@date-last-modified-at": "2026-12-09T17:57:02Z",
+    "+@date-last-updated-at": "2026-12-09T17:57:02Z"
 }
