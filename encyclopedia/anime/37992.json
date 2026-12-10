@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Magic Repo Man",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-10T02:45:22Z",
+    "+@generated-on": "2026-12-10T08:38:42Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "37990"
@@ -54,9 +54,19 @@
             "+@lang": "JA"
         },
         {
+            "+content": "adventure",
+            "+@gid": "1694439216",
+            "+@type": "Genres"
+        },
+        {
             "+content": "fantasy",
             "+@gid": "1402837154",
             "+@type": "Genres"
+        },
+        {
+            "+content": "fan service",
+            "+@gid": "2297165739",
+            "+@type": "Themes"
         },
         {
             "+content": "magical creatures",
@@ -84,6 +94,11 @@
             "+@type": "Running time"
         },
         {
+            "+content": "12",
+            "+@gid": "1037222496",
+            "+@type": "Number of episodes"
+        },
+        {
             "+content": "2026-10-03",
             "+@gid": "2159656003",
             "+@type": "Vintage"
@@ -98,7 +113,7 @@
     ],
     "ratings": {
         "+@nb_votes": "4",
-        "+@weighted_score": "5.1482"
+        "+@weighted_score": "5.1477"
     },
     "news": [
         {
@@ -275,6 +290,6 @@
         }
     },
     "+@date-added": "2025-11-12T02:08:26Z",
-    "+@date-last-modified-at": "2026-11-10T02:45:27Z",
-    "+@date-last-updated-at": "2026-11-10T02:45:27Z"
+    "+@date-last-modified-at": "2026-12-10T08:50:40Z",
+    "+@date-last-updated-at": "2026-12-10T08:50:40Z"
 }
