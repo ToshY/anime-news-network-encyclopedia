@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Red Riding Hood: A Detective Story",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-10T12:41:21Z",
+    "+@generated-on": "2026-12-11T05:54:23Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "40426"
@@ -13,17 +13,17 @@
         {
             "+@gid": "2951519272",
             "+@type": "Picture",
-            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40427-2951519272.1791202852.jpg",
+            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40427-2951519272.1796525407.jpg",
             "+@width": "141",
             "+@height": "200",
             "img": [
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40427-2951519272.1791202852.jpg",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40427-2951519272.1796525407.jpg",
                     "+@width": "141",
                     "+@height": "200"
                 },
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A40427-2951519272.1791202852.jpg",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A40427-2951519272.1796525407.jpg",
                     "+@width": "424",
                     "+@height": "600"
                 }
@@ -58,9 +58,24 @@
             "+@type": "Genres"
         },
         {
-            "+content": "2027-01",
+            "+content": "In a world of familiar fairy tales, Little Red Riding Hood sets out on a journey to deliver cookies and wine, only to discover a dead body along the way. As she investigates the mystery, she encounters characters from other classic tales, including Cinderella, Hansel and Gretel, and Sleeping Beauty, whose secrets and schemes lead her toward a larger mystery.",
+            "+@gid": "3374996237",
+            "+@type": "Plot Summary"
+        },
+        {
+            "+content": "2027-01-11",
             "+@gid": "3354701787",
             "+@type": "Vintage"
+        },
+        {
+            "+content": "\"Akai Hood ni Goyōjin\" (赤いフードにご用心) by SAK",
+            "+@gid": "720440546",
+            "+@type": "Opening Theme"
+        },
+        {
+            "+content": "\"Trick and Treat\" by harmoe",
+            "+@gid": "2053128546",
+            "+@type": "Ending Theme"
         },
         {
             "+content": "TVアニメ「赤ずきん、旅の途中で死体と出会う。」公式サイト",
@@ -85,6 +100,11 @@
             "+content": "<cite>Red Riding Hood: A Detective Story</cite> Anime Reveals 1st Trailer, More Cast & Staff, January 2027 Debut",
             "+@datetime": "2026-10-05T12:07:11Z",
             "+@href": "https://www.animenewsnetwork.com:/news/2026-10-05/red-riding-hood-a-detective-story-anime-reveals-1st-trailer-more-cast-and-staff-january-2027-debut/.242509"
+        },
+        {
+            "+content": "<cite>Red Riding Hood: A Detective Story</cite> Anime's 2nd Video Unveils More Cast, Songs, January 11 Debut",
+            "+@datetime": "2026-12-05T13:18:33Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-05/red-riding-hood-a-detective-story-anime-2nd-video-unveils-more-cast-songs-january-11-debut/.244496"
         }
     ],
     "staff": [
@@ -189,12 +209,48 @@
             }
         },
         {
+            "+@gid": "998153488",
+            "+@lang": "JA",
+            "role": "Mifante",
+            "person": {
+                "+content": "Toshiyuki Toyonaga",
+                "+@id": "17817"
+            }
+        },
+        {
+            "+@gid": "3143608751",
+            "+@lang": "JA",
+            "role": "Gretel",
+            "person": {
+                "+content": "Hiromi Igarashi",
+                "+@id": "34411"
+            }
+        },
+        {
             "+@gid": "2613030090",
             "+@lang": "JA",
             "role": "Red Riding Hood",
             "person": {
                 "+content": "Yume Miyamoto",
                 "+@id": "49573"
+            }
+        },
+        {
+            "+@gid": "3102554219",
+            "+@lang": "JA",
+            "role": "Hänsel",
+            "person": {
+                "+content": "Sumire Morohoshi",
+                "+@id": "61669"
+            }
+        },
+        {
+            "+@gid": "1247566618",
+            "+@lang": "JA",
+            "role": "Hildehilde",
+            "person": {
+                "+content": "Yōko Hikasa",
+                "+@id": "67797"
             }
         },
         {
@@ -225,12 +281,66 @@
             }
         },
         {
+            "+@gid": "2068503594",
+            "+@lang": "JA",
+            "role": "Snow White",
+            "person": {
+                "+content": "Reina Ueda",
+                "+@id": "116390"
+            }
+        },
+        {
             "+@gid": "1056863347",
             "+@lang": "JA",
             "role": "Pinocchio",
             "person": {
                 "+content": "Akira Sekine",
                 "+@id": "127847"
+            }
+        },
+        {
+            "+@gid": "2779372319",
+            "+@lang": "JA",
+            "role": "Michael",
+            "person": {
+                "+content": "Ryūnosuke Watanuki",
+                "+@id": "128401"
+            }
+        },
+        {
+            "+@gid": "2211140302",
+            "+@lang": "JA",
+            "role": "Dreitzel",
+            "person": {
+                "+content": "Yōji Ueda",
+                "+@id": "131376"
+            }
+        },
+        {
+            "+@gid": "2502132753",
+            "+@lang": "JA",
+            "role": "Solan",
+            "person": {
+                "+content": "Shun Horie",
+                "+@id": "141454"
+            }
+        },
+        {
+            "+@gid": "2141075175",
+            "+@lang": "JA",
+            "role": "Andre",
+            "person": {
+                "+content": "Tatsumaru Tachibana",
+                "+@id": "180195"
+            }
+        },
+        {
+            "+@gid": "1511822423",
+            "+@lang": "JA",
+            "role": "Patrick",
+            "person": {
+                "+content": "Anan Furuya",
+                "+@id": "212444"
             }
         }
     ],
@@ -243,5 +353,6 @@
         }
     },
     "+@date-added": "2026-08-10T23:51:04Z",
-    "+@date-last-updated-at": "2026-11-10T12:41:26Z"
+    "+@date-last-modified-at": "2026-12-11T05:54:30Z",
+    "+@date-last-updated-at": "2026-12-11T05:54:30Z"
 }

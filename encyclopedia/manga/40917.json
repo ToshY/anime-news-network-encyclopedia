@@ -4,11 +4,17 @@
     "+@type": "manga",
     "+@name": "Zoku Torano Tantei Jimusho e Yōkoso",
     "+@precision": "manga",
-    "+@generated-on": "2026-11-10T12:41:28Z",
-    "related-prev": {
-        "+@rel": "sequel of",
-        "+@id": "40916"
-    },
+    "+@generated-on": "2026-12-11T05:54:18Z",
+    "related-prev": [
+        {
+            "+@rel": "sequel of",
+            "+@id": "40916"
+        },
+        {
+            "+@rel": "serialized in",
+            "+@id": "40929"
+        }
+    ],
     "info": [
         {
             "+content": "Zoku Torano Tantei Jimusho e Yōkoso",
@@ -42,5 +48,6 @@
         }
     },
     "+@date-added": "2026-11-09T08:05:52Z",
-    "+@date-last-updated-at": "2026-11-10T12:41:30Z"
+    "+@date-last-modified-at": "2026-12-11T05:54:20Z",
+    "+@date-last-updated-at": "2026-12-11T05:54:20Z"
 }

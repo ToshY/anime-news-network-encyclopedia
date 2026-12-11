@@ -4,7 +4,7 @@
     "+@type": "manga",
     "+@name": "Shinigami Trilogy",
     "+@precision": "manga",
-    "+@generated-on": "2026-11-10T12:41:28Z",
+    "+@generated-on": "2026-12-11T05:54:18Z",
     "related-prev": {
         "+@rel": "serialized in",
         "+@id": "12652"
@@ -79,11 +79,18 @@
             "+@type": "Vintage"
         }
     ],
-    "news": {
-        "+content": "<cite>Jinki: Extend's</cite> New Manga to Launch in May",
-        "+@datetime": "2009-03-08T06:51:40Z",
-        "+@href": "https://www.animenewsnetwork.com/news/2009-03-08/jinki/extend-new-manga-to-launch-in-may"
-    },
+    "news": [
+        {
+            "+content": "<cite>Jinki: Extend's</cite> New Manga to Launch in May",
+            "+@datetime": "2009-03-08T06:51:40Z",
+            "+@href": "https://www.animenewsnetwork.com/news/2009-03-08/jinki/extend-new-manga-to-launch-in-may"
+        },
+        {
+            "+content": "<cite>Dragon Age</cite> Mag Add 5 New Manga, Inherits 2 More",
+            "+@datetime": "2009-05-13T23:02:40Z",
+            "+@href": "https://www.animenewsnetwork.com/news/2009-05-13/dragon-age-mag-add-5-new-manga-inherits-2-more"
+        }
+    ],
     "staff": {
         "+@gid": "2249403993",
         "task": "Story & Art",
@@ -93,5 +100,6 @@
         }
     },
     "+@date-added": "2026-11-09T16:19:35Z",
-    "+@date-last-updated-at": "2026-11-10T12:41:30Z"
+    "+@date-last-modified-at": "2026-12-11T05:54:20Z",
+    "+@date-last-updated-at": "2026-12-11T05:54:20Z"
 }
