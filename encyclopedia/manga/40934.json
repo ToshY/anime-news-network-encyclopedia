@@ -4,11 +4,17 @@
     "+@type": "manga",
     "+@name": "MikotoHako",
     "+@precision": "manga",
-    "+@generated-on": "2026-11-11T06:28:19Z",
-    "related-prev": {
-        "+@rel": "serialized in",
-        "+@id": "20219"
-    },
+    "+@generated-on": "2026-12-12T01:32:32Z",
+    "related-prev": [
+        {
+            "+@rel": "serialized in",
+            "+@id": "20219"
+        },
+        {
+            "+@rel": "part of",
+            "+@id": "34404"
+        }
+    ],
     "info": [
         {
             "+content": "MikotoHako",
@@ -65,5 +71,6 @@
         }
     },
     "+@date-added": "2026-11-10T12:23:31Z",
-    "+@date-last-updated-at": "2026-11-11T06:28:19Z"
+    "+@date-last-modified-at": "2026-12-12T01:32:34Z",
+    "+@date-last-updated-at": "2026-12-12T01:32:34Z"
 }

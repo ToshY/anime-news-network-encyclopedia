@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Sylvanian Families Freya no Wonder Days",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-11T22:44:45Z",
+    "+@generated-on": "2026-12-12T01:32:33Z",
     "related-prev": {
         "+@rel": "sequel of",
         "+@id": "33620"
@@ -45,6 +45,12 @@
             "+@gid": "2300161240",
             "+@type": "Alternative title",
             "+@lang": "EN"
+        },
+        {
+            "+content": "Sylvanian Families: Le meravigliose giornate di Freya",
+            "+@gid": "3877536729",
+            "+@type": "Alternative title",
+            "+@lang": "IT"
         },
         {
             "+content": "シルバニアファミリー フレアのワンダーデイズ",
@@ -184,6 +190,105 @@
     ],
     "cast": [
         {
+            "+@gid": "2274037644",
+            "+@lang": "EN",
+            "role": "Freya Chocolate",
+            "person": {
+                "+content": "Georgie Fuller",
+                "+@id": "281115"
+            }
+        },
+        {
+            "+@gid": "2062516075",
+            "+@lang": "IT",
+            "role": "Freya",
+            "person": {
+                "+content": "Emanuela Pacotto",
+                "+@id": "25645"
+            }
+        },
+        {
+            "+@gid": "3321647713",
+            "+@lang": "IT",
+            "role": "Theo",
+            "person": {
+                "+content": "Antonella Baldini",
+                "+@id": "26048"
+            }
+        },
+        {
+            "+@gid": "4059697716",
+            "+@lang": "IT",
+            "role": "Ralph",
+            "person": {
+                "+content": "Laura Cosenza",
+                "+@id": "50864"
+            }
+        },
+        {
+            "+@gid": "2073445416",
+            "+@lang": "IT",
+            "role": "Monica",
+            "person": {
+                "+content": "Monica Volpe",
+                "+@id": "73993"
+            }
+        },
+        {
+            "+@gid": "1792961988",
+            "+@lang": "IT",
+            "role": "Walter",
+            "person": {
+                "+content": "Andrea Lavagnino",
+                "+@id": "74592"
+            }
+        },
+        {
+            "+@gid": "2298404946",
+            "+@lang": "IT",
+            "role": "Lyra",
+            "person": {
+                "+content": "Martina Felli",
+                "+@id": "122827"
+            }
+        },
+        {
+            "+@gid": "1133280400",
+            "+@lang": "IT",
+            "role": "Ambrose",
+            "person": {
+                "+content": "Francesca Teresi",
+                "+@id": "144489"
+            }
+        },
+        {
+            "+@gid": "1369519500",
+            "+@lang": "IT",
+            "role": "Lucas",
+            "person": {
+                "+content": "Francesco Fabbri",
+                "+@id": "174804"
+            }
+        },
+        {
+            "+@gid": "1457362292",
+            "+@lang": "IT",
+            "role": "Creme",
+            "person": {
+                "+content": "Sara Imbriani",
+                "+@id": "174953"
+            }
+        },
+        {
+            "+@gid": "747166919",
+            "+@lang": "IT",
+            "role": "Noa",
+            "person": {
+                "+content": "Sara Giacopello",
+                "+@id": "219340"
+            }
+        },
+        {
             "+@gid": "3825930371",
             "+@lang": "JA",
             "role": "Terry Chocolate",
@@ -266,5 +371,6 @@
         }
     ],
     "+@date-added": "2025-09-16T01:24:54Z",
-    "+@date-last-updated-at": "2026-11-11T22:45:05Z"
+    "+@date-last-modified-at": "2026-12-12T01:32:38Z",
+    "+@date-last-updated-at": "2026-12-12T01:32:38Z"
 }
