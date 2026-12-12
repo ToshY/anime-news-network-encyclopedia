@@ -4,7 +4,7 @@
     "+@type": "manga",
     "+@name": "Vegetable Sandwich",
     "+@precision": "manga",
-    "+@generated-on": "2026-11-10T02:45:21Z",
+    "+@generated-on": "2026-12-12T19:42:29Z",
     "related-prev": {
         "+@rel": "serialized in",
         "+@id": "39848"
@@ -74,12 +74,20 @@
             "+@href": "https://michikusacomics.jp/product/vegetable"
         }
     ],
-    "release": {
-        "+content": "Vegetable Sandwich (GN 1)",
-        "+@date": "2026-09-29",
-        "+@href": "https://www.animenewsnetwork.com/encyclopedia/releases.php?id=59532",
-        "+@ean": "9781968054366"
-    },
+    "release": [
+        {
+            "+content": "Vegetable Sandwich (GN 2)",
+            "+@date": "2027-01-26",
+            "+@href": "https://www.animenewsnetwork.com/encyclopedia/releases.php?id=60241",
+            "+@ean": "9781968054380"
+        },
+        {
+            "+content": "Vegetable Sandwich (GN 1)",
+            "+@date": "2026-09-29",
+            "+@href": "https://www.animenewsnetwork.com/encyclopedia/releases.php?id=59532",
+            "+@ean": "9781968054366"
+        }
+    ],
     "news": [
         {
             "+content": "Manga Mavericks Licenses Koukoku Brothers' <cite>Divine Messengers and Demonic Guardians</cite>, Banjo Saitou's <cite>Vegetable Sandwich</cite> Manga",
@@ -101,5 +109,6 @@
         }
     },
     "+@date-added": "2026-01-12T15:44:34Z",
-    "+@date-last-updated-at": "2026-11-10T02:45:23Z"
+    "+@date-last-modified-at": "2026-12-12T19:42:33Z",
+    "+@date-last-updated-at": "2026-12-12T19:42:33Z"
 }

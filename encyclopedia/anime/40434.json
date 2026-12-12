@@ -2,9 +2,9 @@
     "+@id": "40434",
     "+@gid": "3169393401",
     "+@type": "ONA",
-    "+@name": "Kameil to, Natsu no Tsuzuki",
+    "+@name": "Summer Days with Wartortle",
     "+@precision": "ONA",
-    "+@generated-on": "2026-11-12T16:50:18Z",
+    "+@generated-on": "2026-12-12T19:42:18Z",
     "related-prev": {
         "+@rel": "part of",
         "+@id": "29217"
@@ -35,10 +35,22 @@
             ]
         },
         {
+            "+content": "Summer Days with Wartortle",
+            "+@gid": "121295439",
+            "+@type": "Main title",
+            "+@lang": "EN"
+        },
+        {
             "+content": "Kameil to, Natsu no Tsuzuki",
             "+@gid": "3241076239",
-            "+@type": "Main title",
+            "+@type": "Alternative title",
             "+@lang": "JA"
+        },
+        {
+            "+content": "Otro verano inolvidable",
+            "+@gid": "1102508183",
+            "+@type": "Alternative title",
+            "+@lang": "ES"
         },
         {
             "+content": "カメールと、夏のつづき",
@@ -57,6 +69,10 @@
             "+@type": "Vintage"
         }
     ],
+    "ratings": {
+        "+@nb_votes": "1",
+        "+@weighted_score": "8"
+    },
     "staff": [
         {
             "+@gid": "3386202609",
@@ -165,6 +181,60 @@
     ],
     "cast": [
         {
+            "+@gid": "3438163823",
+            "+@lang": "EN",
+            "role": "Gaku",
+            "person": {
+                "+content": "Stephen Fu",
+                "+@id": "146239"
+            }
+        },
+        {
+            "+@gid": "1738551563",
+            "+@lang": "EN",
+            "role": "Rikuto",
+            "person": {
+                "+content": "Morgan Lauré",
+                "+@id": "157958"
+            }
+        },
+        {
+            "+@gid": "2814355518",
+            "+@lang": "EN",
+            "role": "Shuri",
+            "person": {
+                "+content": "Maggie Robertson",
+                "+@id": "292849"
+            }
+        },
+        {
+            "+@gid": "1356543075",
+            "+@lang": "ES",
+            "role": "Gaku",
+            "person": {
+                "+content": "José María Guiu",
+                "+@id": "173104"
+            }
+        },
+        {
+            "+@gid": "3292759116",
+            "+@lang": "ES",
+            "role": "Rikuto",
+            "person": {
+                "+content": "Aurora Merino",
+                "+@id": "300864"
+            }
+        },
+        {
+            "+@gid": "3615219888",
+            "+@lang": "ES",
+            "role": "Shuri",
+            "person": {
+                "+content": "Alejandra Torray",
+                "+@id": "304628"
+            }
+        },
+        {
             "+@gid": "461049111",
             "+@lang": "JA",
             "role": "Shuri",
@@ -238,5 +308,6 @@
         }
     ],
     "+@date-added": "2026-08-13T11:18:15Z",
-    "+@date-last-updated-at": "2026-11-12T16:50:24Z"
+    "+@date-last-modified-at": "2026-12-12T19:42:23Z",
+    "+@date-last-updated-at": "2026-12-12T19:42:23Z"
 }
