@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Josemaru",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-14T20:44:18Z",
+    "+@generated-on": "2026-12-14T20:57:14Z",
     "related-prev": {
         "+@rel": "part of",
         "+@id": "39995"
@@ -13,18 +13,18 @@
         {
             "+@gid": "1866468771",
             "+@type": "Picture",
-            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A39997-1866468771.1785929356.jpg",
-            "+@width": "141",
+            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A39997-1866468771.1794949813.jpg",
+            "+@width": "142",
             "+@height": "200",
             "img": [
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A39997-1866468771.1785929356.jpg",
-                    "+@width": "141",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A39997-1866468771.1794949813.jpg",
+                    "+@width": "142",
                     "+@height": "200"
                 },
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A39997-1866468771.1785929356.jpg",
-                    "+@width": "424",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A39997-1866468771.1794949813.jpg",
+                    "+@width": "425",
                     "+@height": "600"
                 }
             ]
@@ -42,9 +42,26 @@
             "+@lang": "JA"
         },
         {
-            "+content": "2027-01",
+            "+content": "slice of life",
+            "+@gid": "895227223",
+            "+@type": "Genres"
+        },
+        {
+            "+content": "Josemaru is a stuffed puppy toy who lives in the real world as a tiny creature. As a newborn with a limited vocabulary, Josemaru communicates through a language of its own while experiencing the small discoveries and everyday moments of life.",
+            "+@gid": "2568653147",
+            "+@type": "Plot Summary"
+        },
+        {
+            "+content": "2027-01-10",
             "+@gid": "2780455887",
             "+@type": "Vintage"
+        },
+        {
+            "+content": "TVアニメ「じょせまる」公式サイト",
+            "+@gid": "1552363428",
+            "+@type": "Official website",
+            "+@lang": "JA",
+            "+@href": "https://www.tv-asahi.co.jp/josemaru/"
         }
     ],
     "news": [
@@ -57,6 +74,16 @@
             "+content": "<cite>Josemaru</cite> Short Anime's 2nd Teaser Unveils Lead Cast Member, More Staff",
             "+@datetime": "2026-08-05T10:53:20Z",
             "+@href": "https://www.animenewsnetwork.com:/news/2026-08-05/josemaru-short-anime-2nd-teaser-unveils-lead-cast-member-more-staff/.240299"
+        },
+        {
+            "+content": "<cite>Josemaru</cite> Short Anime's 3rd Teaser Reveals More Cast, January 10 Debut",
+            "+@datetime": "2026-11-17T09:51:14Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-17/josemaru-short-anime-3rd-teaser-reveals-more-cast-january-10-debut/.243904"
+        },
+        {
+            "+content": "<cite>Josemaru</cite> Short Anime's New Video  Reveals Theme Song",
+            "+@datetime": "2026-12-08T10:55:54Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-08/josemaru-short-anime-new-video-reveals-theme-song/.244587"
         }
     ],
     "staff": [
@@ -109,15 +136,44 @@
             }
         }
     ],
-    "cast": {
-        "+@gid": "2298212566",
-        "+@lang": "JA",
-        "role": "Josemaru",
-        "person": {
-            "+content": "Riho Tsuda",
-            "+@id": "236680"
+    "cast": [
+        {
+            "+@gid": "1954136863",
+            "+@lang": "JA",
+            "role": "Latte",
+            "person": {
+                "+content": "Mariya Ise",
+                "+@id": "46112"
+            }
+        },
+        {
+            "+@gid": "3924797897",
+            "+@lang": "JA",
+            "role": "Goma Milk",
+            "person": {
+                "+content": "Nana Enomoto",
+                "+@id": "194590"
+            }
+        },
+        {
+            "+@gid": "2298212566",
+            "+@lang": "JA",
+            "role": "Josemaru",
+            "person": {
+                "+content": "Riho Tsuda",
+                "+@id": "236680"
+            }
+        },
+        {
+            "+@gid": "1398276760",
+            "+@lang": "JA",
+            "role": "Ichigo Milk",
+            "person": {
+                "+content": "Hikaru Tōno",
+                "+@id": "280224"
+            }
         }
-    },
+    ],
     "credit": {
         "+@gid": "3318951660",
         "task": "Animation Production",
@@ -127,5 +183,6 @@
         }
     },
     "+@date-added": "2026-06-16T01:14:57Z",
-    "+@date-last-updated-at": "2026-11-14T20:44:27Z"
+    "+@date-last-modified-at": "2026-12-14T20:57:21Z",
+    "+@date-last-updated-at": "2026-12-14T20:57:21Z"
 }

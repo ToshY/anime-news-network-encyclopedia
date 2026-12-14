@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Magic Knight Rayearth",
     "+@precision": "TV 2026",
-    "+@generated-on": "2026-11-14T20:44:21Z",
+    "+@generated-on": "2026-12-14T20:57:17Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "1565"
@@ -92,12 +92,12 @@
             "+@type": "Vintage"
         },
         {
-            "+content": "#1: \"Otome no Tsurugi\" (乙女の剣) by Toaka (eps 2-)",
+            "+content": "#1: \"Otome no Tsurugi\" (乙女の剣) by Toaka (eps 2-10)",
             "+@gid": "2182842392",
             "+@type": "Opening Theme"
         },
         {
-            "+content": "#1: \"Hoshiakari\" (星灯) by Yurina Kawaguchi (eps 2-)",
+            "+content": "#1: \"Hoshiakari\" (星灯) by Yurina Kawaguchi (eps 2-10)",
             "+@gid": "3185057093",
             "+@type": "Ending Theme"
         },
@@ -115,8 +115,8 @@
         }
     ],
     "ratings": {
-        "+@nb_votes": "6",
-        "+@weighted_score": "6.5097"
+        "+@nb_votes": "9",
+        "+@weighted_score": "6.4679"
     },
     "episode": [
         {
@@ -138,9 +138,65 @@
         {
             "+@num": "3",
             "title": {
-                "+content": "Unmei Kyōdōtai",
-                "+@gid": "2652018353",
-                "+@lang": "JA"
+                "+content": "All in the Same Boat",
+                "+@gid": "169819209",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "4",
+            "title": {
+                "+content": "Our Battle",
+                "+@gid": "2941441729",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "5",
+            "title": {
+                "+content": "One-of-a-Kind Weapons",
+                "+@gid": "586394261",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "6",
+            "title": {
+                "+content": "The Rune Gods",
+                "+@gid": "1801370234",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "7",
+            "title": {
+                "+content": "Something More Precious than Cefiro",
+                "+@gid": "3048397691",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "8",
+            "title": {
+                "+content": "True Magic Knights",
+                "+@gid": "2637522024",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "9",
+            "title": {
+                "+content": "A Dream That Will Never Come True",
+                "+@gid": "1204854704",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "10",
+            "title": {
+                "+content": "A Wish You Can Never Let Go",
+                "+@gid": "2300204421",
+                "+@lang": "EN"
             }
         }
     ],
@@ -194,6 +250,16 @@
             "+content": "Crunchyroll Screens <cite>The Guy She Was Interested In Wasn't a Guy at All</cite>, <cite>Here U Are</cite>, <cite>Bless</cite> Premieres at Anime Frontier",
             "+@datetime": "2026-11-11T21:30:00Z",
             "+@href": "https://www.animenewsnetwork.com:/news/2026-11-11/crunchyroll-screens-the-guy-she-was-interested-in-wasnt-a-guy-at-all-here-u-are-bless-premieres-at-/.243735"
+        },
+        {
+            "+content": "<cite>Magic Knight Rayearth</cite> Anime Casts Hikaru Midorikawa, Kōji Yusa",
+            "+@datetime": "2026-11-19T10:41:31Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-19/magic-knight-rayearth-anime-casts-hikaru-midorikawa-koji-yusa/.243984"
+        },
+        {
+            "+content": "<cite>Magic Knight Rayearth</cite> Anime's 2nd Part Airs on January 6",
+            "+@datetime": "2026-12-09T17:01:38Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-09/magic-knight-rayearth-anime-2nd-part-airs-on-january-6/.244626"
         }
     ],
     "staff": [
@@ -222,6 +288,14 @@
             }
         },
         {
+            "+@gid": "2528962126",
+            "task": "Script",
+            "person": {
+                "+content": "Kiyoko Yoshimura",
+                "+@id": "68904"
+            }
+        },
+        {
             "+@gid": "2716507182",
             "task": "Script",
             "person": {
@@ -235,6 +309,22 @@
             "person": {
                 "+content": "Kō Yoneyama",
                 "+@id": "241201"
+            }
+        },
+        {
+            "+@gid": "3607146689",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Rei Nakahara",
+                "+@id": "265"
+            }
+        },
+        {
+            "+@gid": "3300877383",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Chie Nishizawa",
+                "+@id": "46900"
             }
         },
         {
@@ -278,11 +368,27 @@
             }
         },
         {
+            "+@gid": "3065982487",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Chie Nishizawa",
+                "+@id": "46900"
+            }
+        },
+        {
             "+@gid": "2096898152",
             "task": "Episode Director",
             "person": {
                 "+content": "Takayuki Sano",
                 "+@id": "54233"
+            }
+        },
+        {
+            "+@gid": "3538565372",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Sung Hoo Park",
+                "+@id": "89295"
             }
         },
         {
@@ -382,6 +488,22 @@
             }
         },
         {
+            "+@gid": "1217490693",
+            "task": "Chief Animation Director",
+            "person": {
+                "+content": "Mayuko Yamamoto",
+                "+@id": "102497"
+            }
+        },
+        {
+            "+@gid": "2215679265",
+            "task": "Chief Animation Director",
+            "person": {
+                "+content": "Miyuki Sugawara",
+                "+@id": "112413"
+            }
+        },
+        {
             "+@gid": "2239068283",
             "task": "Animation Director",
             "person": {
@@ -411,6 +533,30 @@
             "person": {
                 "+content": "Kei Ajiki",
                 "+@id": "45255"
+            }
+        },
+        {
+            "+@gid": "1974026941",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Chie Nishizawa",
+                "+@id": "46900"
+            }
+        },
+        {
+            "+@gid": "1741356289",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Ae Ri Park",
+                "+@id": "58648"
+            }
+        },
+        {
+            "+@gid": "2932468605",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Sung Hoo Park",
+                "+@id": "89295"
             }
         },
         {
@@ -454,6 +600,14 @@
             }
         },
         {
+            "+@gid": "3409335396",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Hye Jung Jo",
+                "+@id": "115396"
+            }
+        },
+        {
             "+@gid": "2095871118",
             "task": "Animation Director",
             "person": {
@@ -491,6 +645,14 @@
             "person": {
                 "+content": "Masataka Akai",
                 "+@id": "196277"
+            }
+        },
+        {
+            "+@gid": "529235900",
+            "task": "Animation Director",
+            "person": {
+                "+content": "BlackWing BinLan",
+                "+@id": "205978"
             }
         },
         {
@@ -635,6 +797,15 @@
             }
         },
         {
+            "+@gid": "3394645931",
+            "+@lang": "DE",
+            "role": "Ferio",
+            "person": {
+                "+content": "Ben Küch",
+                "+@id": "209472"
+            }
+        },
+        {
             "+@gid": "2580684348",
             "+@lang": "EN",
             "role": "Mokona",
@@ -680,12 +851,30 @@
             }
         },
         {
+            "+@gid": "924872704",
+            "+@lang": "EN",
+            "role": "Rayearth",
+            "person": {
+                "+content": "Ray Hurd",
+                "+@id": "126783"
+            }
+        },
+        {
             "+@gid": "1760323381",
             "+@lang": "EN",
             "role": "Presea",
             "person": {
                 "+content": "Morgan Lauré",
                 "+@id": "157958"
+            }
+        },
+        {
+            "+@gid": "714392321",
+            "+@lang": "EN",
+            "role": "Windom",
+            "person": {
+                "+content": "Aaron Michael",
+                "+@id": "164998"
             }
         },
         {
@@ -731,6 +920,15 @@
             "person": {
                 "+content": "Bradley Gareth",
                 "+@id": "213125"
+            }
+        },
+        {
+            "+@gid": "3517619648",
+            "+@lang": "EN",
+            "role": "Ceres",
+            "person": {
+                "+content": "Daniel Van Thomas",
+                "+@id": "228454"
             }
         },
         {
@@ -860,6 +1058,15 @@
             }
         },
         {
+            "+@gid": "1278241908",
+            "+@lang": "FR",
+            "role": "Ferio",
+            "person": {
+                "+content": "Fabian Finkels",
+                "+@id": "149540"
+            }
+        },
+        {
             "+@gid": "2614079319",
             "+@lang": "FR",
             "role": "Presea",
@@ -932,6 +1139,15 @@
             }
         },
         {
+            "+@gid": "3663807932",
+            "+@lang": "IT",
+            "role": "Ceres",
+            "person": {
+                "+content": "Francesco Pezzulli",
+                "+@id": "27626"
+            }
+        },
+        {
             "+@gid": "1969370360",
             "+@lang": "IT",
             "role": "Hikaru Shidō",
@@ -968,12 +1184,39 @@
             }
         },
         {
+            "+@gid": "2742878199",
+            "+@lang": "IT",
+            "role": "Lafarga",
+            "person": {
+                "+content": "Davide Albano",
+                "+@id": "71141"
+            }
+        },
+        {
             "+@gid": "2740546845",
             "+@lang": "IT",
             "role": "Presea",
             "person": {
                 "+content": "Emanuela Ionica",
                 "+@id": "113996"
+            }
+        },
+        {
+            "+@gid": "614716603",
+            "+@lang": "IT",
+            "role": "Windom",
+            "person": {
+                "+content": "Raffaele Proietti",
+                "+@id": "147383"
+            }
+        },
+        {
+            "+@gid": "2402095719",
+            "+@lang": "IT",
+            "role": "Caldina",
+            "person": {
+                "+content": "Jessica Bologna",
+                "+@id": "153007"
             }
         },
         {
@@ -986,6 +1229,15 @@
             }
         },
         {
+            "+@gid": "2310196932",
+            "+@lang": "IT",
+            "role": "Ascot",
+            "person": {
+                "+content": "Matteo Liofredi",
+                "+@id": "177049"
+            }
+        },
+        {
             "+@gid": "2195860355",
             "+@lang": "IT",
             "role": "Fu Hooji",
@@ -995,12 +1247,39 @@
             }
         },
         {
+            "+@gid": "1226258537",
+            "+@lang": "IT",
+            "role": "Ferio",
+            "person": {
+                "+content": "Lorenzo Del Romano",
+                "+@id": "245616"
+            }
+        },
+        {
             "+@gid": "3109807181",
             "+@lang": "IT",
             "role": "Mokona",
             "person": {
                 "+content": "Paola Moscelli",
                 "+@id": "246191"
+            }
+        },
+        {
+            "+@gid": "2204544935",
+            "+@lang": "JA",
+            "role": "Windom",
+            "person": {
+                "+content": "Hikaru Midorikawa",
+                "+@id": "546"
+            }
+        },
+        {
+            "+@gid": "1431406157",
+            "+@lang": "JA",
+            "role": "Rayearth",
+            "person": {
+                "+content": "Toshiyuki Morikawa",
+                "+@id": "692"
             }
         },
         {
@@ -1175,6 +1454,15 @@
             }
         },
         {
+            "+@gid": "3104747856",
+            "+@lang": "TL",
+            "role": "Clef",
+            "person": {
+                "+content": "Steven Bontogon",
+                "+@id": "62725"
+            }
+        },
+        {
             "+@gid": "3433413869",
             "+@lang": "TL",
             "role": "Princess Emeraude",
@@ -1246,6 +1534,6 @@
         }
     ],
     "+@date-added": "2025-10-17T07:45:22Z",
-    "+@date-last-modified-at": "2026-11-14T20:44:27Z",
-    "+@date-last-updated-at": "2026-11-14T20:44:27Z"
+    "+@date-last-modified-at": "2026-12-14T20:57:21Z",
+    "+@date-last-updated-at": "2026-12-14T20:57:21Z"
 }

@@ -4,12 +4,37 @@
     "+@type": "TV",
     "+@name": "Living It Up in Another World Until I Get Bored",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-14T05:44:00Z",
-    "related-prev": {
-        "+@rel": "adapted from",
-        "+@id": "41013"
-    },
+    "+@generated-on": "2026-12-14T19:59:53Z",
+    "related-prev": [
+        {
+            "+@rel": "part of",
+            "+@id": "37945"
+        },
+        {
+            "+@rel": "adapted from",
+            "+@id": "41013"
+        }
+    ],
     "info": [
+        {
+            "+@gid": "1180781546",
+            "+@type": "Picture",
+            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A41015-1180781546.1795860575.jpg",
+            "+@width": "141",
+            "+@height": "200",
+            "img": [
+                {
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A41015-1180781546.1795860575.jpg",
+                    "+@width": "141",
+                    "+@height": "200"
+                },
+                {
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A41015-1180781546.1795860575.jpg",
+                    "+@width": "424",
+                    "+@height": "600"
+                }
+            ]
+        },
         {
             "+content": "Living It Up in Another World Until I Get Bored",
             "+@gid": "2338022402",
@@ -29,22 +54,67 @@
             "+@lang": "JA"
         },
         {
+            "+content": "adventure",
+            "+@gid": "2460621682",
+            "+@type": "Genres"
+        },
+        {
             "+content": "fantasy",
             "+@gid": "1916420265",
             "+@type": "Genres"
         },
         {
-            "+content": "2027-01",
+            "+content": "A man in his thirties unexpectedly finds himself transported to a fantasy world governed by game-like rules, where levels, magic, and skills determine one's abilities. After gaining tremendous power with little effort, he has the choice of helping humanity, siding with the demons, or pursuing neither side. Instead, he decides to use his newfound abilities to live however he pleases, seeking amusement in his new world.",
+            "+@gid": "2299803059",
+            "+@type": "Plot Summary"
+        },
+        {
+            "+content": "2027-01-07",
             "+@gid": "2363548919",
             "+@type": "Vintage"
+        },
+        {
+            "+content": "TVアニメ「異世界道楽に飽きたら」",
+            "+@gid": "3050074866",
+            "+@type": "Official website",
+            "+@lang": "JA",
+            "+@href": "https://isekai-douraku.aniplex.co.jp/"
         }
     ],
-    "news": {
-        "+content": "<cite>Living It Up in Another World Until I Get Bored</cite> Novels Get TV Anime",
-        "+@datetime": "2026-11-13T16:37:14Z",
-        "+@href": "https://www.animenewsnetwork.com:/news/2026-11-13/living-it-up-in-another-world-until-i-get-bored-novels-get-tv-anime/.243798"
-    },
+    "news": [
+        {
+            "+content": "<cite>Living It Up in Another World Until I Get Bored</cite> Novels Get TV Anime",
+            "+@datetime": "2026-11-13T16:37:14Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-13/living-it-up-in-another-world-until-i-get-bored-novels-get-tv-anime/.243798"
+        },
+        {
+            "+content": "<cite>Living It Up in Another World Until I Get Bored</cite> Anime Announces Ending Song, January Debut",
+            "+@datetime": "2026-11-28T10:04:43Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-28/living-it-up-in-another-world-until-i-get-bored-anime-announces-ending-song-january-debut/.244273"
+        },
+        {
+            "+content": "<cite>Living It Up in Another World Until I Get Bored</cite> Anime's New Video Unveils Cast & Staff, January 7 Debut",
+            "+@datetime": "2026-12-02T06:37:07Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-02/living-it-up-in-another-world-until-i-get-bored-anime-new-video-unveils-cast-and-staff-january-7-/.244390"
+        }
+    ],
     "staff": [
+        {
+            "+@gid": "4012412692",
+            "task": "Director",
+            "person": {
+                "+content": "Poeyama",
+                "+@id": "116757"
+            }
+        },
+        {
+            "+@gid": "1330420066",
+            "task": "Music",
+            "person": {
+                "+content": "Morrigan",
+                "+@id": "115150"
+            }
+        },
         {
             "+@gid": "725032337",
             "task": "Original creator",
@@ -60,8 +130,99 @@
                 "+content": "Tomozo",
                 "+@id": "70482"
             }
+        },
+        {
+            "+@gid": "1723028079",
+            "task": "Sound Director",
+            "person": {
+                "+content": "Yūichi Imaizumi",
+                "+@id": "91367"
+            }
+        },
+        {
+            "+@gid": "3223867618",
+            "task": "Producer",
+            "person": {
+                "+content": "Tetsuya Urata",
+                "+@id": "134278"
+            }
+        }
+    ],
+    "cast": [
+        {
+            "+@gid": "2713703676",
+            "+@lang": "JA",
+            "role": "Grin",
+            "person": {
+                "+content": "Tomokazu Sugita",
+                "+@id": "910"
+            }
+        },
+        {
+            "+@gid": "2079464269",
+            "+@lang": "JA",
+            "role": "Erere",
+            "person": {
+                "+content": "Yōko Hikasa",
+                "+@id": "67797"
+            }
+        },
+        {
+            "+@gid": "1782787399",
+            "+@lang": "JA",
+            "role": "Somali",
+            "person": {
+                "+content": "Aya Uchida",
+                "+@id": "71069"
+            }
+        },
+        {
+            "+@gid": "1455286506",
+            "+@lang": "JA",
+            "role": "Enko",
+            "person": {
+                "+content": "Rumi Ōkubo",
+                "+@id": "88587"
+            }
+        },
+        {
+            "+@gid": "2436392472",
+            "+@lang": "JA",
+            "role": "Kiiko",
+            "person": {
+                "+content": "Sayumi Suzushiro",
+                "+@id": "170536"
+            }
+        },
+        {
+            "+@gid": "1890730355",
+            "+@lang": "JA",
+            "role": "Anko",
+            "person": {
+                "+content": "Mirii Fukushima",
+                "+@id": "223871"
+            }
+        }
+    ],
+    "credit": [
+        {
+            "+@gid": "2081966944",
+            "task": "Animation Production",
+            "company": {
+                "+content": "Imageworks Studio",
+                "+@id": "23023"
+            }
+        },
+        {
+            "+@gid": "1280491230",
+            "task": "Animation Production",
+            "company": {
+                "+content": "IMAGICA Infos",
+                "+@id": "24988"
+            }
         }
     ],
     "+@date-added": "2026-11-13T16:14:44Z",
-    "+@date-last-updated-at": "2026-11-14T06:28:00Z"
+    "+@date-last-modified-at": "2026-12-14T20:57:21Z",
+    "+@date-last-updated-at": "2026-12-14T20:57:21Z"
 }
