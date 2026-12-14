@@ -4,11 +4,17 @@
     "+@type": "manga",
     "+@name": "Moon of Ortona",
     "+@precision": "manga",
-    "+@generated-on": "2026-11-13T12:15:30Z",
-    "related-prev": {
-        "+@rel": "serialized in",
-        "+@id": "23525"
-    },
+    "+@generated-on": "2026-12-14T03:47:35Z",
+    "related-prev": [
+        {
+            "+@rel": "serialized in",
+            "+@id": "23525"
+        },
+        {
+            "+@rel": "serialized in",
+            "+@id": "38870"
+        }
+    ],
     "info": [
         {
             "+@gid": "516145265",
@@ -66,6 +72,21 @@
             "+content": "A romantic fantasy comic by Wamome Hamazono. Trivia the princess of the Moon Kingdom meets a mysterious boy named Licht during a festival and promises to travel the world with him when they grow up. Eight years later just as she prepares to set off her homeland is suddenly attacked and destroyed by a neighboring nation. Worse yet the leader of the invasion is Licht the very boy she yearned to see again. A compelling tale of revenge fate and tragic romance.",
             "+@gid": "2253426200",
             "+@type": "Plot Summary"
+        },
+        {
+            "+content": "2",
+            "+@gid": "1574272391",
+            "+@type": "Number of tankoubon"
+        },
+        {
+            "+content": "2023-08-22 to 2023-12-26 (serialized on Shonen Ace Plus)",
+            "+@gid": "2315927535",
+            "+@type": "Vintage"
+        },
+        {
+            "+content": "2024-04-26 (serialized on CMOA)",
+            "+@gid": "2481741795",
+            "+@type": "Vintage"
         }
     ],
     "staff": {
@@ -77,5 +98,6 @@
         }
     },
     "+@date-added": "2026-11-12T23:34:50Z",
-    "+@date-last-updated-at": "2026-11-13T12:15:32Z"
+    "+@date-last-modified-at": "2026-12-14T03:47:38Z",
+    "+@date-last-updated-at": "2026-12-14T03:47:38Z"
 }
