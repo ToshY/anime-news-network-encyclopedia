@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Sakamoto Days",
     "+@precision": "TV 3",
-    "+@generated-on": "2026-11-17T02:57:06Z",
+    "+@generated-on": "2026-12-17T05:56:17Z",
     "related-prev": {
         "+@rel": "sequel of",
         "+@id": "35291"
@@ -13,18 +13,18 @@
         {
             "+@gid": "3746068000",
             "+@type": "Picture",
-            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38152-3746068000.1782265901.jpg",
-            "+@width": "135",
+            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38152-3746068000.1794968435.jpg",
+            "+@width": "142",
             "+@height": "200",
             "img": [
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38152-3746068000.1782265901.jpg",
-                    "+@width": "135",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38152-3746068000.1794968435.jpg",
+                    "+@width": "142",
                     "+@height": "200"
                 },
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A38152-3746068000.1782265901.jpg",
-                    "+@width": "405",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A38152-3746068000.1794968435.jpg",
+                    "+@width": "426",
                     "+@height": "600"
                 }
             ]
@@ -102,9 +102,14 @@
             "+@type": "Plot Summary"
         },
         {
-            "+content": "2027-01",
+            "+content": "2027-01-18",
             "+@gid": "2805035802",
             "+@type": "Vintage"
+        },
+        {
+            "+content": "\"Papa wa Imada ni Juvenile\" by Creepy Nuts",
+            "+@gid": "1929037584",
+            "+@type": "Opening Theme"
         },
         {
             "+content": "TVアニメ『SAKAMOTO DAYS』公式サイト",
@@ -121,11 +126,18 @@
             "+@href": "https://sakamotodays.jp/en/"
         }
     ],
-    "news": {
-        "+content": "<cite>Sakamoto Days</cite> Season 2's Teaser Reveals New Cast, Updated Staff, January 2027 Debut",
-        "+@datetime": "2026-06-24T01:42:20Z",
-        "+@href": "https://www.animenewsnetwork.com:/news/2026-06-23/sakamoto-days-season-2-teaser-reveals-new-cast-updated-staff-january-2027-debut/.238861"
-    },
+    "news": [
+        {
+            "+content": "<cite>Sakamoto Days</cite> Season 2's Teaser Reveals New Cast, Updated Staff, January 2027 Debut",
+            "+@datetime": "2026-06-24T01:42:20Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-06-23/sakamoto-days-season-2-teaser-reveals-new-cast-updated-staff-january-2027-debut/.238861"
+        },
+        {
+            "+content": "<cite>Sakamoto Days</cite> Season 2's Trailer Unveils More Cast, Opening Song, January 18 Debut",
+            "+@datetime": "2026-11-18T02:00:08Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-17/sakamoto-days-season-2-trailer-unveils-more-cast-opening-song-january-18-debut/.243925"
+        }
+    ],
     "staff": [
         {
             "+@gid": "2075813059",
@@ -178,12 +190,30 @@
     ],
     "cast": [
         {
+            "+@gid": "3189093420",
+            "+@lang": "JA",
+            "role": "Carolina Reaper",
+            "person": {
+                "+content": "Kazuya Nakai",
+                "+@id": "551"
+            }
+        },
+        {
             "+@gid": "3261762903",
             "+@lang": "JA",
             "role": "Tarō Sakamoto",
             "person": {
                 "+content": "Tomokazu Sugita",
                 "+@id": "910"
+            }
+        },
+        {
+            "+@gid": "2434347269",
+            "+@lang": "JA",
+            "role": "Byōdō",
+            "person": {
+                "+content": "Kenyū Horiuchi",
+                "+@id": "1007"
             }
         },
         {
@@ -211,6 +241,15 @@
             "person": {
                 "+content": "Mamiko Noto",
                 "+@id": "3166"
+            }
+        },
+        {
+            "+@gid": "1687653930",
+            "+@lang": "JA",
+            "role": "Club Jam",
+            "person": {
+                "+content": "Kishō Taniyama",
+                "+@id": "8073"
             }
         },
         {
@@ -394,6 +433,6 @@
         }
     },
     "+@date-added": "2025-12-20T07:17:36Z",
-    "+@date-last-modified-at": "2026-11-17T02:57:13Z",
-    "+@date-last-updated-at": "2026-11-17T02:57:13Z"
+    "+@date-last-modified-at": "2026-12-17T05:56:23Z",
+    "+@date-last-updated-at": "2026-12-17T05:56:23Z"
 }
