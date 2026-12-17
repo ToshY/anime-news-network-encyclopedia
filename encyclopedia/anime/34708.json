@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Certain Dark Item",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-16T06:20:04Z",
+    "+@generated-on": "2026-12-17T20:35:02Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "34706"
@@ -78,6 +78,11 @@
             "+@type": "Running time"
         },
         {
+            "+content": "11",
+            "+@gid": "903578968",
+            "+@type": "Number of episodes"
+        },
+        {
             "+content": "2026-10-09",
             "+@gid": "2004051286",
             "+@type": "Vintage"
@@ -102,7 +107,7 @@
     ],
     "ratings": {
         "+@nb_votes": "7",
-        "+@weighted_score": "4.3913"
+        "+@weighted_score": "4.3872"
     },
     "news": [
         {
@@ -194,6 +199,22 @@
             "person": {
                 "+content": "Toshinori Watanabe",
                 "+@id": "34443"
+            }
+        },
+        {
+            "+@gid": "3385899625",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Shigeki Kimoto",
+                "+@id": "41087"
+            }
+        },
+        {
+            "+@gid": "827687214",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Shunji Maki",
+                "+@id": "85354"
             }
         },
         {
@@ -365,6 +386,14 @@
             }
         },
         {
+            "+@gid": "2924884973",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Shizuka Izumi",
+                "+@id": "103303"
+            }
+        },
+        {
             "+@gid": "2141084771",
             "task": "Animation Director",
             "person": {
@@ -394,6 +423,14 @@
             "person": {
                 "+content": "Yukie Nagatsuka",
                 "+@id": "201942"
+            }
+        },
+        {
+            "+@gid": "1863706784",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Hiroki Ishida",
+                "+@id": "224069"
             }
         },
         {
@@ -560,6 +597,6 @@
         }
     ],
     "+@date-added": "2025-02-16T19:35:37Z",
-    "+@date-last-modified-at": "2026-11-16T06:34:34Z",
-    "+@date-last-updated-at": "2026-11-16T06:34:34Z"
+    "+@date-last-modified-at": "2026-12-17T20:35:07Z",
+    "+@date-last-updated-at": "2026-12-17T20:35:07Z"
 }
