@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Arcanadea",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-17T02:57:09Z",
+    "+@generated-on": "2026-12-18T05:28:01Z",
     "related-prev": {
         "+@rel": "related to",
         "+@id": "36827"
@@ -47,14 +47,34 @@
             "+@lang": "JA"
         },
         {
+            "+content": "fantasy",
+            "+@gid": "2455921495",
+            "+@type": "Genres"
+        },
+        {
+            "+content": "science fiction",
+            "+@gid": "1926496700",
+            "+@type": "Genres"
+        },
+        {
             "+content": "In the near future, the discovery of a new energy source called Arcana Particles leads to rapid technological advancements, including the creation of Eden, the world's largest virtual space server. Within it, the VRMMO game Arcanadea offers players a fantasy world to explore. However, an explosion at Eden Industries during a maintenance operation triggers mysterious changes across the real world, including abnormal weather, disappearances, communication issues and unexplained physical enhancements.",
             "+@gid": "2252732814",
             "+@type": "Plot Summary"
         },
         {
-            "+content": "2027-01",
+            "+content": "2027-01-09",
             "+@gid": "2353133111",
             "+@type": "Vintage"
+        },
+        {
+            "+content": "\"Dear You\" (ディアユー) by Sou",
+            "+@gid": "860067920",
+            "+@type": "Opening Theme"
+        },
+        {
+            "+content": "\"Aimuchi\" (アイムチ) by SILENT SIREN",
+            "+@gid": "1420123145",
+            "+@type": "Ending Theme"
         },
         {
             "+content": "TVアニメ『アルカナディア』公式サイト",
@@ -84,6 +104,21 @@
             "+content": "<cite>Arcanadea</cite> TV Anime Reveals More Cast, January 2027 Debut in Video",
             "+@datetime": "2026-08-29T07:56:08Z",
             "+@href": "https://www.animenewsnetwork.com:/news/2026-08-29/arcanadea-tv-anime-reveals-more-cast-january-2027-debut-in-video/.241107"
+        },
+        {
+            "+content": "<cite>Arcanadea</cite> TV Anime Casts M.A.O, Ai Kakuma",
+            "+@datetime": "2026-11-26T10:47:55Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-26/arcanadea-tv-anime-casts-m.a.o-ai-kakuma/.244225"
+        },
+        {
+            "+content": "<cite>Arcanadea</cite> TV Anime Reveals More Cast, Theme Song Artists, January 9 Premiere",
+            "+@datetime": "2026-12-11T15:42:09Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-11/arcanadea-tv-anime-reveals-more-cast-theme-song-artists-january-9-premiere/.244701"
+        },
+        {
+            "+content": "Crunchyroll Announces Release Schedule for Winter 2027 Season",
+            "+@datetime": "2026-12-15T19:38:37Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-15/crunchyroll-announces-release-schedule-for-winter-2027-season/.244816"
         }
     ],
     "staff": [
@@ -128,11 +163,35 @@
             }
         },
         {
+            "+@gid": "3878080418",
+            "task": "Art Director",
+            "person": {
+                "+content": "Hirotsugu Kakoi",
+                "+@id": "69336"
+            }
+        },
+        {
             "+@gid": "3787130022",
             "task": "Animation Character Design",
             "person": {
                 "+content": "Kumoha Arakawa",
                 "+@id": "301537"
+            }
+        },
+        {
+            "+@gid": "2803535480",
+            "task": "3D Director",
+            "person": {
+                "+content": "Takuji Goshima",
+                "+@id": "145186"
+            }
+        },
+        {
+            "+@gid": "3311662694",
+            "task": "Director of Photography",
+            "person": {
+                "+content": "Takahiro Kita",
+                "+@id": "83604"
             }
         },
         {
@@ -146,12 +205,39 @@
     ],
     "cast": [
         {
+            "+@gid": "3584615273",
+            "+@lang": "JA",
+            "role": "Nova",
+            "person": {
+                "+content": "Ryōtarō Okiayu",
+                "+@id": "718"
+            }
+        },
+        {
+            "+@gid": "3462578892",
+            "+@lang": "JA",
+            "role": "Commander Chiba",
+            "person": {
+                "+content": "Tomokazu Sugita",
+                "+@id": "910"
+            }
+        },
+        {
             "+@gid": "3237550951",
             "+@lang": "JA",
             "role": "Rin Kirinoue",
             "person": {
                 "+content": "Mai Kanno",
                 "+@id": "58546"
+            }
+        },
+        {
+            "+@gid": "2789218303",
+            "+@lang": "JA",
+            "role": "Stella",
+            "person": {
+                "+content": "Yōko Hikasa",
+                "+@id": "67797"
             }
         },
         {
@@ -170,6 +256,24 @@
             "person": {
                 "+content": "Nobunaga Shimazaki",
                 "+@id": "86706"
+            }
+        },
+        {
+            "+@gid": "1543768000",
+            "+@lang": "JA",
+            "role": "Soffiera",
+            "person": {
+                "+content": "Ai Kakuma",
+                "+@id": "109103"
+            }
+        },
+        {
+            "+@gid": "2327756539",
+            "+@lang": "JA",
+            "role": "Ermeda",
+            "person": {
+                "+content": "M.A.O",
+                "+@id": "123756"
             }
         },
         {
@@ -218,6 +322,6 @@
         }
     },
     "+@date-added": "2024-12-20T07:57:56Z",
-    "+@date-last-modified-at": "2026-11-17T02:57:13Z",
-    "+@date-last-updated-at": "2026-11-17T02:57:13Z"
+    "+@date-last-modified-at": "2026-12-18T05:28:03Z",
+    "+@date-last-updated-at": "2026-12-18T05:28:03Z"
 }

@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill",
     "+@precision": "TV 3",
-    "+@generated-on": "2026-11-17T02:48:43Z",
+    "+@generated-on": "2026-12-18T05:19:06Z",
     "related-prev": {
         "+@rel": "sequel of",
         "+@id": "32835"
@@ -142,8 +142,9 @@
         }
     ],
     "ratings": {
-        "+@nb_votes": "3",
-        "+@weighted_score": "7.0076"
+        "+@nb_votes": "28",
+        "+@weighted_score": "6.9009",
+        "+@bayesian_score": "7.07121"
     },
     "episode": [
         {
@@ -209,6 +210,38 @@
                 "+@gid": "1976076491",
                 "+@lang": "EN"
             }
+        },
+        {
+            "+@num": "33",
+            "title": {
+                "+content": "Long-Standing Feelings",
+                "+@gid": "2771273927",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "34",
+            "title": {
+                "+content": "Two Exceptional Talents",
+                "+@gid": "2190172334",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "35",
+            "title": {
+                "+content": "Assassin",
+                "+@gid": "3620073729",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "36",
+            "title": {
+                "+content": "Reunion",
+                "+@gid": "1702221898",
+                "+@lang": "EN"
+            }
         }
     ],
     "news": [
@@ -246,6 +279,16 @@
             "+content": "Japanese Animation TV Ranking, November 2-8",
             "+@datetime": "2026-11-14T10:15:00Z",
             "+@href": "https://www.animenewsnetwork.com:/news/2026-11-14/japanese-animation-tv-ranking-november-2-8/.243787"
+        },
+        {
+            "+content": "<cite>'As a Reincarnated Aristocrat, I'll Use My Appraisal Skill'</cite> Season 3's New Video Announces More Cast",
+            "+@datetime": "2026-11-23T00:39:33Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-22/as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-season-3-new-video-announces-more-cast/.244094"
+        },
+        {
+            "+content": "Japanese Animation TV Ranking, November 16-22",
+            "+@datetime": "2026-11-28T06:30:00Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-28/japanese-animation-tv-ranking-november-16-22/.244250"
         }
     ],
     "staff": [
@@ -298,6 +341,14 @@
             }
         },
         {
+            "+@gid": "3603027248",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Akira Nishimori",
+                "+@id": "4459"
+            }
+        },
+        {
             "+@gid": "1326802680",
             "task": "Storyboard",
             "person": {
@@ -346,6 +397,14 @@
             }
         },
         {
+            "+@gid": "3062247493",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Yō Nakano",
+                "+@id": "57971"
+            }
+        },
+        {
             "+@gid": "2534522246",
             "task": "Episode Director",
             "person": {
@@ -383,6 +442,14 @@
             "person": {
                 "+content": "Kōsuke Fujimoto",
                 "+@id": "245108"
+            }
+        },
+        {
+            "+@gid": "1086986422",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Gōtarō Kikuchi",
+                "+@id": "301661"
             }
         },
         {
@@ -458,6 +525,14 @@
             }
         },
         {
+            "+@gid": "1737934146",
+            "task": "Chief Animation Director",
+            "person": {
+                "+content": "Tadashi Sakazaki",
+                "+@id": "4088"
+            }
+        },
+        {
             "+@gid": "1184847759",
             "task": "Chief Animation Director",
             "person": {
@@ -479,6 +554,14 @@
             "person": {
                 "+content": "Chizuru Kobayashi",
                 "+@id": "29715"
+            }
+        },
+        {
+            "+@gid": "2777756568",
+            "task": "Chief Animation Director",
+            "person": {
+                "+content": "Taeko Hori",
+                "+@id": "32165"
             }
         },
         {
@@ -506,6 +589,22 @@
             }
         },
         {
+            "+@gid": "2163521057",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Shinichi Yamaoka",
+                "+@id": "483"
+            }
+        },
+        {
+            "+@gid": "1480064739",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Tadashi Sakazaki",
+                "+@id": "4088"
+            }
+        },
+        {
             "+@gid": "1393517416",
             "task": "Animation Director",
             "person": {
@@ -522,6 +621,22 @@
             }
         },
         {
+            "+@gid": "3187330538",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Meiju Maeda",
+                "+@id": "16745"
+            }
+        },
+        {
+            "+@gid": "1896880501",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Masahiko Itojima",
+                "+@id": "21363"
+            }
+        },
+        {
             "+@gid": "1540743870",
             "task": "Animation Director",
             "person": {
@@ -535,6 +650,30 @@
             "person": {
                 "+content": "Chizuru Kobayashi",
                 "+@id": "29715"
+            }
+        },
+        {
+            "+@gid": "2171901409",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Taeko Hori",
+                "+@id": "32165"
+            }
+        },
+        {
+            "+@gid": "953435859",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Takuya Matsumura",
+                "+@id": "32166"
+            }
+        },
+        {
+            "+@gid": "2356386366",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Hiroyuki Shimizu",
+                "+@id": "33124"
             }
         },
         {
@@ -591,6 +730,14 @@
             "person": {
                 "+content": "Kaoru Maehara",
                 "+@id": "56219"
+            }
+        },
+        {
+            "+@gid": "1845033292",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Yūko Yahiro",
+                "+@id": "75641"
             }
         },
         {
@@ -722,6 +869,22 @@
             }
         },
         {
+            "+@gid": "894508123",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Feng Liu",
+                "+@id": "194084"
+            }
+        },
+        {
+            "+@gid": "2039182496",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Wen He",
+                "+@id": "230188"
+            }
+        },
+        {
             "+@gid": "3558007286",
             "task": "Animation Director",
             "person": {
@@ -735,6 +898,22 @@
             "person": {
                 "+content": "Hangcen Jiang",
                 "+@id": "242466"
+            }
+        },
+        {
+            "+@gid": "2183703096",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Bing Yang Zhu",
+                "+@id": "270229"
+            }
+        },
+        {
+            "+@gid": "2198193582",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Ye Rim Cho",
+                "+@id": "274431"
             }
         },
         {
@@ -759,6 +938,14 @@
             "person": {
                 "+content": "Tsukasa Higashino",
                 "+@id": "292316"
+            }
+        },
+        {
+            "+@gid": "1832304983",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Dou Dou",
+                "+@id": "302881"
             }
         },
         {
@@ -792,9 +979,122 @@
                 "+content": "Kōji Yamakoshi",
                 "+@id": "38465"
             }
+        },
+        {
+            "+@gid": "2264543337",
+            "task": "Executive producer",
+            "person": {
+                "+content": "Kozue Kananiwa",
+                "+@id": "39394"
+            }
+        },
+        {
+            "+@gid": "2456643854",
+            "task": "Executive producer",
+            "person": {
+                "+content": "Shin Furukawa",
+                "+@id": "97434"
+            }
+        },
+        {
+            "+@gid": "2104904548",
+            "task": "Executive producer",
+            "person": {
+                "+content": "Hayato Saga",
+                "+@id": "97574"
+            }
+        },
+        {
+            "+@gid": "2469754464",
+            "task": "Executive producer",
+            "person": {
+                "+content": "Katsuki Aoyama",
+                "+@id": "119277"
+            }
+        },
+        {
+            "+@gid": "899886527",
+            "task": "Executive producer",
+            "person": {
+                "+content": "Nobuhiko Kurosu",
+                "+@id": "166300"
+            }
+        },
+        {
+            "+@gid": "583693682",
+            "task": "Executive producer",
+            "person": {
+                "+content": "Masaya Imaizumi",
+                "+@id": "210666"
+            }
+        },
+        {
+            "+@gid": "1827042950",
+            "task": "Executive producer",
+            "person": {
+                "+content": "Shunsuke Matsuda",
+                "+@id": "217570"
+            }
+        },
+        {
+            "+@gid": "323003783",
+            "task": "Executive producer",
+            "person": {
+                "+content": "Yūsuke Ōnuki",
+                "+@id": "217769"
+            }
+        },
+        {
+            "+@gid": "2736166317",
+            "task": "Producer",
+            "person": {
+                "+content": "Wataru Tanaka",
+                "+@id": "16452"
+            }
+        },
+        {
+            "+@gid": "334023979",
+            "task": "Producer",
+            "person": {
+                "+content": "Tsutomu Tachibana",
+                "+@id": "202842"
+            }
+        },
+        {
+            "+@gid": "2719272621",
+            "task": "Producer",
+            "person": {
+                "+content": "Hiroki Kurikami",
+                "+@id": "210283"
+            }
+        },
+        {
+            "+@gid": "2641366259",
+            "task": "Producer",
+            "person": {
+                "+content": "Kento Suzuki",
+                "+@id": "247032"
+            }
+        },
+        {
+            "+@gid": "3336685987",
+            "task": "Producer",
+            "person": {
+                "+content": "Tomohiro Shibata",
+                "+@id": "271562"
+            }
         }
     ],
     "cast": [
+        {
+            "+@gid": "2902826727",
+            "+@lang": "EN",
+            "role": "Rikuya Fujimiya",
+            "person": {
+                "+content": "Eric Vale",
+                "+@id": "1388"
+            }
+        },
         {
             "+@gid": "1331937130",
             "+@lang": "EN",
@@ -895,6 +1195,15 @@
             }
         },
         {
+            "+@gid": "1765374356",
+            "+@lang": "JA",
+            "role": "Virge Sammado",
+            "person": {
+                "+content": "Kōsuke Toriumi",
+                "+@id": "3445"
+            }
+        },
+        {
             "+@gid": "2488264620",
             "+@lang": "JA",
             "role": "Mireille Grangeon",
@@ -946,6 +1255,15 @@
             "person": {
                 "+content": "Natsumi Fujiwara",
                 "+@id": "109744"
+            }
+        },
+        {
+            "+@gid": "3350475204",
+            "+@lang": "JA",
+            "role": "Keefe Venge",
+            "person": {
+                "+content": "Ayumu Murase",
+                "+@id": "113308"
             }
         },
         {
@@ -1012,6 +1330,15 @@
             }
         },
         {
+            "+@gid": "2567534244",
+            "+@lang": "JA",
+            "role": "Enan Lugez",
+            "person": {
+                "+content": "Anna Nagase",
+                "+@id": "196760"
+            }
+        },
+        {
             "+@gid": "1069642425",
             "+@lang": "JA",
             "role": "Rikuya Fujimiya",
@@ -1030,6 +1357,6 @@
         }
     },
     "+@date-added": "2024-12-22T16:54:40Z",
-    "+@date-last-modified-at": "2026-11-17T02:57:13Z",
-    "+@date-last-updated-at": "2026-11-17T02:57:13Z"
+    "+@date-last-modified-at": "2026-12-18T05:28:03Z",
+    "+@date-last-updated-at": "2026-12-18T05:28:03Z"
 }

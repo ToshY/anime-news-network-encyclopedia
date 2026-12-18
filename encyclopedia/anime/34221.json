@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Red Cat Ramen",
     "+@precision": "TV 2",
-    "+@generated-on": "2026-11-17T02:57:09Z",
+    "+@generated-on": "2026-12-18T05:28:01Z",
     "related-prev": {
         "+@rel": "sequel of",
         "+@id": "30862"
@@ -13,24 +13,24 @@
         {
             "+@gid": "1859003065",
             "+@type": "Picture",
-            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A34221-1859003065.1781926886.jpg",
+            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A34221-1859003065.1795813047.jpg",
             "+@width": "142",
             "+@height": "200",
             "img": [
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A34221-1859003065.1781926886.jpg",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A34221-1859003065.1795813047.jpg",
                     "+@width": "142",
                     "+@height": "200"
                 },
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A34221-1859003065.1781926886.jpg",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A34221-1859003065.1795813047.jpg",
                     "+@width": "425",
                     "+@height": "600"
                 },
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/images/encyc/A34221-1859003065.1781926886.jpg",
-                    "+@width": "438",
-                    "+@height": "619"
+                    "+@src": "https://cdn.animenewsnetwork.com/images/encyc/A34221-1859003065.1795813047.jpg",
+                    "+@width": "657",
+                    "+@height": "928"
                 }
             ]
         },
@@ -68,9 +68,19 @@
             "+@type": "Plot Summary"
         },
         {
-            "+content": "2027-01",
+            "+content": "2027-01-10",
             "+@gid": "1278163660",
             "+@type": "Vintage"
+        },
+        {
+            "+content": "\"Kaette Oide\" (帰っておいで) by Rikon Densetsu",
+            "+@gid": "3300412300",
+            "+@type": "Opening Theme"
+        },
+        {
+            "+content": "\"Akari.\" by Hana Hope",
+            "+@gid": "2646089163",
+            "+@type": "Ending Theme"
         },
         {
             "+content": "アニメ『ラーメン赤猫』公式サイト",
@@ -87,11 +97,23 @@
             "+@href": "https://ramenakaneko.com/en/"
         }
     ],
-    "news": {
-        "+content": "<cite>Red Cat Ramen</cite> Anime's 2nd Season Reveals More Cast, January 2027 Debut",
-        "+@datetime": "2026-06-20T05:00:04Z",
-        "+@href": "https://www.animenewsnetwork.com:/news/2026-06-20/red-cat-ramen-anime-2nd-season-reveals-more-cast-january-2027-debut/.238720"
-    },
+    "news": [
+        {
+            "+content": "<cite>Red Cat Ramen</cite> Anime's 2nd Season Reveals More Cast, January 2027 Debut",
+            "+@datetime": "2026-06-20T05:00:04Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-06-20/red-cat-ramen-anime-2nd-season-reveals-more-cast-january-2027-debut/.238720"
+        },
+        {
+            "+content": "<cite>Red Cat Ramen</cite> Anime's 2nd Season Reveals Main Promo Video, January 10 Debut",
+            "+@datetime": "2026-11-27T10:57:31Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-27/red-cat-ramen-anime-2nd-season-reveals-main-promo-video-january-10-debut/.244255"
+        },
+        {
+            "+content": "<cite>Red Cat Ramen</cite> Anime Season 2 Casts Show Hayami, Shiori Izawa",
+            "+@datetime": "2026-12-13T15:05:11Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-13/red-cat-ramen-anime-season-2-casts-show-hayami-shiori-izawa/.244743"
+        }
+    ],
     "staff": [
         {
             "+@gid": "2991310815",
@@ -202,6 +224,15 @@
             }
         },
         {
+            "+@gid": "2077966512",
+            "+@lang": "JA",
+            "role": "Ushimitsumaru",
+            "person": {
+                "+content": "Show Hayami",
+                "+@id": "4128"
+            }
+        },
+        {
             "+@gid": "3325567183",
             "+@lang": "JA",
             "role": "Bunzō",
@@ -217,6 +248,15 @@
             "person": {
                 "+content": "Saori Hayami",
                 "+@id": "63462"
+            }
+        },
+        {
+            "+@gid": "1306805431",
+            "+@lang": "JA",
+            "role": "Tetra",
+            "person": {
+                "+content": "Shiori Izawa",
+                "+@id": "74850"
             }
         },
         {
@@ -274,6 +314,6 @@
         }
     ],
     "+@date-added": "2024-12-20T22:13:08Z",
-    "+@date-last-modified-at": "2026-11-17T02:57:13Z",
-    "+@date-last-updated-at": "2026-11-17T02:57:13Z"
+    "+@date-last-modified-at": "2026-12-18T05:28:03Z",
+    "+@date-last-updated-at": "2026-12-18T05:28:03Z"
 }
