@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Diary of a Middle-Aged Sage's Carefree Life in Another World",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-19T23:03:42Z",
+    "+@generated-on": "2026-12-19T22:50:44Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "27493"
@@ -13,17 +13,17 @@
         {
             "+@gid": "3747413487",
             "+@type": "Picture",
-            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A39176-3747413487.1776821997.jpg",
+            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A39176-3747413487.1796419086.jpg",
             "+@width": "141",
             "+@height": "200",
             "img": [
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A39176-3747413487.1776821997.jpg",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A39176-3747413487.1796419086.jpg",
                     "+@width": "141",
                     "+@height": "200"
                 },
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A39176-3747413487.1776821997.jpg",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A39176-3747413487.1796419086.jpg",
                     "+@width": "424",
                     "+@height": "600"
                 }
@@ -68,9 +68,19 @@
             "+@type": "Plot Summary"
         },
         {
-            "+content": "2027-01",
-            "+@gid": "3696557319",
+            "+content": "2027-01-04",
+            "+@gid": "3336352614",
             "+@type": "Vintage"
+        },
+        {
+            "+content": "\"Sekai wa Ore o Yasumasenai\" (世界は俺を休ませない) by Crazy Ken Band",
+            "+@gid": "3396702116",
+            "+@type": "Opening Theme"
+        },
+        {
+            "+content": "\"Are Kore Dive\" (あれこれダイブ) by Saya Aizawa",
+            "+@gid": "2164225718",
+            "+@type": "Ending Theme"
         },
         {
             "+content": "TVアニメ「アラフォー賢者の異世界生活日記」公式サイト",
@@ -80,11 +90,23 @@
             "+@href": "https://arafo-kenja.com/"
         }
     ],
-    "news": {
-        "+content": "<cite>The Diary of a Middle-Aged Sage's Carefree Life in Another World</cite> Anime's Teaser Unveils Tomokazu Sugita in Cast, January Debut",
-        "+@datetime": "2026-09-18T03:17:56Z",
-        "+@href": "https://www.animenewsnetwork.com:/news/2026-09-17/the-diary-of-a-middle-aged-sage-carefree-life-in-another-world-anime-teaser-unveils-tomokazu-sugita-/.241928"
-    },
+    "news": [
+        {
+            "+content": "<cite>The Diary of a Middle-Aged Sage's Carefree Life in Another World</cite> Anime's Teaser Unveils Tomokazu Sugita in Cast, January Debut",
+            "+@datetime": "2026-09-18T03:17:56Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-09-17/the-diary-of-a-middle-aged-sage-carefree-life-in-another-world-anime-teaser-unveils-tomokazu-sugita-/.241928"
+        },
+        {
+            "+content": "<cite>The Diary of a Middle-Aged Sage's Carefree Life in Another World</cite> TV Anime Reveals January 4 Debut in Video",
+            "+@datetime": "2026-12-04T10:54:33Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-04/the-diary-of-a-middle-aged-sage-carefree-life-in-another-world-tv-anime-reveals-january-4-debut-in-/.244474"
+        },
+        {
+            "+content": "Crunchyroll Announces Release Schedule for Winter 2027 Season",
+            "+@datetime": "2026-12-15T19:38:37Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-15/crunchyroll-announces-release-schedule-for-winter-2027-season/.244816"
+        }
+    ],
     "staff": [
         {
             "+@gid": "1456821197",
@@ -100,6 +122,14 @@
             "person": {
                 "+content": "Hiroko Kanasugi",
                 "+@id": "118061"
+            }
+        },
+        {
+            "+@gid": "2110114637",
+            "task": "Music",
+            "person": {
+                "+content": "yamazo",
+                "+@id": "104798"
             }
         },
         {
@@ -125,17 +155,79 @@
                 "+content": "Mariko Fujita",
                 "+@id": "6664"
             }
+        },
+        {
+            "+@gid": "1866267139",
+            "task": "Art Director",
+            "person": {
+                "+content": "Daisuke Suzuki",
+                "+@id": "173130"
+            }
+        },
+        {
+            "+@gid": "2176505370",
+            "task": "Sound Director",
+            "person": {
+                "+content": "Yoshikazu Iwanami",
+                "+@id": "979"
+            }
+        },
+        {
+            "+@gid": "2124312369",
+            "task": "Director of Photography",
+            "person": {
+                "+content": "Kōhei Tanada",
+                "+@id": "77002"
+            }
         }
     ],
-    "cast": {
-        "+@gid": "2986006341",
-        "+@lang": "JA",
-        "role": "Zelos Merlin",
-        "person": {
-            "+content": "Tomokazu Sugita",
-            "+@id": "910"
+    "cast": [
+        {
+            "+@gid": "2986006341",
+            "+@lang": "JA",
+            "role": "Zelos Merlin",
+            "person": {
+                "+content": "Tomokazu Sugita",
+                "+@id": "910"
+            }
+        },
+        {
+            "+@gid": "1277162583",
+            "+@lang": "JA",
+            "role": "Celestina van Solestia",
+            "person": {
+                "+content": "Saya Aizawa",
+                "+@id": "154564"
+            }
+        },
+        {
+            "+@gid": "1003976292",
+            "+@lang": "JA",
+            "role": "Zweit van Solestia",
+            "person": {
+                "+content": "Takahide Ishii",
+                "+@id": "167210"
+            }
+        },
+        {
+            "+@gid": "1800760489",
+            "+@lang": "JA",
+            "role": "Lucerys",
+            "person": {
+                "+content": "Mayuko Kazama",
+                "+@id": "195565"
+            }
+        },
+        {
+            "+@gid": "2106169800",
+            "+@lang": "JA",
+            "role": "Iris",
+            "person": {
+                "+content": "Momoka Terasawa",
+                "+@id": "231450"
+            }
         }
-    },
+    ],
     "credit": {
         "+@gid": "1958601414",
         "task": "Animation Production",
@@ -145,6 +237,6 @@
         }
     },
     "+@date-added": "2026-04-21T21:38:46Z",
-    "+@date-last-modified-at": "2026-11-19T23:03:50Z",
-    "+@date-last-updated-at": "2026-11-19T23:03:50Z"
+    "+@date-last-modified-at": "2026-12-19T23:04:17Z",
+    "+@date-last-updated-at": "2026-12-19T23:04:17Z"
 }
