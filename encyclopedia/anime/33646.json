@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Warrior Princess and the Barbaric King",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-18T07:32:40Z",
+    "+@generated-on": "2026-12-19T14:14:40Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "28496"
@@ -54,6 +54,11 @@
             "+@lang": "JA"
         },
         {
+            "+content": "comedy",
+            "+@gid": "3306194827",
+            "+@type": "Genres"
+        },
+        {
             "+content": "fantasy",
             "+@gid": "1756777017",
             "+@type": "Genres"
@@ -62,6 +67,21 @@
             "+content": "romance",
             "+@gid": "2956332080",
             "+@type": "Genres"
+        },
+        {
+            "+content": "ecchi",
+            "+@gid": "342260189",
+            "+@type": "Themes"
+        },
+        {
+            "+content": "monsters",
+            "+@gid": "3022522128",
+            "+@type": "Themes"
+        },
+        {
+            "+content": "TA",
+            "+@gid": "1646393040",
+            "+@type": "Objectionable content"
         },
         {
             "+content": "Serafina, the West’s fiercest knight, expected torture when captured by barbarians. Instead, she got a marriage proposal. Marrying her sworn enemy is a hard no. But after seeing her wedding captor’s culture and very pretty face, she may be tempted to swap her sword for a wedding veil.",
@@ -103,8 +123,8 @@
     ],
     "ratings": {
         "+@nb_votes": "70",
-        "+@weighted_score": "6.7228",
-        "+@bayesian_score": "6.83196"
+        "+@weighted_score": "6.7234",
+        "+@bayesian_score": "6.83245"
     },
     "episode": [
         {
@@ -819,6 +839,15 @@
             }
         },
         {
+            "+@gid": "578561955",
+            "+@lang": "EN",
+            "role": "Alyssa Malcius",
+            "person": {
+                "+content": "Molly Searcy",
+                "+@id": "121492"
+            }
+        },
+        {
             "+@gid": "2238835307",
             "+@lang": "EN",
             "role": "Vyufumec",
@@ -1125,6 +1154,6 @@
         }
     },
     "+@date-added": "2024-10-04T00:24:17Z",
-    "+@date-last-modified-at": "2026-11-18T07:32:43Z",
-    "+@date-last-updated-at": "2026-11-18T07:32:43Z"
+    "+@date-last-modified-at": "2026-12-19T14:14:45Z",
+    "+@date-last-updated-at": "2026-12-19T14:14:45Z"
 }
