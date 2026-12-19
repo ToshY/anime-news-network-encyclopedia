@@ -4,15 +4,21 @@
     "+@type": "TV",
     "+@name": "CHOPPER's",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-19T01:53:28Z",
+    "+@generated-on": "2026-12-19T05:17:28Z",
     "related-prev": {
         "+@rel": "spinoff of",
         "+@id": "836"
     },
-    "related-next": {
-        "+@id": "39967",
-        "+@rel": "related"
-    },
+    "related-next": [
+        {
+            "+@id": "39967",
+            "+@rel": "related"
+        },
+        {
+            "+@id": "41563",
+            "+@rel": "sequel"
+        }
+    ],
     "info": [
         {
             "+@gid": "2162002966",
@@ -58,11 +64,18 @@
             "+@href": "https://choppers.onepiece-base.com/"
         }
     ],
-    "news": {
-        "+content": "<cite>One Piece</cite> Character Tony Tony Chopper Gets Own Mini-Anime on January 5",
-        "+@datetime": "2025-12-21T09:15:46Z",
-        "+@href": "https://www.animenewsnetwork.com:/news/2025-12-21/one-piece-character-tony-tony-chopper-gets-own-mini-anime-on-january-5/.232351"
-    },
+    "news": [
+        {
+            "+content": "<cite>One Piece</cite> Character Tony Tony Chopper Gets Own Mini-Anime on January 5",
+            "+@datetime": "2025-12-21T09:15:46Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2025-12-21/one-piece-character-tony-tony-chopper-gets-own-mini-anime-on-january-5/.232351"
+        },
+        {
+            "+content": "<cite>One Piece</cite> Spinoff Mini-Anime <cite>Chopper's</cite> Gets 2nd Season",
+            "+@datetime": "2026-12-06T05:50:59Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-06/one-piece-spinoff-mini-anime-chopper-gets-2nd-season/.244517"
+        }
+    ],
     "staff": {
         "+@gid": "3146824108",
         "task": "Original creator",
@@ -81,5 +94,6 @@
         }
     },
     "+@date-added": "2025-12-21T04:24:19Z",
-    "+@date-last-updated-at": "2026-11-19T01:53:32Z"
+    "+@date-last-modified-at": "2026-12-19T05:17:33Z",
+    "+@date-last-updated-at": "2026-12-19T05:17:33Z"
 }
