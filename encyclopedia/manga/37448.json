@@ -2,9 +2,9 @@
     "+@id": "37448",
     "+@gid": "2157034438",
     "+@type": "manga",
-    "+@name": "Kozure Orc",
+    "+@name": "Orc with a Child",
     "+@precision": "manga",
-    "+@generated-on": "2026-11-08T15:15:10Z",
+    "+@generated-on": "2026-12-20T05:06:51Z",
     "related-prev": {
         "+@rel": "serialized in",
         "+@id": "28651"
@@ -35,9 +35,15 @@
             ]
         },
         {
+            "+content": "Orc with a Child",
+            "+@gid": "2060007920",
+            "+@type": "Main title",
+            "+@lang": "EN"
+        },
+        {
             "+content": "Kozure Orc",
             "+@gid": "1855523460",
-            "+@type": "Main title",
+            "+@type": "Alternative title",
             "+@lang": "JA"
         },
         {
@@ -58,7 +64,7 @@
             "+@type": "Genres"
         },
         {
-            "+content": "2025-05-23 (serialized on Comic Trail)",
+            "+content": "2025-05-23 to 2026-11-20 (serialized on Comic Trail)",
             "+@gid": "2601340010",
             "+@type": "Vintage"
         },
@@ -70,6 +76,11 @@
             "+@href": "https://comic-trail.com/episode/2550912965597874030"
         }
     ],
+    "news": {
+        "+content": "emaqi Service Adds <cite>Streaming Under My Control</cite>, <cite>The Soldier Groom and the Daikon Bride</cite>, <cite>Shin Ikki Tousen</cite>, 8 More Manga",
+        "+@datetime": "2026-10-06T13:00:00Z",
+        "+@href": "https://www.animenewsnetwork.com:/news/2026-10-06/emaqi-service-adds-streaming-under-my-control-the-soldier-groom-and-the-daikon-bride-shin-ikki-/.242468"
+    },
     "staff": [
         {
             "+@gid": "2459693430",
@@ -89,5 +100,6 @@
         }
     ],
     "+@date-added": "2025-08-12T14:58:38Z",
-    "+@date-last-updated-at": "2026-11-08T15:15:12Z"
+    "+@date-last-modified-at": "2026-12-20T05:06:54Z",
+    "+@date-last-updated-at": "2026-12-20T05:06:54Z"
 }
