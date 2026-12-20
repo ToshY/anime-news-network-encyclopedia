@@ -4,7 +4,7 @@
     "+@type": "movie",
     "+@name": "Puella Magi Madoka Magica The Movie: Walpurgisnacht: Rising",
     "+@precision": "movie",
-    "+@generated-on": "2026-10-29T15:14:37Z",
+    "+@generated-on": "2026-12-20T23:15:54Z",
     "related-prev": {
         "+@rel": "sequel of",
         "+@id": "14850"
@@ -74,6 +74,21 @@
             "+@type": "Premiere date"
         },
         {
+            "+content": "2026-11-24 (Germany)",
+            "+@gid": "3837856746",
+            "+@type": "Premiere date"
+        },
+        {
+            "+content": "2026-11-26 (Portugal)",
+            "+@gid": "2131089246",
+            "+@type": "Premiere date"
+        },
+        {
+            "+content": "2026-12-10 (Italy)",
+            "+@gid": "2692015147",
+            "+@type": "Premiere date"
+        },
+        {
             "+content": "2027-01-16 (North America)",
             "+@gid": "757982146",
             "+@type": "Premiere date"
@@ -94,8 +109,8 @@
         }
     ],
     "ratings": {
-        "+@nb_votes": "3",
-        "+@weighted_score": "7.7515"
+        "+@nb_votes": "4",
+        "+@weighted_score": "8.0423"
     },
     "review": {
         "+content": "<cite>Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-</cite> Anime Film Review",
@@ -221,6 +236,11 @@
             "+content": "Cregger's <cite>Resident Evil</cite> Opens at #2 in Japan, 5th <cite>Girls und Panzer das Finale</cite> Film Opens at #5",
             "+@datetime": "2026-10-15T16:15:00Z",
             "+@href": "https://www.animenewsnetwork.com:/news/2026-10-15/cregger-resident-evil-opens-at-no.2-in-japan-5th-girls-und-panzer-das-finale-film-opens-at-no.5/.242827"
+        },
+        {
+            "+content": "<cite>Madoka Magica -Walpurgisnacht: Rising-</cite> Anime Film Screens U.S. Premiere at Los Angeles on January 9",
+            "+@datetime": "2026-12-11T20:00:00Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-11/madoka-magica-walpurgisnacht-rising-anime-film-screens-u.s-premiere-at-los-angeles-on-january-9/.244705"
         }
     ],
     "staff": [
@@ -339,6 +359,177 @@
     ],
     "cast": [
         {
+            "+@gid": "2967724491",
+            "+@lang": "EN",
+            "role": "Mami Tomoe",
+            "person": {
+                "+content": "Carrie Keranen",
+                "+@id": "2563"
+            }
+        },
+        {
+            "+@gid": "593739417",
+            "+@lang": "EN",
+            "role": "Homura Akemi",
+            "person": {
+                "+content": "Cristina Vee",
+                "+@id": "68135"
+            }
+        },
+        {
+            "+@gid": "3709915054",
+            "+@lang": "EN",
+            "role": "Nagisa Momoe",
+            "person": {
+                "+content": "Xanthe Huynh",
+                "+@id": "69839"
+            }
+        },
+        {
+            "+@gid": "3171698224",
+            "+@lang": "EN",
+            "role": "Kyōko Sakura",
+            "person": {
+                "+content": "Lauren Landa",
+                "+@id": "70779"
+            }
+        },
+        {
+            "+@gid": "297336585",
+            "+@lang": "EN",
+            "role": "Kyubey",
+            "person": {
+                "+content": "Cassandra Morris",
+                "+@id": "74741"
+            }
+        },
+        {
+            "+@gid": "2475011034",
+            "+@lang": "EN",
+            "role": "Madoka Kaname",
+            "person": {
+                "+content": "Christine Marie Cabanos",
+                "+@id": "95337"
+            }
+        },
+        {
+            "+@gid": "2438138471",
+            "+@lang": "EN",
+            "role": "Sayaka Miki",
+            "person": {
+                "+content": "Sarah Anne Williams",
+                "+@id": "135491"
+            }
+        },
+        {
+            "+@gid": "1163011481",
+            "+@lang": "EN",
+            "role": "Zi Ding Xiang",
+            "person": {
+                "+content": "Emi Lo",
+                "+@id": "174014"
+            }
+        },
+        {
+            "+@gid": "780332026",
+            "+@lang": "EN",
+            "role": "Selema Terez",
+            "person": {
+                "+content": "Anjali Kunapaneni",
+                "+@id": "207814"
+            }
+        },
+        {
+            "+@gid": "2120724397",
+            "+@lang": "IT",
+            "role": "Mami Tomoe",
+            "person": {
+                "+content": "Maria Letizia Scifoni",
+                "+@id": "29556"
+            }
+        },
+        {
+            "+@gid": "2748686740",
+            "+@lang": "IT",
+            "role": "Kyubey",
+            "person": {
+                "+content": "Loretta Di Pisa",
+                "+@id": "66105"
+            }
+        },
+        {
+            "+@gid": "1746375498",
+            "+@lang": "IT",
+            "role": "Madoka Kaname",
+            "person": {
+                "+content": "Joy Saltarelli",
+                "+@id": "70851"
+            }
+        },
+        {
+            "+@gid": "1816093832",
+            "+@lang": "IT",
+            "role": "Homura Akemi",
+            "person": {
+                "+content": "Emanuela Damasio",
+                "+@id": "73988"
+            }
+        },
+        {
+            "+@gid": "748452666",
+            "+@lang": "IT",
+            "role": "Nagisa Momoe",
+            "person": {
+                "+content": "Martina Felli",
+                "+@id": "122827"
+            }
+        },
+        {
+            "+@gid": "2256623554",
+            "+@lang": "IT",
+            "role": "Kyōko Sakura",
+            "person": {
+                "+content": "Jessica Bologna",
+                "+@id": "153007"
+            }
+        },
+        {
+            "+@gid": "2305395537",
+            "+@lang": "IT",
+            "role": "Selma Terez",
+            "person": {
+                "+content": "Beatrice Maruffa",
+                "+@id": "154682"
+            }
+        },
+        {
+            "+@gid": "2803978846",
+            "+@lang": "IT",
+            "role": "Sayaka Miki",
+            "person": {
+                "+content": "Elisa Angeli",
+                "+@id": "183058"
+            }
+        },
+        {
+            "+@gid": "1958150159",
+            "+@lang": "IT",
+            "role": "Wasu (Walpurgis)",
+            "person": {
+                "+content": "Luisa D'Aprile",
+                "+@id": "183853"
+            }
+        },
+        {
+            "+@gid": "1992347700",
+            "+@lang": "IT",
+            "role": "Zi Ding Xiang (Choka Shi)",
+            "person": {
+                "+content": "Anna Laviola",
+                "+@id": "220653"
+            }
+        },
+        {
             "+@gid": "1938677497",
             "+@lang": "JA",
             "role": "Wasu",
@@ -438,6 +629,6 @@
         }
     },
     "+@date-added": "2021-04-25T15:24:13Z",
-    "+@date-last-modified-at": "2026-10-29T15:14:38Z",
-    "+@date-last-updated-at": "2026-10-29T15:14:38Z"
+    "+@date-last-modified-at": "2026-12-20T23:36:41Z",
+    "+@date-last-updated-at": "2026-12-20T23:36:41Z"
 }
