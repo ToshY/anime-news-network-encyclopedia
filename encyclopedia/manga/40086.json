@@ -4,11 +4,17 @@
     "+@type": "manga",
     "+@name": "Crimson Grave",
     "+@precision": "manga",
-    "+@generated-on": "2026-11-21T01:32:41Z",
-    "related-prev": {
-        "+@rel": "serialized in",
-        "+@id": "12652"
-    },
+    "+@generated-on": "2026-12-21T05:44:50Z",
+    "related-prev": [
+        {
+            "+@rel": "serialized in",
+            "+@id": "12652"
+        },
+        {
+            "+@rel": "serialized in",
+            "+@id": "41787"
+        }
+    ],
     "info": [
         {
             "+@gid": "3002330839",
@@ -67,7 +73,7 @@
             "+@type": "Vintage"
         },
         {
-            "+content": "2009-05-09 to 2006-05-09 (bonus chapters in Dragon Age, Jun-Jul 2009)",
+            "+content": "2009-05-09 to 2009-06-09 (bonus chapters in Dragon Age, Jun-Jul 2009)",
             "+@gid": "3245482745",
             "+@type": "Vintage"
         }
@@ -81,5 +87,6 @@
         }
     },
     "+@date-added": "2026-06-22T07:10:51Z",
-    "+@date-last-updated-at": "2026-11-21T01:32:44Z"
+    "+@date-last-modified-at": "2026-12-21T05:44:53Z",
+    "+@date-last-updated-at": "2026-12-21T05:44:53Z"
 }
