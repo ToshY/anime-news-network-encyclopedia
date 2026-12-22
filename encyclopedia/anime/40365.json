@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Kusunoki's Flunking Her High School Glow-Up",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-21T21:40:31Z",
+    "+@generated-on": "2026-12-22T02:10:06Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "29249"
@@ -13,19 +13,24 @@
         {
             "+@gid": "2835506671",
             "+@type": "Picture",
-            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40365-2835506671.1785033610.jpg",
-            "+@width": "142",
+            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40365-2835506671.1796293297.jpg",
+            "+@width": "141",
             "+@height": "200",
             "img": [
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40365-2835506671.1785033610.jpg",
-                    "+@width": "142",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40365-2835506671.1796293297.jpg",
+                    "+@width": "141",
                     "+@height": "200"
                 },
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A40365-2835506671.1785033610.jpg",
-                    "+@width": "426",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A40365-2835506671.1796293297.jpg",
+                    "+@width": "424",
                     "+@height": "600"
+                },
+                {
+                    "+@src": "https://cdn.animenewsnetwork.com/images/encyc/A40365-2835506671.1796293297.jpg",
+                    "+@width": "867",
+                    "+@height": "1228"
                 }
             ]
         },
@@ -58,11 +63,28 @@
             "+@type": "Genres"
         },
         {
+            "+content": "2027-04",
+            "+@gid": "1408105555",
+            "+@type": "Vintage"
+        },
+        {
             "+content": "TVアニメ「楠木さんは高校デビューに失敗している」公式サイト",
             "+@gid": "2048355271",
             "+@type": "Official website",
             "+@lang": "JA",
             "+@href": "https://kusunokisan-debut.com/"
+        }
+    ],
+    "news": [
+        {
+            "+content": "<cite>Kusunoki's Flunking Her High School Glow-Up</cite> Manga Gets TV Anime",
+            "+@datetime": "2026-07-23T10:48:10Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-07-23/kusunoki-flunking-her-high-school-glow-up-manga-gets-tv-anime/.239900"
+        },
+        {
+            "+content": "<cite>Kusunoki's Flunking Her High School Glow-Up</cite> TV Anime Reveals 2 More Cast Members, April 2027 Debut",
+            "+@datetime": "2026-12-03T11:47:32Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-03/kusunoki-flunking-her-high-school-glow-up-tv-anime-reveals-2-more-cast-members-april-2027-debut/.244438"
         }
     ],
     "staff": [
@@ -109,12 +131,30 @@
     ],
     "cast": [
         {
+            "+@gid": "1844903436",
+            "+@lang": "JA",
+            "role": "Ririsa Hebikawa",
+            "person": {
+                "+content": "Yui Ishikawa",
+                "+@id": "63509"
+            }
+        },
+        {
             "+@gid": "1628227721",
             "+@lang": "JA",
             "role": "Keisuke Shizuki",
             "person": {
                 "+content": "Yūto Uemura",
                 "+@id": "91688"
+            }
+        },
+        {
+            "+@gid": "1922657707",
+            "+@lang": "JA",
+            "role": "Moe Otobe",
+            "person": {
+                "+content": "Miyu Tomita",
+                "+@id": "145048"
             }
         },
         {
@@ -146,5 +186,6 @@
         }
     ],
     "+@date-added": "2026-07-23T07:13:45Z",
-    "+@date-last-updated-at": "2026-11-21T21:40:33Z"
+    "+@date-last-modified-at": "2026-12-22T02:10:11Z",
+    "+@date-last-updated-at": "2026-12-22T02:10:11Z"
 }
