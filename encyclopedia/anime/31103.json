@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Returner's Magic Should Be Special",
     "+@precision": "TV 2",
-    "+@generated-on": "2026-11-22T15:53:18Z",
+    "+@generated-on": "2026-12-22T19:22:26Z",
     "related-prev": {
         "+@rel": "sequel of",
         "+@id": "27613"
@@ -103,6 +103,11 @@
             "+@type": "Running time"
         },
         {
+            "+content": "12",
+            "+@gid": "1579255142",
+            "+@type": "Number of episodes"
+        },
+        {
             "+content": "2026-10-03 (advanced screening in theaters)",
             "+@gid": "2238781062",
             "+@type": "Vintage"
@@ -123,6 +128,11 @@
             "+@type": "Ending Theme"
         },
         {
+            "+content": "\"Everlasting\" by krage (ep 20)",
+            "+@gid": "2279332749",
+            "+@type": "Insert song"
+        },
+        {
             "+content": "「帰還者の魔法は特別です」",
             "+@gid": "1389868213",
             "+@type": "Official website",
@@ -132,7 +142,7 @@
     ],
     "ratings": {
         "+@nb_votes": "4",
-        "+@weighted_score": "6.0142"
+        "+@weighted_score": "6.0143"
     },
     "episode": [
         {
@@ -188,6 +198,30 @@
             "title": {
                 "+content": "Awakening",
                 "+@gid": "1073859065",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "20",
+            "title": {
+                "+content": "Words of Destruction",
+                "+@gid": "1154516430",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "21",
+            "title": {
+                "+content": "New Hope",
+                "+@gid": "2540729114",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "22",
+            "title": {
+                "+content": "Dungeon Attack",
+                "+@gid": "2791906427",
                 "+@lang": "EN"
             }
         }
@@ -396,6 +430,24 @@
             }
         },
         {
+            "+@gid": "2270373872",
+            "+@lang": "JA",
+            "role": "Priscilla Heisilgard",
+            "person": {
+                "+content": "Ayako Kawasumi",
+                "+@id": "525"
+            }
+        },
+        {
+            "+@gid": "3731284402",
+            "+@lang": "JA",
+            "role": "Zod Exarion",
+            "person": {
+                "+content": "Show Hayami",
+                "+@id": "4128"
+            }
+        },
+        {
             "+@gid": "462800162",
             "+@lang": "JA",
             "role": "Crow Mask",
@@ -439,6 +491,69 @@
                 "+content": "Sayumi Suzushiro",
                 "+@id": "170536"
             }
+        },
+        {
+            "+@gid": "2052500131",
+            "+@lang": "PT",
+            "role": "Icarus Curgo / Crow Mask",
+            "person": {
+                "+content": "Igor Lott",
+                "+@id": "71179"
+            }
+        },
+        {
+            "+@gid": "1620497112",
+            "+@lang": "PT",
+            "role": "Zod Exarion",
+            "person": {
+                "+content": "Luiz Feier Motta",
+                "+@id": "83577"
+            }
+        },
+        {
+            "+@gid": "2597877855",
+            "+@lang": "PT",
+            "role": "Priscilla Heisilgard",
+            "person": {
+                "+content": "Thayná Cavalcanti",
+                "+@id": "192789"
+            }
+        },
+        {
+            "+@gid": "1006318612",
+            "+@lang": "PT",
+            "role": "Desir Herrman",
+            "person": {
+                "+content": "Lucas Miagusuku",
+                "+@id": "205653"
+            }
+        },
+        {
+            "+@gid": "243496910",
+            "+@lang": "PT",
+            "role": "Azest Kingscrown",
+            "person": {
+                "+content": "Lara Suleiman",
+                "+@id": "211433"
+            }
+        },
+        {
+            "+@gid": "594632538",
+            "+@lang": "PT",
+            "role": "Pram Schneider",
+            "person": {
+                "+content": "Luigi Vasconcelos",
+                "+@id": "229961"
+            }
+        },
+        {
+            "+@gid": "815044650",
+            "+@lang": "PT",
+            "role": "Romantica Eru",
+            "person": {
+                "+content": "Julia Mathilda",
+                "+@id": "258589"
+            }
         }
     ],
     "credit": [
@@ -460,6 +575,6 @@
         }
     ],
     "+@date-added": "2023-12-23T23:13:35Z",
-    "+@date-last-modified-at": "2026-11-22T16:18:11Z",
-    "+@date-last-updated-at": "2026-11-22T16:18:11Z"
+    "+@date-last-modified-at": "2026-12-22T19:22:30Z",
+    "+@date-last-updated-at": "2026-12-22T19:22:30Z"
 }

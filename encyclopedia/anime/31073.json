@@ -4,7 +4,7 @@
     "+@type": "ONA",
     "+@name": "One Piece",
     "+@precision": "ONA",
-    "+@generated-on": "2026-11-22T16:18:09Z",
+    "+@generated-on": "2026-12-22T19:22:27Z",
     "related-prev": {
         "+@rel": "remake of",
         "+@id": "836"
@@ -52,9 +52,23 @@
             "+@type": "Number of episodes"
         },
         {
-            "+content": "2027-02",
+            "+content": "2027-02-04",
             "+@gid": "2385716195",
             "+@type": "Vintage"
+        },
+        {
+            "+content": "アニメ『THE ONE PIECE』公式サイト",
+            "+@gid": "1626937071",
+            "+@type": "Official website",
+            "+@lang": "JA",
+            "+@href": "https://the-one-piece.net"
+        },
+        {
+            "+content": "Anime『THE ONE PIECE』OFFICIAL SITE",
+            "+@gid": "2913427413",
+            "+@type": "Official website",
+            "+@lang": "EN",
+            "+@href": "https://the-one-piece.net/en/index.html"
         }
     ],
     "news": [
@@ -87,6 +101,11 @@
             "+content": "<cite>The One Piece</cite> Anime Remake's 1st Teaser Trailer Reveals Mayumi Tanaka's Reprisal as Luffy (Updated)",
             "+@datetime": "2026-06-24T14:18:49Z",
             "+@href": "https://www.animenewsnetwork.com:/news/2026-06-24/the-one-piece-anime-remake-1st-teaser-trailer-reveals-mayumi-tanaka-reprisal-as-luffy/.238859"
+        },
+        {
+            "+content": "<cite>The One Piece</cite> Anime Remake's Trailer Confirms Return of More Voices, February 4 Global Debut",
+            "+@datetime": "2026-12-02T15:31:07Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-02/the-one-piece-anime-remake-trailer-confirms-return-of-more-voices-february-4-global-debut/.244410"
         }
     ],
     "staff": [
@@ -203,15 +222,215 @@
             }
         }
     ],
-    "cast": {
-        "+@gid": "1593529944",
-        "+@lang": "JA",
-        "role": "Monkey D. Luffy",
-        "person": {
-            "+content": "Mayumi Tanaka",
-            "+@id": "301"
+    "cast": [
+        {
+            "+@gid": "2034637598",
+            "+@lang": "EN",
+            "role": "Morgan",
+            "person": {
+                "+content": "Fred Tatasciore",
+                "+@id": "47591"
+            }
+        },
+        {
+            "+@gid": "2792487124",
+            "+@lang": "EN",
+            "role": "Buggy",
+            "person": {
+                "+content": "Ben Diskin",
+                "+@id": "63523"
+            }
+        },
+        {
+            "+@gid": "3341399560",
+            "+@lang": "EN",
+            "role": "Usopp",
+            "person": {
+                "+content": "Zeno Robinson",
+                "+@id": "151160"
+            }
+        },
+        {
+            "+@gid": "336350502",
+            "+@lang": "EN",
+            "role": "Sanji",
+            "person": {
+                "+content": "Ryan Colt Levy",
+                "+@id": "188981"
+            }
+        },
+        {
+            "+@gid": "1036584834",
+            "+@lang": "EN",
+            "role": "Nami",
+            "person": {
+                "+content": "Cat Protano",
+                "+@id": "212023"
+            }
+        },
+        {
+            "+@gid": "1348383302",
+            "+@lang": "EN",
+            "role": "Shanks",
+            "person": {
+                "+content": "Blythe Melin",
+                "+@id": "217806"
+            }
+        },
+        {
+            "+@gid": "1243416126",
+            "+@lang": "EN",
+            "role": "Koby",
+            "person": {
+                "+content": "Kevin Andrew Rivera",
+                "+@id": "221037"
+            }
+        },
+        {
+            "+@gid": "3029193017",
+            "+@lang": "EN",
+            "role": "Roronoa Zoro",
+            "person": {
+                "+content": "Jonathon Ha",
+                "+@id": "265391"
+            }
+        },
+        {
+            "+@gid": "2868632953",
+            "+@lang": "EN",
+            "role": "Monkey D. Luffy",
+            "person": {
+                "+content": "Zyri",
+                "+@id": "305373"
+            }
+        },
+        {
+            "+@gid": "1632625510",
+            "+@lang": "IT",
+            "role": "Monkey D. Luffy",
+            "person": {
+                "+content": "Federico Campaiola",
+                "+@id": "145398"
+            }
+        },
+        {
+            "+@gid": "4101748233",
+            "+@lang": "IT",
+            "role": "Nami",
+            "person": {
+                "+content": "Alice Venditti",
+                "+@id": "174954"
+            }
+        },
+        {
+            "+@gid": "2304636758",
+            "+@lang": "IT",
+            "role": "Usopp",
+            "person": {
+                "+content": "Marco Briglione",
+                "+@id": "179694"
+            }
+        },
+        {
+            "+@gid": "2688545918",
+            "+@lang": "IT",
+            "role": "Roronoa Zoro",
+            "person": {
+                "+content": "Stefano Dori",
+                "+@id": "255670"
+            }
+        },
+        {
+            "+@gid": "2268763061",
+            "+@lang": "JA",
+            "role": "Usopp",
+            "person": {
+                "+content": "Kappei Yamaguchi",
+                "+@id": "277"
+            }
+        },
+        {
+            "+@gid": "1593529944",
+            "+@lang": "JA",
+            "role": "Monkey D. Luffy",
+            "person": {
+                "+content": "Mayumi Tanaka",
+                "+@id": "301"
+            }
+        },
+        {
+            "+@gid": "2572817974",
+            "+@lang": "JA",
+            "role": "Buggy",
+            "person": {
+                "+content": "Shigeru Chiba",
+                "+@id": "427"
+            }
+        },
+        {
+            "+@gid": "885392636",
+            "+@lang": "JA",
+            "role": "Roronoa Zoro",
+            "person": {
+                "+content": "Kazuya Nakai",
+                "+@id": "551"
+            }
+        },
+        {
+            "+@gid": "2743243596",
+            "+@lang": "JA",
+            "role": "Sanji",
+            "person": {
+                "+content": "Hiroaki Hirata",
+                "+@id": "917"
+            }
+        },
+        {
+            "+@gid": "3020133590",
+            "+@lang": "JA",
+            "role": "Koby",
+            "person": {
+                "+content": "Mika Doi",
+                "+@id": "1176"
+            }
+        },
+        {
+            "+@gid": "2512875248",
+            "+@lang": "JA",
+            "role": "Morgan",
+            "person": {
+                "+content": "Banjō Ginga",
+                "+@id": "1669"
+            }
+        },
+        {
+            "+@gid": "4075983500",
+            "+@lang": "JA",
+            "role": "Nami",
+            "person": {
+                "+content": "Akemi Okamura",
+                "+@id": "1676"
+            }
+        },
+        {
+            "+@gid": "2720982966",
+            "+@lang": "JA",
+            "role": "Shanks",
+            "person": {
+                "+content": "Shūichi Ikeda",
+                "+@id": "2136"
+            }
+        },
+        {
+            "+@gid": "1082444450",
+            "+@lang": "JA",
+            "role": "Cabaji",
+            "person": {
+                "+content": "Tasuku Hatanaka",
+                "+@id": "99622"
+            }
         }
-    },
+    ],
     "credit": [
         {
             "+@gid": "2296732023",
@@ -247,5 +466,6 @@
         }
     ],
     "+@date-added": "2023-12-17T05:40:46Z",
-    "+@date-last-updated-at": "2026-11-22T16:18:11Z"
+    "+@date-last-modified-at": "2026-12-22T19:22:30Z",
+    "+@date-last-updated-at": "2026-12-22T19:22:30Z"
 }
