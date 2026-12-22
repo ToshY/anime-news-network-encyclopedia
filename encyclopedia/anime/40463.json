@@ -4,7 +4,7 @@
     "+@type": "ONA",
     "+@name": "Umayuru Full Gate!",
     "+@precision": "ONA",
-    "+@generated-on": "2026-11-22T06:53:49Z",
+    "+@generated-on": "2026-12-22T12:06:56Z",
     "related-prev": {
         "+@rel": "sequel of",
         "+@id": "35918"
@@ -92,6 +92,11 @@
             "+@type": "Ending Theme"
         },
         {
+            "+content": "#3: \"Chu Me Poemy Yay\" (ちゅみぽみ Yayyay) by Yui Ogura, Haruka Terui, Hina Yomiya, Minami Shinoda, Miyu Kubota, Hitomi Sekine, Tsukino Chikasada, and Chinatsu Hirose (eps 9-12)",
+            "+@gid": "2081895584",
+            "+@type": "Ending Theme"
+        },
+        {
             "+content": "アニメ『うまゆる ふるげ～と！』",
             "+@gid": "2254319504",
             "+@type": "Official website",
@@ -165,6 +170,38 @@
             "title": {
                 "+content": "Save Us, PR Heroes!",
                 "+@gid": "981463627",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "9",
+            "title": {
+                "+content": "A Water Slide Slipup!",
+                "+@gid": "2405372208",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "10",
+            "title": {
+                "+content": "Dolls",
+                "+@gid": "3475161745",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "11",
+            "title": {
+                "+content": "Treasure Hunt at Tracen!",
+                "+@gid": "2385598089",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "12",
+            "title": {
+                "+content": "A Blizzard of Fun at the Snow Festival?!",
+                "+@gid": "2510813416",
                 "+@lang": "EN"
             }
         }
@@ -258,6 +295,24 @@
     ],
     "cast": [
         {
+            "+@gid": "3714876064",
+            "+@lang": "JA",
+            "role": "Jungle Pocket",
+            "person": {
+                "+content": "Yuri Fujimoto",
+                "+@id": "3556"
+            }
+        },
+        {
+            "+@gid": "2234091663",
+            "+@lang": "JA",
+            "role": "Tanino Gimlet",
+            "person": {
+                "+content": "Misato Matsuoka",
+                "+@id": "53103"
+            }
+        },
+        {
             "+@gid": "2917558129",
             "+@lang": "JA",
             "role": "Marvelous Sunday",
@@ -294,6 +349,15 @@
             }
         },
         {
+            "+@gid": "1555291990",
+            "+@lang": "JA",
+            "role": "Almond Eye",
+            "person": {
+                "+content": "Kaori Ishihara",
+                "+@id": "86249"
+            }
+        },
+        {
             "+@gid": "1292733187",
             "+@lang": "JA",
             "role": "Tazuna Hayakawa",
@@ -318,6 +382,15 @@
             "person": {
                 "+content": "Sora Tokui",
                 "+@id": "94469"
+            }
+        },
+        {
+            "+@gid": "1551639466",
+            "+@lang": "JA",
+            "role": "Air Shakur",
+            "person": {
+                "+content": "Minami Tsuda",
+                "+@id": "94856"
             }
         },
         {
@@ -366,6 +439,42 @@
             }
         },
         {
+            "+@gid": "1208779249",
+            "+@lang": "JA",
+            "role": "Neo Universe",
+            "person": {
+                "+content": "Haruka Shiraishi",
+                "+@id": "104544"
+            }
+        },
+        {
+            "+@gid": "767237833",
+            "+@lang": "JA",
+            "role": "Agnes Tachyon",
+            "person": {
+                "+content": "Sumire Uesaka",
+                "+@id": "106108"
+            }
+        },
+        {
+            "+@gid": "3061219712",
+            "+@lang": "JA",
+            "role": "Manhattan Cafe",
+            "person": {
+                "+content": "Yui Ogura",
+                "+@id": "107825"
+            }
+        },
+        {
+            "+@gid": "2212855220",
+            "+@lang": "JA",
+            "role": "Vodka",
+            "person": {
+                "+content": "Ayaka Ōhashi",
+                "+@id": "108470"
+            }
+        },
+        {
             "+@gid": "2052976835",
             "+@lang": "JA",
             "role": "El Condor Pasa",
@@ -381,6 +490,24 @@
             "person": {
                 "+content": "Saori Ōnishi",
                 "+@id": "112494"
+            }
+        },
+        {
+            "+@gid": "2512149241",
+            "+@lang": "JA",
+            "role": "Zenno Rob Roy",
+            "person": {
+                "+content": "Haruka Terui",
+                "+@id": "115153"
+            }
+        },
+        {
+            "+@gid": "1448146487",
+            "+@lang": "JA",
+            "role": "Marche Lorraine",
+            "person": {
+                "+content": "Tsukino Chikasada",
+                "+@id": "116200"
             }
         },
         {
@@ -426,6 +553,24 @@
             "person": {
                 "+content": "Naomi Ōzora",
                 "+@id": "120825"
+            }
+        },
+        {
+            "+@gid": "2665641178",
+            "+@lang": "JA",
+            "role": "Loves Only You",
+            "person": {
+                "+content": "Miyu Kubota",
+                "+@id": "120928"
+            }
+        },
+        {
+            "+@gid": "298039437",
+            "+@lang": "JA",
+            "role": "Tosen Jordan",
+            "person": {
+                "+content": "Eri Suzuki",
+                "+@id": "122869"
             }
         },
         {
@@ -492,12 +637,30 @@
             }
         },
         {
+            "+@gid": "2653239643",
+            "+@lang": "JA",
+            "role": "Kawakami Princess",
+            "person": {
+                "+content": "Karin Takahashi",
+                "+@id": "128601"
+            }
+        },
+        {
             "+@gid": "2531613102",
             "+@lang": "JA",
             "role": "Seiun Sky",
             "person": {
                 "+content": "Akari Kitō",
                 "+@id": "130728"
+            }
+        },
+        {
+            "+@gid": "1559452118",
+            "+@lang": "JA",
+            "role": "Tap Dance City",
+            "person": {
+                "+content": "Minami Shinoda",
+                "+@id": "131896"
             }
         },
         {
@@ -546,6 +709,15 @@
             }
         },
         {
+            "+@gid": "1854414200",
+            "+@lang": "JA",
+            "role": "Lucky Lilac",
+            "person": {
+                "+content": "Yuki Nakashima",
+                "+@id": "141937"
+            }
+        },
+        {
             "+@gid": "1621802346",
             "+@lang": "JA",
             "role": "Meisho Doto",
@@ -561,6 +733,24 @@
             "person": {
                 "+content": "Hitomi Ueda",
                 "+@id": "142425"
+            }
+        },
+        {
+            "+@gid": "1952308435",
+            "+@lang": "JA",
+            "role": "Sweep Tosho",
+            "person": {
+                "+content": "Shiori Sugiura",
+                "+@id": "143644"
+            }
+        },
+        {
+            "+@gid": "1078434481",
+            "+@lang": "JA",
+            "role": "Agnes Digital",
+            "person": {
+                "+content": "Minori Suzuki",
+                "+@id": "143994"
             }
         },
         {
@@ -591,12 +781,39 @@
             }
         },
         {
+            "+@gid": "2002732259",
+            "+@lang": "JA",
+            "role": "Daiwa Scarlet",
+            "person": {
+                "+content": "Chisa Kimura",
+                "+@id": "149775"
+            }
+        },
+        {
             "+@gid": "1921685544",
             "+@lang": "JA",
             "role": "Mejiro Dober",
             "person": {
                 "+content": "Hikari Kubota",
                 "+@id": "150847"
+            }
+        },
+        {
+            "+@gid": "1836253148",
+            "+@lang": "JA",
+            "role": "Aston Machan",
+            "person": {
+                "+content": "Honoka Inoue",
+                "+@id": "151186"
+            }
+        },
+        {
+            "+@gid": "1220249284",
+            "+@lang": "JA",
+            "role": "Snowtron Machan",
+            "person": {
+                "+content": "Honoka Inoue",
+                "+@id": "151186"
             }
         },
         {
@@ -654,6 +871,15 @@
             }
         },
         {
+            "+@gid": "1336586987",
+            "+@lang": "JA",
+            "role": "Still in Love",
+            "person": {
+                "+content": "Saki Miyashita",
+                "+@id": "166956"
+            }
+        },
+        {
             "+@gid": "1449660725",
             "+@lang": "JA",
             "role": "Haru Urara",
@@ -669,6 +895,24 @@
             "person": {
                 "+content": "Iori Saeki",
                 "+@id": "171084"
+            }
+        },
+        {
+            "+@gid": "2134456596",
+            "+@lang": "JA",
+            "role": "Red Desire",
+            "person": {
+                "+content": "Hitomi Sekine",
+                "+@id": "180008"
+            }
+        },
+        {
+            "+@gid": "560517872",
+            "+@lang": "JA",
+            "role": "Gran Alegria",
+            "person": {
+                "+content": "Hina Natsume",
+                "+@id": "185081"
             }
         },
         {
@@ -690,6 +934,42 @@
             }
         },
         {
+            "+@gid": "406656304",
+            "+@lang": "JA",
+            "role": "Air Messiah",
+            "person": {
+                "+content": "Yuna Nemoto",
+                "+@id": "201581"
+            }
+        },
+        {
+            "+@gid": "1092561130",
+            "+@lang": "JA",
+            "role": "Win Marilyn",
+            "person": {
+                "+content": "Chinatsu Hirose",
+                "+@id": "208975"
+            }
+        },
+        {
+            "+@gid": "2848893995",
+            "+@lang": "JA",
+            "role": "Daring Tact",
+            "person": {
+                "+content": "Hina Yomiya",
+                "+@id": "209292"
+            }
+        },
+        {
+            "+@gid": "3327787434",
+            "+@lang": "JA",
+            "role": "Fusaichi Pandora",
+            "person": {
+                "+content": "Moe Kahara",
+                "+@id": "210099"
+            }
+        },
+        {
             "+@gid": "3007643522",
             "+@lang": "JA",
             "role": "Narita Top Road",
@@ -705,6 +985,24 @@
             "person": {
                 "+content": "Mizuki Mano",
                 "+@id": "212111"
+            }
+        },
+        {
+            "+@gid": "1548261584",
+            "+@lang": "JA",
+            "role": "Daring Heart",
+            "person": {
+                "+content": "Shio Kisui",
+                "+@id": "219213"
+            }
+        },
+        {
+            "+@gid": "2340776633",
+            "+@lang": "JA",
+            "role": "Rhein Kraft",
+            "person": {
+                "+content": "Nanae Kojima",
+                "+@id": "221328"
             }
         },
         {
@@ -753,12 +1051,48 @@
             }
         },
         {
+            "+@gid": "2399517893",
+            "+@lang": "JA",
+            "role": "Cesario",
+            "person": {
+                "+content": "Haruka Satō",
+                "+@id": "270883"
+            }
+        },
+        {
+            "+@gid": "2694395374",
+            "+@lang": "JA",
+            "role": "Admire Groove",
+            "person": {
+                "+content": "Hina Suzuki",
+                "+@id": "279635"
+            }
+        },
+        {
             "+@gid": "2026071242",
             "+@lang": "JA",
             "role": "Matikanetannhauser",
             "person": {
                 "+content": "Hikaru Tōno",
                 "+@id": "280224"
+            }
+        },
+        {
+            "+@gid": "2430659010",
+            "+@lang": "JA",
+            "role": "Curren Bouquetd'or",
+            "person": {
+                "+content": "Anju Oda",
+                "+@id": "281597"
+            }
+        },
+        {
+            "+@gid": "1954447260",
+            "+@lang": "JA",
+            "role": "Chrono Genesis",
+            "person": {
+                "+content": "Hiyori Manase",
+                "+@id": "288260"
             }
         }
     ],
@@ -771,6 +1105,6 @@
         }
     },
     "+@date-added": "2026-08-23T19:51:28Z",
-    "+@date-last-modified-at": "2026-11-22T06:53:58Z",
-    "+@date-last-updated-at": "2026-11-22T06:53:58Z"
+    "+@date-last-modified-at": "2026-12-22T12:07:05Z",
+    "+@date-last-updated-at": "2026-12-22T12:07:05Z"
 }

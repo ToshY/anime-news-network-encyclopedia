@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Onegai AiPri",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-22T06:17:34Z",
+    "+@generated-on": "2026-12-22T12:07:00Z",
     "related-prev": [
         {
             "+@rel": "related to",
@@ -15,6 +15,10 @@
             "+@id": "34715"
         }
     ],
+    "related-next": {
+        "+@id": "41559",
+        "+@rel": "sequel"
+    },
     "info": [
         {
             "+@gid": "1579360436",
@@ -122,32 +126,37 @@
             "+@type": "Ending Theme"
         },
         {
-            "+content": "\"Blue Parade\" by Rika Kanaya, Haruka Okamura and Minori Suzuki (eps 28,30,31,32,34)",
+            "+content": "\"Blue Parade\" by Rika Kanaya, Haruka Okamura and Minori Suzuki (eps 28,30,31,32,34,36,38)",
             "+@gid": "2003224233",
             "+@type": "Insert song"
         },
         {
-            "+content": "\"Dream Colored Believer (Duo Ver) \" by Rika Kanaya and Wakana Maruoka (eps 14,15,17,20,22,26)",
+            "+content": "\"Dream Colored Believer (Duo Ver) \" by Rika Kanaya and Wakana Maruoka (eps 14,15,17,20,22,26,39)",
             "+@gid": "2240001104",
             "+@type": "Insert song"
         },
         {
-            "+content": "\"Dream Colored Believer (Solo Ver)\" by Rika Kanaya (eps 1,2,3,4,5,8,10,11,21,33)",
+            "+content": "\"Dream Colored Believer (Solo Ver)\" by Rika Kanaya (eps 1,2,3,4,5,8,10,11,21,33,35)",
             "+@gid": "2875422776",
             "+@type": "Insert song"
         },
         {
-            "+content": "\"Fure Fure Best Friends (Duo Ver)\" by Wakana Maruoka and Haruka Okamura (eps 12,13,16,23,27,30,31,32)",
+            "+content": "\"Fortune Star\" by Yo Taichi (eps 35,36,37)",
+            "+@gid": "2089371197",
+            "+@type": "Insert song"
+        },
+        {
+            "+content": "\"Fure Fure Best Friends (Duo Ver)\" by Wakana Maruoka and Haruka Okamura (eps 12,13,16,23,27,30,31,32,39)",
             "+@gid": "2360195036",
             "+@type": "Insert song"
         },
         {
-            "+content": "\"Fure Fure Best Friends (Solo Ver)\" By Wakana Maruoka (eps 4,5,6,7,8,9,21)",
+            "+content": "\"Fure Fure Best Friends (Solo Ver)\" By Wakana Maruoka (eps 4,5,6,7,8,9,21,35)",
             "+@gid": "1499643773",
             "+@type": "Insert song"
         },
         {
-            "+content": "\"Let's go Pop\" By Hanaka Ogawa, Minori Fujidera and Wakana Maruoka (eps 26,27,29,31,32,34)",
+            "+content": "\"Let's go Pop\" By Hanaka Ogawa, Minori Fujidera and Wakana Maruoka (eps 26,27,29,31,32,34,36)",
             "+@gid": "2203755433",
             "+@type": "Insert song"
         },
@@ -157,7 +166,7 @@
             "+@type": "Insert song"
         },
         {
-            "+content": "\"The Flutter of Courage (Solo Ver)\" by Haruka Okamura (eps 9,10,13,14)",
+            "+content": "\"The Flutter of Courage (Solo Ver)\" by Haruka Okamura (eps 9,10,13,14,35)",
             "+@gid": "1977508483",
             "+@type": "Insert song"
         },
@@ -167,28 +176,28 @@
             "+@type": "Insert song"
         },
         {
-            "+content": "\"Tokimeki Jump (Solo Version)\" By Hanaka Ogawa (eps 1,2,3,4,5,11)",
+            "+content": "\"Tokimeki Jump (Solo Version)\" By Hanaka Ogawa (eps 1,2,3,4,5,11,35)",
             "+@gid": "3625700166",
             "+@type": "Insert song"
         },
         {
-            "+content": "\"TOP POWER (Duo Ver)\" by Minori Fujidera and Minori Suzuki (eps 23,24,31,32)",
+            "+content": "\"TOP POWER (Duo Ver)\" by Minori Fujidera and Minori Suzuki (eps 23,24,31,32,37,38,39)",
             "+@gid": "3777884925",
             "+@type": "Insert song"
         },
         {
-            "+content": "\"TOP POWER (Solo Ver)\" by Minori Fujidera (eps 15,16,17,19,22)",
+            "+content": "\"TOP POWER (Solo Ver)\" by Minori Fujidera (eps 15,16,17,19,22,35)",
             "+@gid": "2101988107",
             "+@type": "Insert song"
         },
         {
-            "+content": "\"WISH SPECIALIST\" by Minori Suzuki (eps 18,19,21,22,25)",
-            "+@gid": "1403764316",
+            "+content": "\"WISH SPECIALIST (Duo Ver)\" by Minori Suzuki and Hanaka Ogawa (eps 29,31,32,33,39)",
+            "+@gid": "2115354284",
             "+@type": "Insert song"
         },
         {
-            "+content": "\"WISH SPECIALIST\" by Minori Suzuki and Hanaka Ogawa (eps 29,31,32,33)",
-            "+@gid": "2115354284",
+            "+content": "\"WISH SPECIALIST (Solo Ver)\" by Minori Suzuki (eps 18,19,21,22,25,35)",
+            "+@gid": "1403764316",
             "+@type": "Insert song"
         },
         {
@@ -590,7 +599,7 @@
             "+@lang": "JA",
             "role": "Eisho Someya",
             "person": {
-                "+content": "Gen Sato",
+                "+content": "Gen Satō",
                 "+@id": "174504"
             }
         },
@@ -664,6 +673,15 @@
             "person": {
                 "+content": "Konomi Inagaki",
                 "+@id": "206288"
+            }
+        },
+        {
+            "+@gid": "2362438003",
+            "+@lang": "JA",
+            "role": "Elizabeth",
+            "person": {
+                "+content": "Minori Fujidera",
+                "+@id": "214095"
             }
         },
         {
@@ -776,6 +794,6 @@
         }
     ],
     "+@date-added": "2026-01-21T16:48:59Z",
-    "+@date-last-modified-at": "2026-11-22T06:53:58Z",
-    "+@date-last-updated-at": "2026-11-22T06:53:58Z"
+    "+@date-last-modified-at": "2026-12-22T12:07:06Z",
+    "+@date-last-updated-at": "2026-12-22T12:07:06Z"
 }
