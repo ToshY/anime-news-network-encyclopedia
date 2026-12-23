@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Girl Crush",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-23T00:55:11Z",
+    "+@generated-on": "2026-12-23T11:31:13Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "28172"
@@ -13,24 +13,19 @@
         {
             "+@gid": "2320406097",
             "+@type": "Picture",
-            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38057-2320406097.1764201768.jpg",
-            "+@width": "150",
+            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38057-2320406097.1796246934.jpg",
+            "+@width": "141",
             "+@height": "200",
             "img": [
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38057-2320406097.1764201768.jpg",
-                    "+@width": "150",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38057-2320406097.1796246934.jpg",
+                    "+@width": "141",
                     "+@height": "200"
                 },
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A38057-2320406097.1764201768.jpg",
-                    "+@width": "450",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A38057-2320406097.1796246934.jpg",
+                    "+@width": "424",
                     "+@height": "600"
-                },
-                {
-                    "+@src": "https://cdn.animenewsnetwork.com/images/encyc/A38057-2320406097.1764201768.jpg",
-                    "+@width": "810",
-                    "+@height": "1080"
                 }
             ]
         },
@@ -50,22 +45,78 @@
             "+content": "idols",
             "+@gid": "234380872",
             "+@type": "Themes"
+        },
+        {
+            "+content": "TVアニメ『ガールクラッシュ』公式サイト",
+            "+@gid": "3253084244",
+            "+@type": "Official website",
+            "+@lang": "JA",
+            "+@href": "https://girlcrush-anime.com/"
         }
     ],
-    "news": {
-        "+content": "Midori Tayama's K-Pop-Themed Manga <i>Girl Crush</i>  Gets TV Anime",
-        "+@datetime": "2025-11-26T15:16:38Z",
-        "+@href": "https://www.animenewsnetwork.com:/news/2025-11-26/midori-tayama-k-pop-themed-manga-girl-crush-gets-tv-anime/.231419"
-    },
-    "staff": {
-        "+@gid": "2747684691",
-        "task": "Original creator",
-        "person": {
-            "+content": "Midori Tayama",
-            "+@id": "242060"
+    "news": [
+        {
+            "+content": "Midori Tayama's K-Pop-Themed Manga <i>Girl Crush</i>  Gets TV Anime",
+            "+@datetime": "2025-11-26T15:16:38Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2025-11-26/midori-tayama-k-pop-themed-manga-girl-crush-gets-tv-anime/.231419"
+        },
+        {
+            "+content": "<i>Girl Crush</i> TV Anime Unveils Main Staff at Pine Jam",
+            "+@datetime": "2026-12-02T15:56:54Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-02/girl-crush-tv-anime-unveils-main-staff-at-pine-jam/.244413"
         }
-    },
+    ],
+    "staff": [
+        {
+            "+@gid": "1956478955",
+            "task": "Director",
+            "person": {
+                "+content": "Ayumu Uwano",
+                "+@id": "169524"
+            }
+        },
+        {
+            "+@gid": "483553212",
+            "task": "Series Composition",
+            "person": {
+                "+content": "Nanami Higuchi",
+                "+@id": "124587"
+            }
+        },
+        {
+            "+@gid": "1893287909",
+            "task": "Script",
+            "person": {
+                "+content": "Nanami Higuchi",
+                "+@id": "124587"
+            }
+        },
+        {
+            "+@gid": "2747684691",
+            "task": "Original creator",
+            "person": {
+                "+content": "Midori Tayama",
+                "+@id": "242060"
+            }
+        },
+        {
+            "+@gid": "2892475331",
+            "task": "Character Design",
+            "person": {
+                "+content": "Hwasol",
+                "+@id": "305372"
+            }
+        }
+    ],
     "credit": [
+        {
+            "+@gid": "2221142963",
+            "task": "Animation Production",
+            "company": {
+                "+content": "PINE JAM",
+                "+@id": "14453"
+            }
+        },
         {
             "+@gid": "1824437795",
             "task": "Production",
@@ -84,5 +135,6 @@
         }
     ],
     "+@date-added": "2025-11-26T19:01:10Z",
-    "+@date-last-updated-at": "2026-11-23T00:55:18Z"
+    "+@date-last-modified-at": "2026-12-23T11:31:21Z",
+    "+@date-last-updated-at": "2026-12-23T11:31:21Z"
 }

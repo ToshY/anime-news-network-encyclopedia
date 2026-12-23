@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Undead Unluck",
     "+@precision": "TV 2",
-    "+@generated-on": "2026-11-23T00:55:11Z",
+    "+@generated-on": "2026-12-23T11:31:12Z",
     "related-prev": {
         "+@rel": "sequel of",
         "+@id": "33054"
@@ -13,24 +13,19 @@
         {
             "+@gid": "2208387868",
             "+@type": "Picture",
-            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38185-2208387868.1766713966.jpg",
-            "+@width": "200",
-            "+@height": "113",
+            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38185-2208387868.1796587694.jpg",
+            "+@width": "141",
+            "+@height": "200",
             "img": [
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38185-2208387868.1766713966.jpg",
-                    "+@width": "200",
-                    "+@height": "113"
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38185-2208387868.1796587694.jpg",
+                    "+@width": "141",
+                    "+@height": "200"
                 },
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A38185-2208387868.1766713966.jpg",
-                    "+@width": "500",
-                    "+@height": "283"
-                },
-                {
-                    "+@src": "https://cdn.animenewsnetwork.com/images/encyc/A38185-2208387868.1766713966.jpg",
-                    "+@width": "600",
-                    "+@height": "340"
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A38185-2208387868.1796587694.jpg",
+                    "+@width": "423",
+                    "+@height": "600"
                 }
             ]
         },
@@ -52,6 +47,11 @@
             "+@type": "Genres"
         },
         {
+            "+content": "2028",
+            "+@gid": "3441557808",
+            "+@type": "Vintage"
+        },
+        {
             "+content": "TVアニメ『アンデッドアンラック』公式サイト",
             "+@gid": "2392320572",
             "+@type": "Official website",
@@ -59,6 +59,11 @@
             "+@href": "https://undead-unluck.net/"
         }
     ],
+    "news": {
+        "+content": "<cite>Undead Unluck</cite> Anime Season 2 to Air in 2028",
+        "+@datetime": "2026-12-06T15:18:12Z",
+        "+@href": "https://www.animenewsnetwork.com:/news/2026-12-06/undead-unluck-anime-season-2-to-air-in-2028/.244524"
+    },
     "staff": {
         "+@gid": "1425876518",
         "task": "Original creator",
@@ -69,12 +74,48 @@
     },
     "cast": [
         {
+            "+@gid": "1463978700",
+            "+@lang": "JA",
+            "role": "Fan",
+            "person": {
+                "+content": "Toshiyuki Morikawa",
+                "+@id": "692"
+            }
+        },
+        {
+            "+@gid": "2273416472",
+            "+@lang": "JA",
+            "role": "Tatiana",
+            "person": {
+                "+content": "Rie Kugimiya",
+                "+@id": "808"
+            }
+        },
+        {
+            "+@gid": "2193266091",
+            "+@lang": "JA",
+            "role": "Apocalypse",
+            "person": {
+                "+content": "Tomokazu Sugita",
+                "+@id": "910"
+            }
+        },
+        {
             "+@gid": "2798193188",
             "+@lang": "JA",
             "role": "Billy Alfred",
             "person": {
                 "+content": "Rikiya Koyama",
                 "+@id": "8136"
+            }
+        },
+        {
+            "+@gid": "3766361915",
+            "+@lang": "JA",
+            "role": "Clothes",
+            "person": {
+                "+content": "Jun Fukushima",
+                "+@id": "14386"
             }
         },
         {
@@ -87,6 +128,24 @@
             }
         },
         {
+            "+@gid": "1252599250",
+            "+@lang": "JA",
+            "role": "Creed",
+            "person": {
+                "+content": "Hiroki Yasumoto",
+                "+@id": "30785"
+            }
+        },
+        {
+            "+@gid": "1645518005",
+            "+@lang": "JA",
+            "role": "Tella",
+            "person": {
+                "+content": "Kenshō Ono",
+                "+@id": "33692"
+            }
+        },
+        {
             "+@gid": "2161474622",
             "+@lang": "JA",
             "role": "Juiz",
@@ -96,12 +155,39 @@
             }
         },
         {
+            "+@gid": "1225655308",
+            "+@lang": "JA",
+            "role": "Nico",
+            "person": {
+                "+content": "Kōji Yusa",
+                "+@id": "51073"
+            }
+        },
+        {
             "+@gid": "1077270779",
             "+@lang": "JA",
             "role": "Rip Tristan",
             "person": {
                 "+content": "Yūki Kaji",
                 "+@id": "58051"
+            }
+        },
+        {
+            "+@gid": "526868784",
+            "+@lang": "JA",
+            "role": "Top",
+            "person": {
+                "+content": "Nobuhiko Okamoto",
+                "+@id": "59411"
+            }
+        },
+        {
+            "+@gid": "3849180158",
+            "+@lang": "JA",
+            "role": "Mui",
+            "person": {
+                "+content": "Yui Ishikawa",
+                "+@id": "63509"
             }
         },
         {
@@ -132,6 +218,24 @@
             }
         },
         {
+            "+@gid": "930718984",
+            "+@lang": "JA",
+            "role": "Chikara Shigeno",
+            "person": {
+                "+content": "Ayumu Murase",
+                "+@id": "113308"
+            }
+        },
+        {
+            "+@gid": "1963312023",
+            "+@lang": "JA",
+            "role": "Latla",
+            "person": {
+                "+content": "Ikumi Hasegawa",
+                "+@id": "151984"
+            }
+        },
+        {
             "+@gid": "1872899697",
             "+@lang": "JA",
             "role": "Fuko Izumo",
@@ -142,5 +246,6 @@
         }
     ],
     "+@date-added": "2025-12-25T20:51:43Z",
-    "+@date-last-updated-at": "2026-11-23T00:55:17Z"
+    "+@date-last-modified-at": "2026-12-23T11:31:21Z",
+    "+@date-last-updated-at": "2026-12-23T11:31:21Z"
 }
