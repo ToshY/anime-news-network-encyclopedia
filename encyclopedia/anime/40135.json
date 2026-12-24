@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Nabe ni Tama o Ukenagara",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-24T02:55:09Z",
+    "+@generated-on": "2026-12-24T11:41:59Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "29335"
@@ -13,18 +13,18 @@
         {
             "+@gid": "1542175582",
             "+@type": "Picture",
-            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40135-1542175582.1782387123.jpg",
-            "+@width": "141",
+            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40135-1542175582.1796941430.jpg",
+            "+@width": "142",
             "+@height": "200",
             "img": [
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40135-1542175582.1782387123.jpg",
-                    "+@width": "141",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40135-1542175582.1796941430.jpg",
+                    "+@width": "142",
                     "+@height": "200"
                 },
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A40135-1542175582.1782387123.jpg",
-                    "+@width": "424",
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A40135-1542175582.1796941430.jpg",
+                    "+@width": "425",
                     "+@height": "600"
                 }
             ]
@@ -58,9 +58,19 @@
             "+@type": "Plot Summary"
         },
         {
-            "+content": "2027-01",
+            "+content": "2027-01-05",
             "+@gid": "537050966",
             "+@type": "Vintage"
+        },
+        {
+            "+content": "\"Kimi to nara Arukeru yo.\" (If It's With You, I'll Walk.) by Riria",
+            "+@gid": "2948508629",
+            "+@type": "Opening Theme"
+        },
+        {
+            "+content": "\"Wanderlust\" by Tayori",
+            "+@gid": "1790602136",
+            "+@type": "Ending Theme"
         },
         {
             "+content": "TVアニメ「鍋に弾丸を受けながら」公式サイト",
@@ -70,11 +80,18 @@
             "+@href": "https://nabetama.asmik-ace.co.jp/"
         }
     ],
-    "news": {
-        "+content": "<cite>Nabe ni Tama wo Ukenagara</cite> TV Anime Reveals Main Cast, Staff, January Debut",
-        "+@datetime": "2026-11-12T10:17:34Z",
-        "+@href": "https://www.animenewsnetwork.com:/news/2026-11-12/nabe-ni-tama-wo-ukenagara-tv-anime-reveals-main-cast-staff-january-debut/.243753"
-    },
+    "news": [
+        {
+            "+content": "<cite>Nabe ni Tama wo Ukenagara</cite> TV Anime Reveals Main Cast, Staff, January Debut",
+            "+@datetime": "2026-11-12T10:17:34Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-12/nabe-ni-tama-wo-ukenagara-tv-anime-reveals-main-cast-staff-january-debut/.243753"
+        },
+        {
+            "+content": "<cite>Nabe ni Tama wo Ukenagara</cite> Anime's New Video Reveals More Cast & Staff, Theme Songs, January 5 Debut",
+            "+@datetime": "2026-12-10T11:22:57Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-10/nabe-ni-tama-wo-ukenagara-anime-new-video-reveals-more-cast-and-staff-theme-songs-january-5-debut/.244651"
+        }
+    ],
     "staff": [
         {
             "+@gid": "2304454182",
@@ -133,6 +150,14 @@
             }
         },
         {
+            "+@gid": "2092851836",
+            "task": "Art Director",
+            "person": {
+                "+content": "Haruka Taira",
+                "+@id": "154476"
+            }
+        },
+        {
             "+@gid": "2491315938",
             "task": "Chief Animation Director",
             "person": {
@@ -147,9 +172,35 @@
                 "+content": "Yoshikazu Iwanami",
                 "+@id": "979"
             }
+        },
+        {
+            "+@gid": "2836956196",
+            "task": "Director of Photography",
+            "person": {
+                "+content": "Kōichi Gonda",
+                "+@id": "34385"
+            }
         }
     ],
     "cast": [
+        {
+            "+@gid": "3768879529",
+            "+@lang": "JA",
+            "role": "Rodrigo",
+            "person": {
+                "+content": "Hibiku Yamamura",
+                "+@id": "81692"
+            }
+        },
+        {
+            "+@gid": "3980342472",
+            "+@lang": "JA",
+            "role": "Rob",
+            "person": {
+                "+content": "Misaki Kuno",
+                "+@id": "85915"
+            }
+        },
         {
             "+@gid": "3427364773",
             "+@lang": "JA",
@@ -167,6 +218,24 @@
                 "+content": "Shū Uchida",
                 "+@id": "154578"
             }
+        },
+        {
+            "+@gid": "2436330626",
+            "+@lang": "JA",
+            "role": "Owen",
+            "person": {
+                "+content": "Yurika Hirayama",
+                "+@id": "209361"
+            }
+        },
+        {
+            "+@gid": "3792611293",
+            "+@lang": "JA",
+            "role": "David",
+            "person": {
+                "+content": "Yume Matsumura",
+                "+@id": "287471"
+            }
         }
     ],
     "credit": {
@@ -178,6 +247,6 @@
         }
     },
     "+@date-added": "2026-06-25T07:30:40Z",
-    "+@date-last-modified-at": "2026-11-24T02:55:12Z",
-    "+@date-last-updated-at": "2026-11-24T02:55:12Z"
+    "+@date-last-modified-at": "2026-12-24T11:42:04Z",
+    "+@date-last-updated-at": "2026-12-24T11:42:04Z"
 }

@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Good Day to You, How About a Game?",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-24T02:55:09Z",
+    "+@generated-on": "2026-12-24T11:34:20Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "28065"
@@ -13,24 +13,24 @@
         {
             "+@gid": "1716728535",
             "+@type": "Picture",
-            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40148-1716728535.1782432111.jpg",
-            "+@width": "200",
-            "+@height": "125",
+            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40148-1716728535.1797675834.jpg",
+            "+@width": "141",
+            "+@height": "200",
             "img": [
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40148-1716728535.1782432111.jpg",
-                    "+@width": "200",
-                    "+@height": "125"
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40148-1716728535.1797675834.jpg",
+                    "+@width": "141",
+                    "+@height": "200"
                 },
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A40148-1716728535.1782432111.jpg",
-                    "+@width": "500",
-                    "+@height": "313"
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A40148-1716728535.1797675834.jpg",
+                    "+@width": "424",
+                    "+@height": "600"
                 },
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/images/encyc/A40148-1716728535.1782432111.jpg",
-                    "+@width": "600",
-                    "+@height": "375"
+                    "+@src": "https://cdn.animenewsnetwork.com/images/encyc/A40148-1716728535.1797675834.jpg",
+                    "+@width": "565",
+                    "+@height": "800"
                 }
             ]
         },
@@ -51,8 +51,25 @@
             "+@gid": "2746105870",
             "+@type": "Alternative title",
             "+@lang": "JA"
+        },
+        {
+            "+content": "2027",
+            "+@gid": "1004263243",
+            "+@type": "Vintage"
+        },
+        {
+            "+content": "TVアニメ『ごきげんよう、一局いかが？』公式サイト",
+            "+@gid": "2121887247",
+            "+@type": "Official website",
+            "+@lang": "JA",
+            "+@href": "https://goikkyoku.jp/"
         }
     ],
+    "news": {
+        "+content": "'<cite>Good Day to You, How About a Game?</cite>' Anime's Teaser Unveils Cast, More Staff, 2027 Debut",
+        "+@datetime": "2026-12-19T16:11:46Z",
+        "+@href": "https://www.animenewsnetwork.com:/news/2026-12-19/good-day-to-you-how-about-a-game-anime-teaser-unveils-cast-more-staff-2027-debut/.245020"
+    },
     "staff": [
         {
             "+@gid": "742095746",
@@ -71,6 +88,14 @@
             }
         },
         {
+            "+@gid": "3222806781",
+            "task": "Music",
+            "person": {
+                "+content": "Asuka Sakai",
+                "+@id": "244513"
+            }
+        },
+        {
             "+@gid": "2821409557",
             "task": "Original creator",
             "person": {
@@ -85,6 +110,50 @@
                 "+content": "Mai Otsuka",
                 "+@id": "36242"
             }
+        },
+        {
+            "+@gid": "2174884030",
+            "task": "Art Director",
+            "person": {
+                "+content": "Masanori Nishiyama",
+                "+@id": "50435"
+            }
+        },
+        {
+            "+@gid": "3686793927",
+            "task": "Sound Director",
+            "person": {
+                "+content": "Jin Aketagawa",
+                "+@id": "8466"
+            }
+        },
+        {
+            "+@gid": "1635607206",
+            "task": "Director of Photography",
+            "person": {
+                "+content": "Daisuke Chiba",
+                "+@id": "249196"
+            }
+        }
+    ],
+    "cast": [
+        {
+            "+@gid": "2528292710",
+            "+@lang": "JA",
+            "role": "Chise Kannami",
+            "person": {
+                "+content": "Yurie Funato",
+                "+@id": "155841"
+            }
+        },
+        {
+            "+@gid": "2438064440",
+            "+@lang": "JA",
+            "role": "Sae Kitaōji",
+            "person": {
+                "+content": "Kana Hanaiwa",
+                "+@id": "222754"
+            }
         }
     ],
     "credit": {
@@ -96,5 +165,6 @@
         }
     },
     "+@date-added": "2026-06-25T20:00:56Z",
-    "+@date-last-updated-at": "2026-11-24T02:55:12Z"
+    "+@date-last-modified-at": "2026-12-24T11:42:04Z",
+    "+@date-last-updated-at": "2026-12-24T11:42:04Z"
 }
