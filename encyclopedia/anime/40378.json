@@ -4,33 +4,34 @@
     "+@type": "TV",
     "+@name": "Senren * Banka",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-24T14:48:30Z",
-    "related-prev": {
-        "+@rel": "related to",
-        "+@id": "40379"
-    },
+    "+@generated-on": "2026-12-24T18:16:03Z",
+    "related-prev": [
+        {
+            "+@rel": "part of",
+            "+@id": "38299"
+        },
+        {
+            "+@rel": "related to",
+            "+@id": "40379"
+        }
+    ],
     "info": [
         {
             "+@gid": "3419488879",
             "+@type": "Picture",
-            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40378-3419488879.1793856585.jpg",
-            "+@width": "200",
-            "+@height": "141",
+            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40378-3419488879.1796359474.jpg",
+            "+@width": "158",
+            "+@height": "200",
             "img": [
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40378-3419488879.1793856585.jpg",
-                    "+@width": "200",
-                    "+@height": "141"
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A40378-3419488879.1796359474.jpg",
+                    "+@width": "158",
+                    "+@height": "200"
                 },
                 {
-                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A40378-3419488879.1793856585.jpg",
-                    "+@width": "500",
-                    "+@height": "353"
-                },
-                {
-                    "+@src": "https://cdn.animenewsnetwork.com/images/encyc/A40378-3419488879.1793856585.jpg",
-                    "+@width": "1200",
-                    "+@height": "847"
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A40378-3419488879.1796359474.jpg",
+                    "+@width": "474",
+                    "+@height": "600"
                 }
             ]
         },
@@ -52,16 +53,96 @@
             "+@type": "Genres"
         },
         {
-            "+content": "2027",
+            "+content": "2027-04",
             "+@gid": "2611227324",
             "+@type": "Vintage"
+        },
+        {
+            "+content": "TVアニメ「千恋＊万花」公式サイト",
+            "+@gid": "1321599147",
+            "+@type": "Official website",
+            "+@lang": "JA",
+            "+@href": "https://senren.deregula.com"
         }
     ],
-    "news": {
-        "+content": "Yuzu Soft's <cite>Senren * Banka</cite> Visual Novel Gets Anime in 2027",
-        "+@datetime": "2026-07-27T00:56:32Z",
-        "+@href": "https://www.animenewsnetwork.com:/news/2026-07-26/yuzu-soft-senren-banka-visual-novel-gets-anime-in-2027/.239992"
-    },
+    "news": [
+        {
+            "+content": "Yuzu Soft's <cite>Senren * Banka</cite> Visual Novel Gets Anime in 2027",
+            "+@datetime": "2026-07-27T00:56:32Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-07-26/yuzu-soft-senren-banka-visual-novel-gets-anime-in-2027/.239992"
+        },
+        {
+            "+content": "<cite>Senren * Banka</cite> Anime Reveals Staff, April Debut, Deregula Production",
+            "+@datetime": "2026-12-04T04:08:15Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-03/senren-banka-anime-reveals-staff-april-debut-deregula-production/.244453"
+        }
+    ],
+    "staff": [
+        {
+            "+@gid": "2186333776",
+            "task": "Director",
+            "person": {
+                "+content": "Takumi Tsukumo",
+                "+@id": "12735"
+            }
+        },
+        {
+            "+@gid": "1573377679",
+            "task": "Series Composition",
+            "person": {
+                "+content": "Motoshi Chūjō",
+                "+@id": "296831"
+            }
+        },
+        {
+            "+@gid": "2459962912",
+            "task": "Music",
+            "person": {
+                "+content": "Chihiro Endō",
+                "+@id": "274738"
+            }
+        },
+        {
+            "+@gid": "3062222857",
+            "task": "Character Design",
+            "person": {
+                "+content": "Yoshihiro Watanabe",
+                "+@id": "1369"
+            }
+        },
+        {
+            "+@gid": "2106173631",
+            "task": "Art Director",
+            "person": {
+                "+content": "Yūya Yoshiyama",
+                "+@id": "104319"
+            }
+        },
+        {
+            "+@gid": "2346081130",
+            "task": "Sound Director",
+            "person": {
+                "+content": "Shūhei Abe",
+                "+@id": "77559"
+            }
+        },
+        {
+            "+@gid": "1305151536",
+            "task": "Sound Director",
+            "person": {
+                "+content": "Panichi",
+                "+@id": "305447"
+            }
+        },
+        {
+            "+@gid": "2078006289",
+            "task": "Director of Photography",
+            "person": {
+                "+content": "Motohiro Kunishige",
+                "+@id": "80183"
+            }
+        }
+    ],
     "cast": [
         {
             "+@gid": "3398262818",
@@ -98,9 +179,52 @@
                 "+content": "Mikan Satō",
                 "+@id": "300695"
             }
+        },
+        {
+            "+@gid": "1843488807",
+            "+@lang": "JA",
+            "role": "Masaomi Arichi",
+            "person": {
+                "+content": "Taku Tadano",
+                "+@id": "305468"
+            }
+        }
+    ],
+    "credit": [
+        {
+            "+@gid": "4045747951",
+            "task": "Animation Production",
+            "company": {
+                "+content": "Zero-G",
+                "+@id": "12033"
+            }
+        },
+        {
+            "+@gid": "2113872191",
+            "task": "Animation Production",
+            "company": {
+                "+content": "ZG-R",
+                "+@id": "27686"
+            }
+        },
+        {
+            "+@gid": "2609732514",
+            "task": "Production",
+            "company": {
+                "+content": "WWWave Corporation",
+                "+@id": "22065"
+            }
+        },
+        {
+            "+@gid": "3406449693",
+            "task": "Production",
+            "company": {
+                "+content": "Deregula",
+                "+@id": "26204"
+            }
         }
     ],
     "+@date-added": "2026-07-26T21:41:21Z",
-    "+@date-last-modified-at": "2026-11-24T14:58:07Z",
-    "+@date-last-updated-at": "2026-11-24T14:58:07Z"
+    "+@date-last-modified-at": "2026-12-24T18:47:21Z",
+    "+@date-last-updated-at": "2026-12-24T18:47:21Z"
 }
