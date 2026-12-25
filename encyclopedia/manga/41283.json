@@ -2,9 +2,13 @@
     "+@id": "41283",
     "+@gid": "1645831628",
     "+@type": "manga",
-    "+@name": "Kono Oto, Myaku Ari desu ka?",
+    "+@name": "Kono Oto, Myaku Ari Desu ka?",
     "+@precision": "manga",
-    "+@generated-on": "2026-11-25T14:26:19Z",
+    "+@generated-on": "2026-12-25T18:44:49Z",
+    "related-prev": {
+        "+@rel": "serialized in",
+        "+@id": "41353"
+    },
     "info": [
         {
             "+@gid": "2226850605",
@@ -26,16 +30,10 @@
             ]
         },
         {
-            "+content": "Kono Oto, Myaku Ari desu ka?",
+            "+content": "Kono Oto, Myaku Ari Desu ka?",
             "+@gid": "2501288235",
             "+@type": "Main title",
             "+@lang": "JA"
-        },
-        {
-            "+content": "Is This Sound a Sign of Interest?",
-            "+@gid": "1204640920",
-            "+@type": "Alternative title",
-            "+@lang": "EN"
         },
         {
             "+content": "この音、脈アリですか？",
@@ -49,6 +47,11 @@
             "+@type": "Genres"
         }
     ],
+    "news": {
+        "+content": "<cite>No Longer Heroine's</cite> Momoko Kōda Launches New Manga on December 21",
+        "+@datetime": "2026-11-27T02:01:11Z",
+        "+@href": "https://www.animenewsnetwork.com:/news/2026-11-26/no-longer-heroine-momoko-koda-launches-new-manga-on-december-21/.244110"
+    },
     "staff": {
         "+@gid": "1070585374",
         "task": "Story & Art",
@@ -58,5 +61,6 @@
         }
     },
     "+@date-added": "2026-11-23T19:41:07Z",
-    "+@date-last-updated-at": "2026-11-25T14:26:20Z"
+    "+@date-last-modified-at": "2026-12-25T18:44:51Z",
+    "+@date-last-updated-at": "2026-12-25T18:44:51Z"
 }
