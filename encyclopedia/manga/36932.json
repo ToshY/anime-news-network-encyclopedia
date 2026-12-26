@@ -4,7 +4,7 @@
     "+@type": "manga",
     "+@name": "Uzono Shiniko Hōkoku",
     "+@precision": "manga",
-    "+@generated-on": "2026-11-05T00:54:41Z",
+    "+@generated-on": "2026-12-26T23:41:48Z",
     "related-prev": {
         "+@rel": "serialized in",
         "+@id": "20005"
@@ -28,6 +28,11 @@
             "+@type": "Genres"
         },
         {
+            "+content": "4",
+            "+@gid": "1700809970",
+            "+@type": "Number of tankoubon"
+        },
+        {
             "+content": "2024-12-16 (serialized on ComicWalker)",
             "+@gid": "1126347574",
             "+@type": "Vintage"
@@ -40,11 +45,18 @@
             "+@href": "https://comic-walker.com/detail/KC_006172_S"
         }
     ],
-    "news": {
-        "+content": "<cite>The Witch and the Knight Will Survive's</cite> Gonbe Shinkawa Launches New Manga",
-        "+@datetime": "2024-12-18T18:00:00Z",
-        "+@href": "https://www.animenewsnetwork.com:/news/2024-12-18/the-witch-and-the-knight-will-survive-gonbe-shinkawa-launches-new-manga/.219173"
-    },
+    "news": [
+        {
+            "+content": "<cite>The Witch and the Knight Will Survive's</cite> Gonbe Shinkawa Launches New Manga",
+            "+@datetime": "2024-12-18T18:00:00Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2024-12-18/the-witch-and-the-knight-will-survive-gonbe-shinkawa-launches-new-manga/.219173"
+        },
+        {
+            "+content": "<cite>Uzono Shiniko Hōkoku</cite> Manga Ends in 4th Volume",
+            "+@datetime": "2026-11-15T14:15:00Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-11-15/uzono-shiniko-hokoku-manga-ends-in-4th-volume/.243817"
+        }
+    ],
     "staff": [
         {
             "+@gid": "1673759806",
@@ -64,5 +76,6 @@
         }
     ],
     "+@date-added": "2025-07-09T11:34:03Z",
-    "+@date-last-updated-at": "2026-11-05T00:54:43Z"
+    "+@date-last-modified-at": "2026-12-26T23:41:51Z",
+    "+@date-last-updated-at": "2026-12-26T23:41:51Z"
 }

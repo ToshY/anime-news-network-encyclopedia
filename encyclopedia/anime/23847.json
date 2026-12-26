@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Tokyo Revengers",
     "+@precision": "TV",
-    "+@generated-on": "2026-10-31T23:25:08Z",
+    "+@generated-on": "2026-12-26T23:41:49Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "22854"
@@ -17,6 +17,10 @@
         {
             "+@id": "32822",
             "+@rel": "spinoff"
+        },
+        {
+            "+@id": "39905",
+            "+@rel": "related"
         }
     ],
     "info": [
@@ -118,9 +122,9 @@
         }
     ],
     "ratings": {
-        "+@nb_votes": "412",
-        "+@weighted_score": "6.7551",
-        "+@bayesian_score": "6.7753"
+        "+@nb_votes": "414",
+        "+@weighted_score": "6.7638",
+        "+@bayesian_score": "6.78365"
     },
     "episode": [
         {
@@ -1713,6 +1717,24 @@
             }
         },
         {
+            "+@gid": "2400692312",
+            "+@lang": "ES",
+            "role": "Kazutora Hanemiya",
+            "person": {
+                "+content": "Alberto Escobal García",
+                "+@id": "50763"
+            }
+        },
+        {
+            "+@gid": "2930980411",
+            "+@lang": "ES",
+            "role": "Makoto Suzuki",
+            "person": {
+                "+content": "Jon Goiri",
+                "+@id": "50815"
+            }
+        },
+        {
             "+@gid": "3477566744",
             "+@lang": "ES",
             "role": "Takemichi Hanagaki",
@@ -1863,6 +1885,15 @@
             "person": {
                 "+content": "Diego Becerril",
                 "+@id": "171065"
+            }
+        },
+        {
+            "+@gid": "2094577795",
+            "+@lang": "ES",
+            "role": "Emma Sano",
+            "person": {
+                "+content": "Gloria de Luis",
+                "+@id": "186504"
             }
         },
         {
@@ -2311,7 +2342,7 @@
             "+@lang": "JA",
             "role": "Manjirō \"Mikey\" Sano",
             "person": {
-                "+content": "Yuu Hayashi",
+                "+content": "Yū Hayashi",
                 "+@id": "30876"
             }
         },
@@ -2734,6 +2765,6 @@
         }
     ],
     "+@date-added": "2020-12-16T15:38:16Z",
-    "+@date-last-modified-at": "2026-10-31T23:25:10Z",
-    "+@date-last-updated-at": "2026-10-31T23:25:10Z"
+    "+@date-last-modified-at": "2026-12-26T23:41:54Z",
+    "+@date-last-updated-at": "2026-12-26T23:41:54Z"
 }
