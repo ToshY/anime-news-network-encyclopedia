@@ -2,9 +2,9 @@
     "+@id": "38579",
     "+@gid": "2405934130",
     "+@type": "TV",
-    "+@name": "Books bought with tax",
+    "+@name": "Zeikin de Katta Hon",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-26T13:56:17Z",
+    "+@generated-on": "2026-12-26T14:55:37Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "29316"
@@ -30,15 +30,9 @@
             ]
         },
         {
-            "+content": "Books bought with tax",
-            "+@gid": "2629032198",
-            "+@type": "Main title",
-            "+@lang": "EN"
-        },
-        {
             "+content": "Zeikin de Katta Hon",
             "+@gid": "3297723004",
-            "+@type": "Alternative title",
+            "+@type": "Main title",
             "+@lang": "JA"
         },
         {
@@ -48,12 +42,58 @@
             "+@lang": "JA"
         },
         {
+            "+content": "comedy",
+            "+@gid": "2937476958",
+            "+@type": "Genres"
+        },
+        {
             "+content": "slice of life",
             "+@gid": "2249846619",
             "+@type": "Genres"
+        },
+        {
+            "+content": "2027-04",
+            "+@gid": "1557233437",
+            "+@type": "Vintage"
+        },
+        {
+            "+content": "TVアニメ『税金で買った本』公式サイト",
+            "+@gid": "2230549974",
+            "+@type": "Official website",
+            "+@lang": "JA",
+            "+@href": "https://zeikinhon-anime.com/"
         }
     ],
+    "news": {
+        "+content": "<cite>Zeikin de Katta Hon</cite> Anime's Teaser Unveils Cast, Staff, April Debut",
+        "+@datetime": "2026-12-13T23:58:56Z",
+        "+@href": "https://www.animenewsnetwork.com:/news/2026-12-13/zeikin-de-katta-hon-anime-teaser-unveils-cast-staff-april-debut/.244747"
+    },
     "staff": [
+        {
+            "+@gid": "2140343868",
+            "task": "Director",
+            "person": {
+                "+content": "Kazuhiro Yoneda",
+                "+@id": "75812"
+            }
+        },
+        {
+            "+@gid": "1493301902",
+            "task": "Series Composition",
+            "person": {
+                "+content": "Deko Akao",
+                "+@id": "51810"
+            }
+        },
+        {
+            "+@gid": "1669374491",
+            "task": "Music",
+            "person": {
+                "+content": "Ryōhei Sataka",
+                "+@id": "180304"
+            }
+        },
         {
             "+@gid": "2961597290",
             "task": "Original creator",
@@ -69,8 +109,62 @@
                 "+content": "Kei Keiyama",
                 "+@id": "247966"
             }
+        },
+        {
+            "+@gid": "2375204073",
+            "task": "Character Design",
+            "person": {
+                "+content": "Haruka Matsunae",
+                "+@id": "147216"
+            }
+        },
+        {
+            "+@gid": "2058397949",
+            "task": "Sound Director",
+            "person": {
+                "+content": "Yayoi Tateishi",
+                "+@id": "54248"
+            }
         }
     ],
+    "cast": [
+        {
+            "+@gid": "1327925361",
+            "+@lang": "JA",
+            "role": "Satoyuki Shirai",
+            "person": {
+                "+content": "Katsuyuki Konishi",
+                "+@id": "780"
+            }
+        },
+        {
+            "+@gid": "1226021840",
+            "+@lang": "JA",
+            "role": "Kiichi Ishidaira",
+            "person": {
+                "+content": "KENN",
+                "+@id": "32078"
+            }
+        },
+        {
+            "+@gid": "3144896472",
+            "+@lang": "JA",
+            "role": "Sayaka Hayasemaru",
+            "person": {
+                "+content": "Ai Kayano",
+                "+@id": "91009"
+            }
+        }
+    ],
+    "credit": {
+        "+@gid": "1137231273",
+        "task": "Animation Production",
+        "company": {
+            "+content": "Ajiado",
+            "+@id": "7415"
+        }
+    },
     "+@date-added": "2026-02-27T20:02:50Z",
-    "+@date-last-updated-at": "2026-11-26T13:56:21Z"
+    "+@date-last-modified-at": "2026-12-26T14:55:42Z",
+    "+@date-last-updated-at": "2026-12-26T14:55:42Z"
 }

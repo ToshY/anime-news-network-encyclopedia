@@ -4,12 +4,37 @@
     "+@type": "manga",
     "+@name": "One-Eyed, One-Armed, One-Legged Sorcerer",
     "+@precision": "manga",
-    "+@generated-on": "2026-11-26T13:56:08Z",
-    "related-prev": {
-        "+@rel": "serialized in",
-        "+@id": "37624"
-    },
+    "+@generated-on": "2026-12-26T14:55:40Z",
+    "related-prev": [
+        {
+            "+@rel": "serialized in",
+            "+@id": "37624"
+        },
+        {
+            "+@rel": "adapted from",
+            "+@id": "41621"
+        }
+    ],
     "info": [
+        {
+            "+@gid": "4016238053",
+            "+@type": "Picture",
+            "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38818-4016238053.1796724472.jpg",
+            "+@width": "142",
+            "+@height": "200",
+            "img": [
+                {
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/fit200x200/encyc/A38818-4016238053.1796724472.jpg",
+                    "+@width": "142",
+                    "+@height": "200"
+                },
+                {
+                    "+@src": "https://cdn.animenewsnetwork.com/thumbnails/max500x600/encyc/A38818-4016238053.1796724472.jpg",
+                    "+@width": "320",
+                    "+@height": "452"
+                }
+            ]
+        },
         {
             "+content": "The One-Eyed, One-Armed, One-Legged Sorcerer",
             "+@gid": "3015594687",
@@ -101,5 +126,6 @@
         }
     ],
     "+@date-added": "2026-03-26T18:25:04Z",
-    "+@date-last-updated-at": "2026-11-26T13:56:10Z"
+    "+@date-last-modified-at": "2026-12-26T14:55:41Z",
+    "+@date-last-updated-at": "2026-12-26T14:55:41Z"
 }
