@@ -4,7 +4,11 @@
     "+@type": "OAV",
     "+@name": "Lupin the Third: Pilot Film",
     "+@precision": "OAV",
-    "+@generated-on": "2026-11-27T13:54:58Z",
+    "+@generated-on": "2026-12-27T15:23:16Z",
+    "related-prev": {
+        "+@rel": "part of",
+        "+@id": "3053"
+    },
     "info": [
         {
             "+@gid": "2321137829",
@@ -34,6 +38,12 @@
         {
             "+content": "Rupan Sansei Pairotto Firumu",
             "+@gid": "1147788957",
+            "+@type": "Alternative title",
+            "+@lang": "JA"
+        },
+        {
+            "+content": "ルパン三世 パイロットフィルム",
+            "+@gid": "1342419665",
             "+@type": "Alternative title",
             "+@lang": "JA"
         },
@@ -68,8 +78,16 @@
             "+@gid": "2011588692",
             "task": "Director",
             "person": {
-                "+content": "Masaaki Osumi",
+                "+content": "Masaaki Ōsumi",
                 "+@id": "10588"
+            }
+        },
+        {
+            "+@gid": "2960245174",
+            "task": "Music",
+            "person": {
+                "+content": "Norio Maeda",
+                "+@id": "11254"
             }
         },
         {
@@ -81,15 +99,64 @@
             }
         },
         {
+            "+@gid": "1791316511",
+            "task": "Original creator",
+            "person": {
+                "+content": "Rampo Edogawa",
+                "+@id": "39859"
+            }
+        },
+        {
             "+@gid": "1222845322",
             "task": "Character Design",
             "person": {
                 "+content": "Yasuo Ōtsuka",
                 "+@id": "3222"
             }
+        },
+        {
+            "+@gid": "1435388977",
+            "task": "Character Design",
+            "person": {
+                "+content": "Tsutomu Shibayama",
+                "+@id": "7245"
+            }
+        },
+        {
+            "+@gid": "1640595590",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Yasuo Ōtsuka",
+                "+@id": "3222"
+            }
+        },
+        {
+            "+@gid": "1514473164",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Tsutomu Shibayama",
+                "+@id": "7245"
+            }
+        },
+        {
+            "+@gid": "3073544658",
+            "task": "Executive producer",
+            "person": {
+                "+content": "Yutaka Fujioka",
+                "+@id": "8501"
+            }
         }
     ],
     "cast": [
+        {
+            "+@gid": "2744468368",
+            "+@lang": "JA",
+            "role": "Goemon Ishikawa XIII",
+            "person": {
+                "+content": "Osamu Kobayashi",
+                "+@id": "642"
+            }
+        },
         {
             "+@gid": "1672076021",
             "+@lang": "JA",
@@ -100,6 +167,42 @@
             }
         },
         {
+            "+@gid": "1325811594",
+            "+@lang": "JA",
+            "role": "Narration",
+            "person": {
+                "+content": "Takuzō Kamiyama",
+                "+@id": "2084"
+            }
+        },
+        {
+            "+@gid": "731292149",
+            "+@lang": "JA",
+            "role": "Daisuke Jigen",
+            "person": {
+                "+content": "Kiyoshi Kobayashi",
+                "+@id": "2170"
+            }
+        },
+        {
+            "+@gid": "1594461650",
+            "+@lang": "JA",
+            "role": "Narration",
+            "person": {
+                "+content": "Nobuo Tanaka",
+                "+@id": "2390"
+            }
+        },
+        {
+            "+@gid": "1897859035",
+            "+@lang": "JA",
+            "role": "Kogorō Katsura",
+            "person": {
+                "+content": "Hitoshi Takagi",
+                "+@id": "3107"
+            }
+        },
+        {
             "+@gid": "1108707730",
             "+@lang": "JA",
             "role": "Fujiko Mine",
@@ -107,8 +210,72 @@
                 "+content": "Eiko Masuyama",
                 "+@id": "4219"
             }
+        },
+        {
+            "+@gid": "3809784111",
+            "+@lang": "JA",
+            "role": "Lupin III",
+            "person": {
+                "+content": "Taichirō Hirokawa",
+                "+@id": "5576"
+            }
+        },
+        {
+            "+@gid": "3632084595",
+            "+@lang": "JA",
+            "role": "Kōichi Zenigata",
+            "person": {
+                "+content": "Chikao Ōtsuka",
+                "+@id": "5581"
+            }
+        },
+        {
+            "+@gid": "2503275626",
+            "+@lang": "JA",
+            "role": "Kogorō Katsura",
+            "person": {
+                "+content": "Kōichi Kitamura",
+                "+@id": "6566"
+            }
+        },
+        {
+            "+@gid": "720602915",
+            "+@lang": "JA",
+            "role": "Kōichi Zenigata",
+            "person": {
+                "+content": "Shinsuke Chikaishi",
+                "+@id": "7782"
+            }
+        },
+        {
+            "+@gid": "2102722245",
+            "+@lang": "JA",
+            "role": "Goemon Ishikawa XIII",
+            "person": {
+                "+content": "Gorō Naya",
+                "+@id": "15629"
+            }
+        }
+    ],
+    "credit": [
+        {
+            "+@gid": "2683560734",
+            "task": "Production",
+            "company": {
+                "+content": "Tokyo Movie",
+                "+@id": "1555"
+            }
+        },
+        {
+            "+@gid": "2289047876",
+            "task": "Production",
+            "company": {
+                "+content": "A Production",
+                "+@id": "7413"
+            }
         }
     ],
     "+@date-added": "2026-11-25T19:45:18Z",
-    "+@date-last-updated-at": "2026-11-27T13:54:59Z"
+    "+@date-last-modified-at": "2026-12-27T15:23:20Z",
+    "+@date-last-updated-at": "2026-12-27T15:23:20Z"
 }
