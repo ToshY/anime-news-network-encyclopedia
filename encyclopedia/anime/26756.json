@@ -4,10 +4,14 @@
     "+@type": "TV",
     "+@name": "Reincarnated as a Sword",
     "+@precision": "TV 2",
-    "+@generated-on": "2026-11-28T16:54:48Z",
+    "+@generated-on": "2026-12-29T12:37:11Z",
     "related-prev": {
         "+@rel": "sequel of",
         "+@id": "24757"
+    },
+    "related-next": {
+        "+@id": "41910",
+        "+@rel": "sequel"
     },
     "info": [
         {
@@ -116,8 +120,9 @@
         }
     ],
     "ratings": {
-        "+@nb_votes": "3",
-        "+@weighted_score": "7.0073"
+        "+@nb_votes": "40",
+        "+@weighted_score": "7.509",
+        "+@bayesian_score": "7.49961"
     },
     "episode": [
         {
@@ -191,6 +196,30 @@
                 "+@gid": "2151386994",
                 "+@lang": "EN"
             }
+        },
+        {
+            "+@num": "10",
+            "title": {
+                "+content": "The Princess Inspires Her People",
+                "+@gid": "1661418146",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "11",
+            "title": {
+                "+content": "Teacher Gets Outsworded",
+                "+@gid": "1886201552",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "12",
+            "title": {
+                "+content": "The Last Supper of Curry",
+                "+@gid": "1757409645",
+                "+@lang": "EN"
+            }
         }
     ],
     "news": [
@@ -223,6 +252,11 @@
             "+content": "<cite>Reincarnated as a Sword</cite> Season 2 Anime Reveals Trailer, Visual, Cast for Seedrun Arc",
             "+@datetime": "2026-11-04T17:00:45Z",
             "+@href": "https://www.animenewsnetwork.com:/news/2026-11-04/reincarnated-as-a-sword-season-2-anime-reveals-trailer-visual-cast-for-seedrun-arc/.243523"
+        },
+        {
+            "+content": "<cite>Reincarnated as a Sword</cite> Anime Gets 3rd Season",
+            "+@datetime": "2026-12-23T17:51:19Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-23/reincarnated-as-a-sword-anime-gets-3rd-season/.245175"
         }
     ],
     "staff": [
@@ -248,6 +282,70 @@
             "person": {
                 "+content": "Takahiro Nagano",
                 "+@id": "157562"
+            }
+        },
+        {
+            "+@gid": "3714126368",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Shinji Ishihira",
+                "+@id": "28779"
+            }
+        },
+        {
+            "+@gid": "1350762923",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Kazunobu Shimizu",
+                "+@id": "16712"
+            }
+        },
+        {
+            "+@gid": "2509788740",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Takeya Nosaka",
+                "+@id": "186239"
+            }
+        },
+        {
+            "+@gid": "1755378105",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Katsuyuki Komai",
+                "+@id": "204438"
+            }
+        },
+        {
+            "+@gid": "711673661",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Yūki Nishiyama",
+                "+@id": "212812"
+            }
+        },
+        {
+            "+@gid": "3977197635",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Jiang Hao Yao",
+                "+@id": "217600"
+            }
+        },
+        {
+            "+@gid": "3318861732",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Hide Yamamoto",
+                "+@id": "265386"
+            }
+        },
+        {
+            "+@gid": "621510613",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Ying Zhi Tsang",
+                "+@id": "279900"
             }
         },
         {
@@ -299,6 +397,318 @@
             }
         },
         {
+            "+@gid": "859841975",
+            "task": "Chief Animation Director",
+            "person": {
+                "+content": "Zi Jing Zhuge",
+                "+@id": "190007"
+            }
+        },
+        {
+            "+@gid": "289973634",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Tsuyoshi Moride",
+                "+@id": "18320"
+            }
+        },
+        {
+            "+@gid": "2791802861",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Hayato Miyashita",
+                "+@id": "25175"
+            }
+        },
+        {
+            "+@gid": "505619950",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Shinichi Wada",
+                "+@id": "48400"
+            }
+        },
+        {
+            "+@gid": "3169120886",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Rie Usui",
+                "+@id": "53171"
+            }
+        },
+        {
+            "+@gid": "2031480998",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Shiori Kudo",
+                "+@id": "59381"
+            }
+        },
+        {
+            "+@gid": "3318905058",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Ryōko Fujikawa",
+                "+@id": "79781"
+            }
+        },
+        {
+            "+@gid": "2852321172",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Akihide Miya",
+                "+@id": "79833"
+            }
+        },
+        {
+            "+@gid": "2471749331",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Hiroshi Numata",
+                "+@id": "83167"
+            }
+        },
+        {
+            "+@gid": "1335235269",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Hong Yu Gu",
+                "+@id": "94723"
+            }
+        },
+        {
+            "+@gid": "2170871558",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Nanako Ninomiya",
+                "+@id": "101417"
+            }
+        },
+        {
+            "+@gid": "1996970443",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Shōhei Usami",
+                "+@id": "104452"
+            }
+        },
+        {
+            "+@gid": "2968084716",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Yōko Tanabe",
+                "+@id": "104586"
+            }
+        },
+        {
+            "+@gid": "375843607",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Haruka Hayashi",
+                "+@id": "112492"
+            }
+        },
+        {
+            "+@gid": "1332775985",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Kakuto Gai",
+                "+@id": "115786"
+            }
+        },
+        {
+            "+@gid": "1304097690",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Yu Sada",
+                "+@id": "119871"
+            }
+        },
+        {
+            "+@gid": "2397946141",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Kyu Uchida",
+                "+@id": "126857"
+            }
+        },
+        {
+            "+@gid": "2248358044",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Rina Ogawa",
+                "+@id": "131195"
+            }
+        },
+        {
+            "+@gid": "2024604651",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Mizuki Watanabe",
+                "+@id": "132365"
+            }
+        },
+        {
+            "+@gid": "3745484473",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Kōta Yoshida",
+                "+@id": "140576"
+            }
+        },
+        {
+            "+@gid": "2143346144",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Hideyoshi Furuhata",
+                "+@id": "142557"
+            }
+        },
+        {
+            "+@gid": "2732461206",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Satomi Watanabe",
+                "+@id": "167289"
+            }
+        },
+        {
+            "+@gid": "3004368958",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Hao Zhou",
+                "+@id": "176865"
+            }
+        },
+        {
+            "+@gid": "2638549684",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Naoya Sonoda",
+                "+@id": "179008"
+            }
+        },
+        {
+            "+@gid": "2186355539",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Tōi Yamamichi",
+                "+@id": "183517"
+            }
+        },
+        {
+            "+@gid": "2567212689",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Nanami Yamamoto",
+                "+@id": "189291"
+            }
+        },
+        {
+            "+@gid": "3047530694",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Zi Jing Zhuge",
+                "+@id": "190007"
+            }
+        },
+        {
+            "+@gid": "1459239512",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Riku Takizawa",
+                "+@id": "191806"
+            }
+        },
+        {
+            "+@gid": "2664157359",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Takaya Yoshida",
+                "+@id": "216282"
+            }
+        },
+        {
+            "+@gid": "1233731215",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Limeros",
+                "+@id": "226586"
+            }
+        },
+        {
+            "+@gid": "1348683880",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Haruka Nakanowatari",
+                "+@id": "228004"
+            }
+        },
+        {
+            "+@gid": "451471059",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Shin Young Lee",
+                "+@id": "233233"
+            }
+        },
+        {
+            "+@gid": "2529097702",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Gen Hu",
+                "+@id": "261316"
+            }
+        },
+        {
+            "+@gid": "1134033569",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Riku Hiramatsu",
+                "+@id": "272596"
+            }
+        },
+        {
+            "+@gid": "1119539061",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Tomoya Takahashi",
+                "+@id": "275769"
+            }
+        },
+        {
+            "+@gid": "2578797471",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Ying Zhi Tsang",
+                "+@id": "279900"
+            }
+        },
+        {
+            "+@gid": "842970097",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Min Run",
+                "+@id": "281338"
+            }
+        },
+        {
+            "+@gid": "2143183674",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Ayato Ikeda",
+                "+@id": "305829"
+            }
+        },
+        {
+            "+@gid": "3191140028",
+            "task": "Animation Director",
+            "person": {
+                "+content": "Miyu Adachi",
+                "+@id": "306099"
+            }
+        },
+        {
             "+@gid": "1884127814",
             "task": "Sound Director",
             "person": {
@@ -316,6 +726,15 @@
         }
     ],
     "cast": [
+        {
+            "+@gid": "2185377656",
+            "+@lang": "EN",
+            "role": "Nameless",
+            "person": {
+                "+content": "Brittney Karbowski",
+                "+@id": "44595"
+            }
+        },
         {
             "+@gid": "2425743200",
             "+@lang": "EN",
@@ -335,12 +754,39 @@
             }
         },
         {
+            "+@gid": "3107192007",
+            "+@lang": "EN",
+            "role": "Fult",
+            "person": {
+                "+content": "James Marler",
+                "+@id": "170252"
+            }
+        },
+        {
+            "+@gid": "1848262863",
+            "+@lang": "EN",
+            "role": "Satya",
+            "person": {
+                "+content": "Skyler Sinclair",
+                "+@id": "174622"
+            }
+        },
+        {
             "+@gid": "1433335430",
             "+@lang": "EN",
             "role": "Jean du Vix",
             "person": {
                 "+content": "Cole Feuchter",
                 "+@id": "196329"
+            }
+        },
+        {
+            "+@gid": "3159588050",
+            "+@lang": "EN",
+            "role": "Valuza",
+            "person": {
+                "+content": "Sean Patrick Judge",
+                "+@id": "202944"
             }
         },
         {
@@ -461,6 +907,6 @@
         }
     },
     "+@date-added": "2022-12-21T21:00:11Z",
-    "+@date-last-modified-at": "2026-11-28T16:54:52Z",
-    "+@date-last-updated-at": "2026-11-28T16:54:52Z"
+    "+@date-last-modified-at": "2026-12-29T12:37:15Z",
+    "+@date-last-updated-at": "2026-12-29T12:37:15Z"
 }

@@ -4,15 +4,25 @@
     "+@type": "TV",
     "+@name": "Pokémon Horizons: The Series",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-28T16:54:50Z",
+    "+@generated-on": "2026-12-29T12:37:12Z",
     "related-prev": {
         "+@rel": "part of",
         "+@id": "24608"
     },
-    "related-next": {
-        "+@id": "30839",
-        "+@rel": "side story"
-    },
+    "related-next": [
+        {
+            "+@id": "30839",
+            "+@rel": "side story"
+        },
+        {
+            "+@id": "41400",
+            "+@rel": "related"
+        },
+        {
+            "+@id": "41401",
+            "+@rel": "related"
+        }
+    ],
     "info": [
         {
             "+@gid": "2469440915",
@@ -130,6 +140,11 @@
             "+@type": "Running time"
         },
         {
+            "+content": "162",
+            "+@gid": "2213408275",
+            "+@type": "Number of episodes"
+        },
+        {
             "+content": "2023-04-14",
             "+@gid": "1811872477",
             "+@type": "Vintage"
@@ -215,7 +230,7 @@
             "+@type": "Opening Theme"
         },
         {
-            "+content": "#7: \"Connecting the World\" (セカイツナガレ) by Minori Suzuki, Yuka Terasaki (eps 137-)",
+            "+content": "#7: \"Connecting the World\" (セカイツナガレ) by Minori Suzuki, Yuka Terasaki (eps 137-162)",
             "+@gid": "4171282976",
             "+@type": "Opening Theme"
         },
@@ -250,7 +265,7 @@
             "+@type": "Ending Theme"
         },
         {
-            "+content": "#7: \"CUTIE SPHERE\" (キュートなキューたい) by CUTIE STREET (eps 137-)",
+            "+content": "#7: \"CUTIE SPHERE\" (キュートなキューたい) by CUTIE STREET (eps 137-162)",
             "+@gid": "2177288636",
             "+@type": "Ending Theme"
         },
@@ -275,6 +290,11 @@
             "+@type": "Insert song"
         },
         {
+            "+content": "\"Yumeko's Song\" (ユメコの歌) by Reina Ueda and Yuka Terasaki (ep 160)",
+            "+@gid": "2324651329",
+            "+@type": "Insert song"
+        },
+        {
             "+content": "ポケットモンスター テレビ東京アニメ公式",
             "+@gid": "2892624575",
             "+@type": "Official website",
@@ -283,8 +303,8 @@
         }
     ],
     "ratings": {
-        "+@nb_votes": "8",
-        "+@weighted_score": "7.2112"
+        "+@nb_votes": "9",
+        "+@weighted_score": "7.2446"
     },
     "episode": [
         {
@@ -1548,6 +1568,38 @@
             "title": {
                 "+content": "A Heart Burning with Passion Spreads Like Wildfire",
                 "+@gid": "2555150601",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "159",
+            "title": {
+                "+content": "Uruto and Yamirami! A Bond More Solid Than Stone!!",
+                "+@gid": "1609814289",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "160",
+            "title": {
+                "+content": "Yumeko and Roy's Song",
+                "+@gid": "3706677974",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "161",
+            "title": {
+                "+content": "The Dreaming Metamon Paradise",
+                "+@gid": "2073682929",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "162",
+            "title": {
+                "+content": "Navi is a Rising Volt Tackler!",
+                "+@gid": "1462627986",
                 "+@lang": "EN"
             }
         }
@@ -4267,9 +4319,9 @@
             }
         },
         {
-            "+@gid": "3173821969",
+            "+@gid": "1445129936",
             "+@lang": "EN",
-            "role": "Molly",
+            "role": "Mollie",
             "person": {
                 "+content": "Erica Mendez",
                 "+@id": "124478"
@@ -5268,7 +5320,7 @@
         {
             "+@gid": "503341773",
             "+@lang": "JA",
-            "role": "Metamon",
+            "role": "Navi's Metamon",
             "person": {
                 "+content": "Kotono Mitsuishi",
                 "+@id": "720"
@@ -5762,6 +5814,6 @@
         }
     ],
     "+@date-added": "2022-12-16T07:12:04Z",
-    "+@date-last-modified-at": "2026-11-28T16:54:52Z",
-    "+@date-last-updated-at": "2026-11-28T16:54:52Z"
+    "+@date-last-modified-at": "2026-12-29T12:37:15Z",
+    "+@date-last-updated-at": "2026-12-29T12:37:15Z"
 }
