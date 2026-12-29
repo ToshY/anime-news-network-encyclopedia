@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Devils' Crest",
     "+@precision": "TV",
-    "+@generated-on": "2026-11-29T13:26:42Z",
+    "+@generated-on": "2026-12-29T22:11:22Z",
     "related-prev": {
         "+@rel": "adapted from",
         "+@id": "26292"
@@ -91,8 +91,8 @@
         }
     ],
     "ratings": {
-        "+@nb_votes": "3",
-        "+@weighted_score": "4.4424"
+        "+@nb_votes": "4",
+        "+@weighted_score": "3.3578"
     },
     "episode": [
         {
@@ -124,6 +124,46 @@
             "title": {
                 "+content": "Suspicion",
                 "+@gid": "2205237576",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "5",
+            "title": {
+                "+content": "Devil",
+                "+@gid": "2078985452",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "6",
+            "title": {
+                "+content": "Reunited",
+                "+@gid": "1136848424",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "7",
+            "title": {
+                "+content": "Infiltration",
+                "+@gid": "2548309417",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "8",
+            "title": {
+                "+content": "Return",
+                "+@gid": "2111054068",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "9",
+            "title": {
+                "+content": "Power",
+                "+@gid": "2145987301",
                 "+@lang": "EN"
             }
         }
@@ -419,6 +459,15 @@
             }
         },
         {
+            "+@gid": "3076054914",
+            "+@lang": "FR",
+            "role": "Tomori Shimizu",
+            "person": {
+                "+content": "Laure Nicodème",
+                "+@id": "289857"
+            }
+        },
+        {
             "+@gid": "611258184",
             "+@lang": "IT",
             "role": "Teruki Sugamo",
@@ -599,15 +648,25 @@
             }
         }
     ],
-    "credit": {
-        "+@gid": "2512879682",
-        "task": "Animation Production",
-        "company": {
-            "+content": "Production I.G",
-            "+@id": "337"
+    "credit": [
+        {
+            "+@gid": "2512879682",
+            "task": "Animation Production",
+            "company": {
+                "+content": "Production I.G",
+                "+@id": "337"
+            }
+        },
+        {
+            "+@gid": "1864066783",
+            "task": "Animation Production",
+            "company": {
+                "+content": "A-1 Pictures",
+                "+@id": "9909"
+            }
         }
-    },
+    ],
     "+@date-added": "2025-12-02T01:42:24Z",
-    "+@date-last-modified-at": "2026-11-29T13:26:50Z",
-    "+@date-last-updated-at": "2026-11-29T13:26:50Z"
+    "+@date-last-modified-at": "2026-12-29T22:14:39Z",
+    "+@date-last-updated-at": "2026-12-29T22:14:39Z"
 }
