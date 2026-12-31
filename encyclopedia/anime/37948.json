@@ -2,9 +2,9 @@
     "+@id": "37948",
     "+@gid": "1205989856",
     "+@type": "TV",
-    "+@name": "Dark Gathering",
+    "+@name": "Dark Gathering Season 2: Kyoto Operation Bellflower Regicide Arc",
     "+@precision": "TV 2",
-    "+@generated-on": "2026-12-01T02:12:32Z",
+    "+@generated-on": "2026-12-31T06:02:00Z",
     "related-prev": {
         "+@rel": "sequel of",
         "+@id": "26147"
@@ -30,13 +30,19 @@
             ]
         },
         {
-            "+content": "Dark Gathering",
-            "+@gid": "2550995021",
+            "+content": "Dark Gathering Season 2: Kyoto Operation Bellflower Regicide Arc",
+            "+@gid": "2989654696",
             "+@type": "Main title",
             "+@lang": "EN"
         },
         {
-            "+content": "ダークギャザリング",
+            "+content": "Dark Gathering: Kyōto Shigyaku Kikyō Hen",
+            "+@gid": "2550995021",
+            "+@type": "Alternative title",
+            "+@lang": "EN"
+        },
+        {
+            "+content": "ダークギャザリング 京都・弑逆桔梗編",
             "+@gid": "1620952968",
             "+@type": "Alternative title",
             "+@lang": "JA"
@@ -132,7 +138,7 @@
             "+@type": "Running time"
         },
         {
-            "+content": "2027",
+            "+content": "2027-07",
             "+@gid": "1226166544",
             "+@type": "Vintage"
         },
@@ -144,11 +150,23 @@
             "+@href": "https://darkgathering.jp/"
         }
     ],
-    "news": {
-        "+content": "<cite>Dark Gathering</cite> Season 2 Anime Premieres in 2027",
-        "+@datetime": "2026-09-03T15:18:00Z",
-        "+@href": "https://www.animenewsnetwork.com:/news/2026-09-03/dark-gathering-season-2-anime-premieres-in-2027/.241321"
-    },
+    "news": [
+        {
+            "+content": "<cite>Dark Gathering</cite> Season 2 Anime Premieres in 2027",
+            "+@datetime": "2026-09-03T15:18:00Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-09-03/dark-gathering-season-2-anime-premieres-in-2027/.241321"
+        },
+        {
+            "+content": "<cite>Dark Gathering</cite> Season 2 Casts Kōji Yusa",
+            "+@datetime": "2026-12-03T16:22:02Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-03/dark-gathering-season-2-casts-koji-yusa/.244446"
+        },
+        {
+            "+content": "<cite>Dark Gathering</cite> Season 2 Reveals New Cast Member, July 2027 Debut in Teaser Video",
+            "+@datetime": "2026-12-20T08:38:07Z",
+            "+@href": "https://www.animenewsnetwork.com:/news/2026-12-20/dark-gathering-season-2-reveals-new-cast-member-july-2027-debut-in-teaser-video/.245049"
+        }
+    ],
     "staff": [
         {
             "+@gid": "3196913686",
@@ -167,6 +185,30 @@
             }
         },
         {
+            "+@gid": "2636602656",
+            "task": "Music",
+            "person": {
+                "+content": "Kohta Yamamoto",
+                "+@id": "149306"
+            }
+        },
+        {
+            "+@gid": "3036931792",
+            "task": "Music",
+            "person": {
+                "+content": "Shun Narita",
+                "+@id": "183022"
+            }
+        },
+        {
+            "+@gid": "2674375423",
+            "task": "Music",
+            "person": {
+                "+content": "Yūsuke Seo",
+                "+@id": "230444"
+            }
+        },
+        {
             "+@gid": "325102908",
             "task": "Original creator",
             "person": {
@@ -181,9 +223,75 @@
                 "+content": "Yūri Ichinose",
                 "+@id": "76711"
             }
+        },
+        {
+            "+@gid": "1571061513",
+            "task": "Art Director",
+            "person": {
+                "+content": "Taijirō Nagata",
+                "+@id": "190861"
+            }
+        },
+        {
+            "+@gid": "1973659970",
+            "task": "Chief Animation Director",
+            "person": {
+                "+content": "Yūri Ichinose",
+                "+@id": "76711"
+            }
+        },
+        {
+            "+@gid": "610680387",
+            "task": "Chief Animation Director",
+            "person": {
+                "+content": "Yūma Yokomatsu",
+                "+@id": "81640"
+            }
+        },
+        {
+            "+@gid": "1267414490",
+            "task": "Sound Director",
+            "person": {
+                "+content": "Kōhei Yoshida",
+                "+@id": "123180"
+            }
+        },
+        {
+            "+@gid": "2923200973",
+            "task": "Cgi Director",
+            "person": {
+                "+content": "Masahiro Kurahara",
+                "+@id": "77810"
+            }
+        },
+        {
+            "+@gid": "2045519144",
+            "task": "Director of Photography",
+            "person": {
+                "+content": "Yuho Ando",
+                "+@id": "86867"
+            }
         }
     ],
     "cast": [
+        {
+            "+@gid": "3356829253",
+            "+@lang": "JA",
+            "role": "Shrine Man",
+            "person": {
+                "+content": "Akira Ishida",
+                "+@id": "443"
+            }
+        },
+        {
+            "+@gid": "685854661",
+            "+@lang": "JA",
+            "role": "Kyūsaku Tamamura",
+            "person": {
+                "+content": "Kōji Yusa",
+                "+@id": "51073"
+            }
+        },
         {
             "+@gid": "1493629502",
             "+@lang": "JA",
@@ -230,5 +338,6 @@
         }
     },
     "+@date-added": "2025-10-28T08:28:10Z",
-    "+@date-last-updated-at": "2026-12-01T02:12:36Z"
+    "+@date-last-modified-at": "2026-12-31T06:28:44Z",
+    "+@date-last-updated-at": "2026-12-31T06:28:44Z"
 }

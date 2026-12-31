@@ -4,10 +4,14 @@
     "+@type": "TV",
     "+@name": "Black Clover",
     "+@precision": "TV 2",
-    "+@generated-on": "2026-12-01T01:45:42Z",
+    "+@generated-on": "2026-12-31T06:28:41Z",
     "related-prev": {
         "+@rel": "sequel of",
         "+@id": "19743"
+    },
+    "related-next": {
+        "+@id": "41930",
+        "+@rel": "sequel"
     },
     "info": [
         {
@@ -92,18 +96,28 @@
             "+@type": "Vintage"
         },
         {
-            "+content": "#1: \"Kienai Riyū\" (消えない理由) by WANIMA",
+            "+content": "\"Kienai Riyū\" (消えない理由) by WANIMA",
             "+@gid": "3441141932",
             "+@type": "Opening Theme"
         },
         {
-            "+content": "#1: \"Yellow Brick Road\" by ONE OR EIGHT",
+            "+content": "\"Yellow Brick Road\" by ONE OR EIGHT",
             "+@gid": "3799239317",
             "+@type": "Ending Theme"
         },
         {
+            "+content": "\"Answer\" (アンサー) by KAF (ep 183)",
+            "+@gid": "1196075680",
+            "+@type": "Insert song"
+        },
+        {
             "+content": "\"Bach: Air on the G String\" (バッハ：G線上のアリア) by Yutaka Sado & Hyōgo Performing Arts Center Orchestra (ep 176)",
             "+@gid": "484803306",
+            "+@type": "Insert song"
+        },
+        {
+            "+content": "\"Black Catcher\" by Vickeblanka (ep 180)",
+            "+@gid": "2948030509",
             "+@type": "Insert song"
         },
         {
@@ -114,6 +128,11 @@
         {
             "+content": "\"Brahms: Symphony No. 3 3rd Movement\" (ブラームス：交響曲第3番 第3楽章) by Seikyō Kim & Orchestra Ensemble Kanazawa (ep 174)",
             "+@gid": "1861298968",
+            "+@type": "Insert song"
+        },
+        {
+            "+content": "\"Dvořák: Symphony No. 9 'From the New World', 4th Movement\" (ドヴォルザーク：交響曲第9番《新世界より》第4楽章) by Yutaka Sado & Deutsches Symphonie-Orchester Berlin (ep 181)",
+            "+@gid": "1849387196",
             "+@type": "Insert song"
         },
         {
@@ -129,6 +148,11 @@
         {
             "+content": "\"Grandeur\" by Snow Man (ep 173)",
             "+@gid": "566305372",
+            "+@type": "Insert song"
+        },
+        {
+            "+content": "\"Kienai Riyū\" (消えない理由) by WANIMA (ep 182)",
+            "+@gid": "2288867919",
             "+@type": "Insert song"
         },
         {
@@ -157,8 +181,9 @@
         }
     ],
     "ratings": {
-        "+@nb_votes": "3",
-        "+@weighted_score": "6.3164"
+        "+@nb_votes": "16",
+        "+@weighted_score": "6.8838",
+        "+@bayesian_score": "7.1343"
     },
     "episode": [
         {
@@ -232,6 +257,38 @@
                 "+@gid": "352319714",
                 "+@lang": "EN"
             }
+        },
+        {
+            "+@num": "180",
+            "title": {
+                "+content": "Slash of the Unchosen",
+                "+@gid": "3031758152",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "181",
+            "title": {
+                "+content": "Partner",
+                "+@gid": "636912306",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "182",
+            "title": {
+                "+content": "The King of Devils and the Boys with No Magic",
+                "+@gid": "1429221195",
+                "+@lang": "EN"
+            }
+        },
+        {
+            "+@num": "183",
+            "title": {
+                "+content": "Final Declaration",
+                "+@gid": "2574232000",
+                "+@lang": "EN"
+            }
         }
     ],
     "news": [
@@ -294,11 +351,195 @@
             }
         },
         {
+            "+@gid": "1549100611",
+            "task": "Script",
+            "person": {
+                "+content": "Keiichirō Ōchi",
+                "+@id": "100904"
+            }
+        },
+        {
+            "+@gid": "1507953943",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Noriyuki Abe",
+                "+@id": "1609"
+            }
+        },
+        {
+            "+@gid": "3071580867",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Shinji Ishihira",
+                "+@id": "28779"
+            }
+        },
+        {
+            "+@gid": "3165461258",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Chiaki Kon",
+                "+@id": "46346"
+            }
+        },
+        {
+            "+@gid": "1055600584",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Ayumu Ono",
+                "+@id": "49179"
+            }
+        },
+        {
+            "+@gid": "1060763339",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Takahiro Ōtsuka",
+                "+@id": "89874"
+            }
+        },
+        {
+            "+@gid": "2836266142",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Hironori Tanaka",
+                "+@id": "100032"
+            }
+        },
+        {
+            "+@gid": "3299379774",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Ayataka Tanemura",
+                "+@id": "101674"
+            }
+        },
+        {
+            "+@gid": "1023100744",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Isuta",
+                "+@id": "151710"
+            }
+        },
+        {
+            "+@gid": "851664759",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Jay1Jay1Jay1",
+                "+@id": "228880"
+            }
+        },
+        {
             "+@gid": "3308892017",
             "task": "Storyboard",
             "person": {
                 "+content": "Kōhei Hirota",
                 "+@id": "232988"
+            }
+        },
+        {
+            "+@gid": "1789494082",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Yoshihisa Iida",
+                "+@id": "294588"
+            }
+        },
+        {
+            "+@gid": "2236471524",
+            "task": "Storyboard",
+            "person": {
+                "+content": "Tessai Izumi",
+                "+@id": "306422"
+            }
+        },
+        {
+            "+@gid": "3286329456",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Yasuyuki Fuse",
+                "+@id": "38217"
+            }
+        },
+        {
+            "+@gid": "2342905070",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Yoshimichi Hirai",
+                "+@id": "39012"
+            }
+        },
+        {
+            "+@gid": "795503863",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Ji-Eun Park",
+                "+@id": "40947"
+            }
+        },
+        {
+            "+@gid": "799259835",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Ayumu Ono",
+                "+@id": "49179"
+            }
+        },
+        {
+            "+@gid": "1692684498",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Takahiro Ōtsuka",
+                "+@id": "89874"
+            }
+        },
+        {
+            "+@gid": "3646017447",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Toshihiro Maeya",
+                "+@id": "94643"
+            }
+        },
+        {
+            "+@gid": "3238080131",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Hironori Tanaka",
+                "+@id": "100032"
+            }
+        },
+        {
+            "+@gid": "2964198085",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Ayataka Tanemura",
+                "+@id": "101674"
+            }
+        },
+        {
+            "+@gid": "2741812051",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Yūki Nakano",
+                "+@id": "118550"
+            }
+        },
+        {
+            "+@gid": "2988684193",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Isuta",
+                "+@id": "151710"
+            }
+        },
+        {
+            "+@gid": "608873106",
+            "task": "Episode Director",
+            "person": {
+                "+content": "Riku Matsuo",
+                "+@id": "306324"
             }
         },
         {
@@ -587,6 +828,15 @@
             "person": {
                 "+content": "Jill Harris",
                 "+@id": "138979"
+            }
+        },
+        {
+            "+@gid": "2419080191",
+            "+@lang": "EN",
+            "role": "Adramelech",
+            "person": {
+                "+content": "Landon McDonald",
+                "+@id": "148198"
             }
         },
         {
@@ -1076,6 +1326,15 @@
             }
         },
         {
+            "+@gid": "1778704851",
+            "+@lang": "JA",
+            "role": "Lucifero",
+            "person": {
+                "+content": "Takehito Koyasu",
+                "+@id": "662"
+            }
+        },
+        {
             "+@gid": "1940109208",
             "+@lang": "JA",
             "role": "Julius Novachrono",
@@ -1100,15 +1359,6 @@
             "person": {
                 "+content": "Katsuyuki Konishi",
                 "+@id": "780"
-            }
-        },
-        {
-            "+@gid": "3236153268",
-            "+@lang": "JA",
-            "role": "Lotus Whomalt",
-            "person": {
-                "+content": "Kenyū Horiuchi",
-                "+@id": "1007"
             }
         },
         {
@@ -1211,15 +1461,6 @@
             }
         },
         {
-            "+@gid": "2916656936",
-            "+@lang": "JA",
-            "role": "Leopold Vermillion",
-            "person": {
-                "+content": "KENN",
-                "+@id": "32078"
-            }
-        },
-        {
             "+@gid": "3500136044",
             "+@lang": "JA",
             "role": "Dorothy Unsworth",
@@ -1253,6 +1494,15 @@
             "person": {
                 "+content": "Aya Uchida",
                 "+@id": "71069"
+            }
+        },
+        {
+            "+@gid": "2372055032",
+            "+@lang": "JA",
+            "role": "Adrammelech",
+            "person": {
+                "+content": "Sōichirō Hoshi",
+                "+@id": "71808"
             }
         },
         {
@@ -1307,15 +1557,6 @@
             "person": {
                 "+content": "Ayane Sakura",
                 "+@id": "94383"
-            }
-        },
-        {
-            "+@gid": "1551507863",
-            "+@lang": "JA",
-            "role": "Sally",
-            "person": {
-                "+content": "Minami Tsuda",
-                "+@id": "94856"
             }
         },
         {
@@ -1391,15 +1632,6 @@
             }
         },
         {
-            "+@gid": "750912934",
-            "+@lang": "JA",
-            "role": "Valtos",
-            "person": {
-                "+content": "Daiki Hamano",
-                "+@id": "128453"
-            }
-        },
-        {
             "+@gid": "2589787280",
             "+@lang": "JA",
             "role": "Asta",
@@ -1425,15 +1657,6 @@
                 "+content": "Nozomi",
                 "+@id": "260409"
             }
-        },
-        {
-            "+@gid": "3795535149",
-            "+@lang": "JA",
-            "role": "Sekke Bronzazza",
-            "person": {
-                "+content": "Ryōta Ōsaka",
-                "+@id": "269021"
-            }
         }
     ],
     "credit": {
@@ -1445,6 +1668,6 @@
         }
     },
     "+@date-added": "2025-07-05T22:50:18Z",
-    "+@date-last-modified-at": "2026-12-01T02:12:36Z",
-    "+@date-last-updated-at": "2026-12-01T02:12:36Z"
+    "+@date-last-modified-at": "2026-12-31T06:28:44Z",
+    "+@date-last-updated-at": "2026-12-31T06:28:44Z"
 }
