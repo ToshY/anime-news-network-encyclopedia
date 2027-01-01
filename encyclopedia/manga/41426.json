@@ -2,9 +2,23 @@
     "+@id": "41426",
     "+@gid": "2035118342",
     "+@type": "manga",
-    "+@name": "Captain Tsubasa: Kaigai Gekito Hen",
+    "+@name": "Captain Tsubasa: Kaigai Gekito Hen in Calcio",
     "+@precision": "manga",
-    "+@generated-on": "2026-12-01T22:41:17Z",
+    "+@generated-on": "2027-01-01T01:25:14Z",
+    "related-prev": [
+        {
+            "+@rel": "serialized in",
+            "+@id": "4283"
+        },
+        {
+            "+@rel": "sequel of",
+            "+@id": "7932"
+        }
+    ],
+    "related-next": {
+        "+@id": "41453",
+        "+@rel": "sequel"
+    },
     "info": [
         {
             "+@gid": "1547289921",
@@ -26,21 +40,9 @@
             ]
         },
         {
-            "+content": "Captain Tsubasa: Kaigai Gekito Hen",
-            "+@gid": "3960959956",
-            "+@type": "Main title",
-            "+@lang": "EN"
-        },
-        {
-            "+content": "Captain Tsubasa: Kaigai Gekito Hen en La Liga",
-            "+@gid": "1511922824",
-            "+@type": "Alternative title",
-            "+@lang": "JA"
-        },
-        {
             "+content": "Captain Tsubasa: Kaigai Gekito Hen in Calcio",
             "+@gid": "2271115155",
-            "+@type": "Alternative title",
+            "+@type": "Main title",
             "+@lang": "JA"
         },
         {
@@ -48,12 +50,6 @@
             "+@gid": "1309159249",
             "+@type": "Alternative title",
             "+@lang": "EN"
-        },
-        {
-            "+content": "キャプテン翼 海外激闘編 EN LA LIGA",
-            "+@gid": "819169505",
-            "+@type": "Alternative title",
-            "+@lang": "JA"
         },
         {
             "+content": "キャプテン翼 海外激闘編 IN CALCIO 日いづる国のジョカトーレ",
@@ -72,8 +68,13 @@
             "+@type": "Plot Summary"
         },
         {
-            "+content": "2009-05-21 to 2009-11-05",
-            "+@gid": "3201081754",
+            "+content": "2",
+            "+@gid": "2980274255",
+            "+@type": "Number of tankoubon"
+        },
+        {
+            "+content": "2009-05-07 to 2009-10-22 (serialized in Young Jump 2009 #23 - 47)",
+            "+@gid": "385309152",
             "+@type": "Vintage"
         }
     ],
@@ -86,5 +87,6 @@
         }
     },
     "+@date-added": "2026-11-30T21:51:58Z",
-    "+@date-last-updated-at": "2026-12-01T22:41:20Z"
+    "+@date-last-modified-at": "2027-01-01T01:25:17Z",
+    "+@date-last-updated-at": "2027-01-01T01:25:17Z"
 }
