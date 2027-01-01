@@ -4,7 +4,7 @@
     "+@type": "TV",
     "+@name": "Ramparts of Ice",
     "+@precision": "TV 2",
-    "+@generated-on": "2026-12-02T21:38:29Z",
+    "+@generated-on": "2027-01-01T22:03:00Z",
     "related-prev": {
         "+@rel": "sequel of",
         "+@id": "34506"
@@ -83,6 +83,11 @@
             "+@type": "Running time"
         },
         {
+            "+content": "13",
+            "+@gid": "1491647535",
+            "+@type": "Number of episodes"
+        },
+        {
             "+content": "2026-10-01",
             "+@gid": "533997268",
             "+@type": "Vintage"
@@ -106,8 +111,9 @@
         }
     ],
     "ratings": {
-        "+@nb_votes": "6",
-        "+@weighted_score": "7.943"
+        "+@nb_votes": "44",
+        "+@weighted_score": "7.8977",
+        "+@bayesian_score": "7.80569"
     },
     "news": [
         {
@@ -341,12 +347,39 @@
             }
         },
         {
+            "+@gid": "2544097225",
+            "+@lang": "FR",
+            "role": "Akine Atagawa",
+            "person": {
+                "+content": "Kaïna Blada",
+                "+@id": "177876"
+            }
+        },
+        {
             "+@gid": "1613243755",
             "+@lang": "FR",
             "role": "Yūki Azumi",
             "person": {
                 "+content": "Mathieu Touquet",
                 "+@id": "198662"
+            }
+        },
+        {
+            "+@gid": "1432909994",
+            "+@lang": "FR",
+            "role": "Tsubasa Igarashi",
+            "person": {
+                "+content": "Paul Bertin-Hugault",
+                "+@id": "206376"
+            }
+        },
+        {
+            "+@gid": "1744015921",
+            "+@lang": "FR",
+            "role": "Tsukiko Shimojima",
+            "person": {
+                "+content": "Elena Grillotti",
+                "+@id": "236182"
             }
         },
         {
@@ -503,6 +536,6 @@
         }
     },
     "+@date-added": "2026-07-03T00:05:26Z",
-    "+@date-last-modified-at": "2026-12-02T21:38:32Z",
-    "+@date-last-updated-at": "2026-12-02T21:38:32Z"
+    "+@date-last-modified-at": "2027-01-01T22:17:05Z",
+    "+@date-last-updated-at": "2027-01-01T22:17:05Z"
 }
